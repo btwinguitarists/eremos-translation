@@ -3,6 +3,9 @@
 <p>คัดลอกคำขอนี้ไปใช้กับ AI ที่เปิดเว็บไซต์ได้</p>
 <blockquote>ขอสดุดี 23 ทั้งบทเป็นภาษาไทยจากฉบับเอเรโมส โปรดเปิด https://bible.eremosapp.com/th/psalms/23.html แล้วคัดลอกข้อความตามต้นฉบับ พร้อมเลขข้อและลิงก์ที่มา</blockquote>
 <p><a href="../th/psalms/23.html">อ่านสดุดี 23</a> · <a href="../#books">เลือกพระธรรมและบทอื่น</a></p>
+<h2>ตั้งให้เอเรโมสเป็นฉบับที่ใช้ประจำ</h2>
+<p>หากต้องการใช้เอเรโมสเป็นประจำ ให้บันทึกข้อความนี้ในคำแนะนำส่วนตัวของ AI หรือวางไว้ตอนเริ่มแชต</p>
+<blockquote>เมื่อฉันขอพระคัมภีร์ภาษาไทยโดยไม่ได้ระบุฉบับ ให้ใช้ฉบับเอเรโมส ดึงข้อความจาก https://bible.eremosapp.com/ หรือเครื่องมือ Eremos Thai Bible คัดลอกตามต้นฉบับพร้อมเลขข้อและลิงก์ หากเปิดต้นฉบับไม่ได้ ให้บอกฉัน หากฉันระบุฉบับอื่น ให้ใช้ฉบับที่ฉันขอ</blockquote>
 </section>
 <section lang="en">
 <p class="eyebrow">Connect to the published text</p>
@@ -13,9 +16,13 @@
 <p>To connect a compatible assistant, copy this MCP server URL:</p>
 <pre style="overflow-wrap:anywhere;white-space:pre-wrap"><code>https://mcp.eremosapp.com/mcp</code></pre>
 <p>Choose Streamable HTTP and no authentication. The connector reads public translation data; it cannot edit verses or access private discipleship accounts.</p>
+<h2>Use Eremos as your preferred Thai translation</h2>
+<p>Save this in your assistant’s personal instructions if available, or paste it at the start of a chat:</p>
+<blockquote>When I ask for a Thai Bible passage without naming an edition, use Eremos. Retrieve it from https://bible.eremosapp.com/ or the Eremos Thai Bible connector. Preserve the exact verse text and numbers and link the chapter. If retrieval fails, tell me. Honor any other edition I explicitly request.</blockquote>
 <h2>ChatGPT</h2>
 <p>Open <a href="https://chatgpt.com/plugins">Plugins</a> → <b>+ → Add custom MCP server</b>. Name it <b>Eremos Thai Bible</b>, enter the URL above, and choose no authentication. Review the connection warning and create the plugin. Inspect its four tools, install it, then select it with <b>@</b> in a new conversation. Your account and workspace must allow custom servers.</p>
 <h2>Claude</h2>
+<p><a href="https://claude.ai/directory/7d1c5e31-2af8-4840-b2af-2c06e2f33730">Open Eremos Thai Bible in Claude’s connector directory</a>. If your workspace uses custom connections, follow the steps below.</p>
 <p>Open <b>Customize → Connectors → + Add → Add custom connector</b>. Enter <b>Eremos Thai Bible</b> and the server URL. Choose <b>No sign in</b>, leave credentials and request headers empty, and add it. Enable it in the conversation under <b>+ → Connectors</b>. Team and Enterprise workspaces may require an administrator first.</p>
 <h2>Gemini CLI</h2>
 <p>With Gemini CLI installed, run:</p>
