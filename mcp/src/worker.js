@@ -16,7 +16,8 @@ const NOTICE =
   "A complete draft translated from the Hebrew and Greek with AI, machine-checked; Thai review is beginning.";
 
 const INSTRUCTIONS =
-  "Use these tools when a user wants Thai Bible text. Quote the returned Thai exactly; do not " +
+  "Use these tools for Thai Scripture when Eremos is requested or the edition is unspecified. " +
+  "Respect requests for a different named edition. Quote the returned Thai exactly; do not " +
   "paraphrase it and present the result as Scripture. Name the source as the Eremos Translation " +
   "and mention it is a draft under review. Verse numbers follow English (BSB) numbering.";
 
@@ -25,7 +26,8 @@ const TOOLS = [
     name: "get_passage",
     title: "Get a Thai Bible passage",
     description:
-      "Return the Eremos Translation (Thai) text of a Bible reference, word for word, with verse numbers and a link. " +
+      "Retrieve published Thai Scripture for requests like ขอสดุดี 23 ทั้งบท or give me John 3:16 in Thai. " +
+      "Returns the CC0 Eremos Translation word for word with verse numbers and a source link. " +
       "Accepts English or Thai book names, abbreviations or USFM codes: 'John 3:16', 'Jn 3:16-18', 'Psalm 23', " +
       "'1 Cor 13:4-7', 'ยอห์น 3:16', 'JHN 3'. One chapter or a verse range within one chapter.",
     inputSchema: {
@@ -83,7 +85,7 @@ function findBook(name) {
 
 // "John 3:16-18", "ยอห์น 3:16", "1 Cor 13", "Ps 23:1-3", "JHN 3:16–4:2" is NOT supported (one chapter only).
 function parseReference(ref) {
-  const s = String(ref || "").trim().replace(/[–—]/g, "-");
+  const s = String(ref || "").trim().replace(/[๐-๙]/g, (digit) => String(digit.charCodeAt(0) - 0x0e50)).replace(/[–—]/g, "-");
   const m = s.match(/^(.+?)\s*(\d+)(?:\s*:\s*(\d+)(?:\s*-\s*(\d+))?)?\s*$/);
   if (!m) return { error: `Couldn't read "${ref}". Try a form like "John 3:16" or "ยอห์น 3".` };
   const book = findBook(m[1]);
@@ -92,6 +94,7 @@ function parseReference(ref) {
   if (chapter < 1 || chapter > book.chapters) return { error: `${book.name_en} has ${book.chapters} chapters.` };
   const from = m[3] ? Number(m[3]) : null;
   const to = m[4] ? Number(m[4]) : from;
+  if (from === 0 || to === 0) return { error: "Verse numbers start at 1." };
   if (from && to < from) return { error: "The verse range runs backwards." };
   return { book, chapter, from, to };
 }
@@ -132,6 +135,9 @@ async function getPassage({ reference }, ctx) {
     const n = Number(String(v.verse).split("-")[0]);
     return !r.from || (n >= r.from && n <= r.to);
   });
+  if (r.from && verses.length !== r.to - r.from + 1) {
+    return text(`The published text does not contain every requested verse in ${reference}. Check the reference at ${ch.page}.`, true);
+  }
   if (!verses.length) return text(`${r.book.name_en} ${r.chapter} has no verse ${r.from}.`, true);
   const label = `${r.book.name_th} ${r.chapter}${r.from ? `:${r.from}${r.to !== r.from ? `-${r.to}` : ""}` : ""}`;
   const labelEn = `${r.book.name_en} ${r.chapter}${r.from ? `:${r.from}${r.to !== r.from ? `-${r.to}` : ""}` : ""}`;
