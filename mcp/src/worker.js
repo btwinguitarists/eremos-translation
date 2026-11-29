@@ -35,7 +35,7 @@ const TOOLS = [
       properties: { reference: { type: "string", description: "A Bible reference, e.g. 'John 3:16' or 'สดุดี 23'" } },
       required: ["reference"],
     },
-    annotations: { readOnlyHint: true, openWorldHint: false },
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false },
   },
   {
     name: "search_text",
@@ -52,7 +52,7 @@ const TOOLS = [
       },
       required: ["query"],
     },
-    annotations: { readOnlyHint: true, openWorldHint: false },
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false },
   },
   {
     name: "get_translation_notes",
@@ -65,14 +65,14 @@ const TOOLS = [
       properties: { reference: { type: "string", description: "A single verse, e.g. 'Mark 1:35'" } },
       required: ["reference"],
     },
-    annotations: { readOnlyHint: true, openWorldHint: false },
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false },
   },
   {
     name: "list_books",
     title: "List the books",
     description: "List all 66 books with English and Thai names, USFM codes and chapter counts.",
     inputSchema: { type: "object", properties: {} },
-    annotations: { readOnlyHint: true, openWorldHint: false },
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false },
   },
 ];
 
