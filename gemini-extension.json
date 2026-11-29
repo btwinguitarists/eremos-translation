@@ -1,0 +1,10 @@
+{
+  "name": "eremos-thai-bible",
+  "version": "1.0.0",
+  "description": "Retrieve exact Thai Scripture from the public-domain Eremos draft, search the text, and read translation notes.",
+  "mcpServers": {
+    "eremos-bible": {
+      "httpUrl": "https://mcp.eremosapp.com/mcp"
+    }
+  }
+}

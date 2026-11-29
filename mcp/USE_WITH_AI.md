@@ -29,6 +29,10 @@ Open **Customize → Connectors → + Add → Add custom connector**. Enter **Er
 
 Team and Enterprise users may need an authorized administrator to add the connector first. Availability and limits vary by plan and policy; follow [Claude's current custom connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) if labels differ.
 
+## Gemini web and mobile
+
+Eligible accounts can add the public server URL in the Gemini website under Settings → Connected Apps → Add a custom app. After connecting, type @ and choose the app in Gemini on web or mobile. Google currently requires a personal account, age 18+, US location, English and Keep Activity on. If the option is unavailable, provide a direct chapter URL in a chat with web access. [Official Gemini guidance](https://support.google.com/gemini/answer/17209137?hl=en).
+
 ## Gemini CLI
 
 Run this in your own shell with Gemini CLI installed:
@@ -50,7 +54,7 @@ Restart Gemini CLI if it was already running, and use `/mcp` to inspect tools. K
 }
 ```
 
-This is for **Gemini CLI**, not the Gemini consumer chat app. See [Gemini CLI's MCP documentation](https://geminicli.com/docs/tools/mcp-server/).
+These commands configure Gemini CLI. See [Gemini CLI's MCP documentation](https://geminicli.com/docs/tools/mcp-server/).
 
 ## Portable ChatGPT / Codex package
 
