@@ -955,6 +955,9 @@ def main() -> None:
     DIST.mkdir(parents=True)
     (DIST / "style.css").write_text(CSS, encoding="utf-8")
     (DIST / "present.js").write_text(PRESENT_JS, encoding="utf-8")
+    # Public ownership proof for notifying IndexNow about changed reader URLs.
+    indexnow_key = "7eae685aac4b4fe5bfc96d673fe01f42"
+    (DIST / f"{indexnow_key}.txt").write_text(indexnow_key, encoding="utf-8")
     # Google Search Console ownership file for https://bible.eremosapp.com/ (keep it: removing it unverifies the site)
     (DIST / "google22d9d44b57b35865.html").write_text("google-site-verification: google22d9d44b57b35865.html", encoding="utf-8")
 
