@@ -35,6 +35,7 @@ import shutil
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
 READER = ROOT / "output" / "reader"
@@ -839,6 +840,8 @@ def build_chapter_body(book: Book, ch: Chapter, prev_link: str, next_link: str, 
         ensure_ascii=False, separators=(",", ":"),
     )
 
+    chapter_url = f"{SITE_ORIGIN}/th/{book.slug}/{ch.number}.html"
+    line_share_url = "https://social-plugins.line.me/lineit/share?" + urlencode({"url": chapter_url})
     note_count = len(ch.notes)
     study_count = f" ({note_count})" if note_count else ""
 
@@ -854,6 +857,7 @@ def build_chapter_body(book: Book, ch: Chapter, prev_link: str, next_link: str, 
 {study}
 <p class="note" style="margin-top:2rem">{bi('หมายเหตุบริบทเป็นคำอธิบายเชิงบรรณาธิการ ไม่ใช่ส่วนหนึ่งของเนื้อความพระคัมภีร์', 'Context notes are editorial commentary — not part of the biblical text.')}</p>
 </div>
+<p class="note"><a href="{html.escape(line_share_url, quote=True)}" target="_blank" rel="noopener noreferrer">{bi('ส่งบทนี้ให้เพื่อนทาง LINE', 'Share this chapter on LINE')}</a></p>
 <div class="pager"><span>{prev_link}</span><span>{next_link}</span></div>
 <script type="application/json" id="chapter-data">{chapter_data}</script>
 <script src="../../present.js"></script>"""
