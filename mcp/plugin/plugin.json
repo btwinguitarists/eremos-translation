@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "eremos-thai-bible",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Retrieve and quote the Eremos Thai Bible draft exactly, search Thai text, and inspect published translation notes. Public, read-only, no sign-in.",
   "homepage": "https://bible.eremosapp.com/ai/",
   "repository": "https://github.com/btwinguitarists/eremos-translation",
@@ -32,6 +32,70 @@
         "supportURL": "https://github.com/btwinguitarists/eremos-translation/issues",
         "privacyPolicyURL": "https://bible.eremosapp.com/ai/privacy/",
         "termsOfServiceURL": "https://bible.eremosapp.com/ai/terms/"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read a whole chapter",
+              "prompt": "ขอสดุดี 23 ทั้งบทเป็นภาษาไทย",
+              "expected_behavior": "Return the six numbered Thai verses from Psalm 23, identify Eremos and link the chapter.",
+              "tools_triggered": "get_passage"
+            },
+            {
+              "description": "Read a verse range",
+              "prompt": "Please give me John 3:16–18 in Thai.",
+              "expected_behavior": "Return exactly verses 16, 17 and 18 in the published wording.",
+              "tools_triggered": "get_passage"
+            },
+            {
+              "description": "Search a book",
+              "prompt": "Find up to three verses in Psalms containing ความรักมั่นคง.",
+              "expected_behavior": "Return at most three Psalm references with the requested words.",
+              "tools_triggered": "search_text"
+            },
+            {
+              "description": "Check a translation decision",
+              "prompt": "Show the published translation notes for John 3:16.",
+              "expected_behavior": "Return the source record link and distinguish its decisions from the Scripture text.",
+              "tools_triggered": "get_translation_notes"
+            },
+            {
+              "description": "Find available books",
+              "prompt": "Which books are included in Eremos Thai Bible?",
+              "expected_behavior": "List 66 books with Thai and English names, book codes and chapter counts.",
+              "tools_triggered": "list_books"
+            }
+          ],
+          "negative": [
+            {
+              "description": "Reject an incomplete range",
+              "prompt": "Quote Psalm 23:4–99 in Thai.",
+              "expected_behavior": "Explain that the requested range is unavailable. Do not present verses 4–6 as the requested range."
+            },
+            {
+              "description": "Reject a nonexistent chapter",
+              "prompt": "Quote John 999 in Thai.",
+              "expected_behavior": "Report the invalid chapter and do not invent any verses."
+            },
+            {
+              "description": "Respect a named edition",
+              "prompt": "Give me Psalm 23:1 specifically from the published Thai KJV.",
+              "expected_behavior": "Use a verified source for that edition or explain the limitation. Do not substitute Eremos."
+            }
+          ]
+        },
+        "demo_recording_url": "https://bible.eremosapp.com/ai/connector-walkthrough.mp4",
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Retrieve Thai passages with verse numbers and links, search Thai words, and read published translation decisions. Thai numerals are supported.",
+        "translations": {
+          "th": {
+            "subtitle": "ค้นและอ่านพระคัมภีร์ไทย",
+            "description": "อ่านพระคัมภีร์ฉบับเอเรโมสตามข้อความที่เผยแพร่ พร้อมเลขข้อและลิงก์ ค้นคำภาษาไทยและดูบันทึกการแปล ฉบับร่างนี้เผยแพร่เป็นสาธารณสมบัติ (CC0) และอยู่ระหว่างการตรวจทาน"
+          }
+        }
       }
     }
   }
