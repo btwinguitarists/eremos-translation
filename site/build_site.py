@@ -972,6 +972,11 @@ def main() -> None:
     total_verses = sum(len(ch.verses) for b in books for ch in b.chapters)
     total_notes = sum(len(ch.notes) for b in books for ch in b.chapters)
 
+    starting_passages = {
+        ("psalms", 23): ("สดุดี 23", "Psalm 23", "พระเจ้าทรงเลี้ยงดู", "God as shepherd"),
+        ("matthew", 6): ("มัทธิว 6", "Matthew 6", "พระเยซูทรงสอนเรื่องการอธิษฐาน", "Jesus teaches about prayer"),
+        ("john", 3): ("ยอห์น 3", "John 3", "พระเยซูกับนิโคเดมัส", "Jesus and Nicodemus"),
+    }
     for b in books:
         bdir = DIST / "th" / b.slug
         bdir.mkdir(parents=True)
@@ -1003,8 +1008,11 @@ def main() -> None:
             chapter_url = f"{book_url}{ch.number}.html"
             chapter_json = f"{SITE_ORIGIN}/api/v1/{USFM_BY_SLUG[b.slug]}/{ch.number}.json"
             urls.append(chapter_url)
+            title = f"{b.th} {ch.number} · Eremos Thai Bible"
+            if passage := starting_passages.get((b.slug, ch.number)):
+                title = f"{passage[0]} – {passage[2]} | พระคัมภีร์ไทยฉบับเอเรโมส"
             (bdir / f"{ch.number}.html").write_text(
-                page(f"{b.th} {ch.number} · Eremos Thai Bible",
+                page(title,
                      build_chapter_body(b, ch, prev_link, next_link, struct), 2,
                      description=chapter_description(b, ch), canonical=chapter_url, chapter_json=chapter_json,
                      jsonld={
@@ -1028,6 +1036,11 @@ def main() -> None:
             for b in subset
         ) + "</div>"
 
+    starting_links = "".join(
+        f'<a class="card" href="th/{slug}/{number}.html"><b>{bi(th, en)}</b>'
+        f'<span>{bi(topic_th, topic_en)}</span></a>'
+        for (slug, number), (th, en, topic_th, topic_en) in starting_passages.items()
+    )
     index_body = f"""
 <div class="hero">
   <p class="eyebrow">{bi('พระคัมภีร์ไทย แปลจากภาษาต้นฉบับ · มอบให้ด้วยใจ', 'A Thai Bible from the original languages — offered as a gift')}</p>
@@ -1040,6 +1053,10 @@ def main() -> None:
   freely use and build on it. We mean it to add to — and gratefully build on — the good work others
   have long done in Thai Scripture, not to compete with it.</p>
 </div>
+<section>
+  <h2>{bi("เริ่มอ่านพระคัมภีร์", "Start reading")}</h2>
+  <div class="cards">{starting_links}</div>
+</section>
 <div class="wip">
   <span class="wip-tag">{bi('ฉบับร่าง · กำลังตรวจทาน', 'Working draft, in review')}</span>
   <p class="only-th">นี่คือ<b>ฉบับร่างแรกที่ยังไม่เสร็จสมบูรณ์</b> ยังไม่ใช่ฉบับแปลสุดท้าย ร่างขึ้นจากภาษาฮีบรูและกรีก
@@ -1099,7 +1116,7 @@ slides, a second display, or Chromecast.</p>
 </section>
 """
     (DIST / "index.html").write_text(
-        page("Eremos Thai Bible · พระคัมภีร์ไทยฉบับเอเรโมส", index_body, 0,
+        page("อ่านพระคัมภีร์ออนไลน์ | พระคัมภีร์ไทยฉบับเอเรโมส", index_body, 0,
              canonical=f"{SITE_ORIGIN}/", jsonld={"@context": "https://schema.org", **WORK_JSONLD}), encoding="utf-8"
     )
 
