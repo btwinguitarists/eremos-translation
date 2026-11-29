@@ -54,7 +54,7 @@ This is for **Gemini CLI**, not the Gemini consumer chat app. See [Gemini CLI's 
 
 ## Portable ChatGPT / Codex package
 
-[Download eremos-thai-bible-1.0.1.zip](https://bible.eremosapp.com/ai/eremos-thai-bible-1.0.1.zip) · [OpenAI-specific ZIP](https://bible.eremosapp.com/ai/eremos-thai-bible-1.0.1-openai.zip) · [Inspect package source](plugin/) · [Rebuild instructions](PACKAGE.md)
+[Download eremos-thai-bible-1.0.2.zip](https://bible.eremosapp.com/ai/eremos-thai-bible-1.0.2.zip) · [OpenAI-specific ZIP](https://bible.eremosapp.com/ai/eremos-thai-bible-1.0.2-openai.zip) · [Inspect package source](plugin/) · [Rebuild instructions](PACKAGE.md)
 
 The ZIP contains root `plugin.json`, `mcp.json`, and a quotation skill. In Codex, a local marketplace can point to the extracted folder; follow [OpenAI's package and local marketplace guide](https://developers.openai.com/plugins/build/plugins). The ZIP is for supported plugin import/distribution workflows, not a file to attach to an ordinary chat. Installing a package requires the recipient's own choice and any workspace permission.
 

@@ -278,6 +278,9 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+    if (request.method === "GET" && url.pathname === "/.well-known/openai-apps-challenge") {
+      return new Response("L7Tn6kH5kYeTS-ttP5Yo2vDm2MA_mfKM7XJjp6tNO-o", { headers: { "Content-Type": "text/plain" } });
+    }
     if (url.pathname === "/" || url.pathname === "/llms.txt") {
       return new Response(ABOUT, { headers: { "Content-Type": "text/plain; charset=utf-8", ...CORS } });
     }
