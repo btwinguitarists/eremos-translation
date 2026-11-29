@@ -1152,6 +1152,7 @@ public domain, no attribution required (though we love hearing what you build).<
     plugin_builder = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(plugin_builder)
     plugin_builder.build(DIST / "ai")
+    shutil.copyfile(ROOT / "mcp" / "connector-walkthrough.mp4", DIST / "ai" / "connector-walkthrough.mp4")
     # Keep existing versioned download links and their original checksums usable.
     with (DIST / "ai" / "SHA256SUMS").open("a", encoding="utf-8") as checksums:
         for release in sorted((ROOT / "mcp" / "releases").iterdir()):
