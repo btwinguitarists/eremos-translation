@@ -1153,11 +1153,11 @@ public domain, no attribution required (though we love hearing what you build).<
     spec.loader.exec_module(plugin_builder)
     plugin_builder.build(DIST / "ai")
     # Keep existing versioned download links and their original checksums usable.
-    previous_release = ROOT / "mcp" / "releases" / "1.0.0"
-    for archive in previous_release.glob("*.zip"):
-        shutil.copyfile(archive, DIST / "ai" / archive.name)
     with (DIST / "ai" / "SHA256SUMS").open("a", encoding="utf-8") as checksums:
-        checksums.write((previous_release / "SHA256SUMS").read_text(encoding="utf-8"))
+        for release in sorted((ROOT / "mcp" / "releases").iterdir()):
+            for archive in release.glob("*.zip"):
+                shutil.copyfile(archive, DIST / "ai" / archive.name)
+            checksums.write((release / "SHA256SUMS").read_text(encoding="utf-8"))
     (DIST / "ai" / "index.html").write_text(
         page("Use with AI · Eremos Thai Bible", (ROOT / "site" / "ai.html").read_text(), 1,
              description="Connect ChatGPT, Claude, and Gemini CLI to the public Eremos Thai Bible draft. No sign-in; read-only passages, search, and notes.",

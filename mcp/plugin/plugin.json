@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "eremos-thai-bible",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Retrieve and quote the Eremos Thai Bible draft exactly, search Thai text, and inspect published translation notes. Public, read-only, no sign-in.",
   "homepage": "https://bible.eremosapp.com/ai/",
   "repository": "https://github.com/btwinguitarists/eremos-translation",
@@ -19,7 +19,7 @@
         "displayName": "Eremos Thai Bible",
         "shortDescription": "Quote Thai Bible passages",
         "longDescription": "Read the published Eremos Translation (Thai), a complete AI-assisted draft under review. Retrieve passages, search Thai words, and inspect translation decisions. Public read-only access; no Eremos account needed.",
-        "category": "Education",
+        "category": "Productivity",
         "capabilities": [
           "Read"
         ],

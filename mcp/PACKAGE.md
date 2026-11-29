@@ -6,7 +6,7 @@ Source: `mcp/plugin/`. Build from the repository root:
 python3 scripts/build_mcp_plugin.py
 ```
 
-Output: `mcp/dist/eremos-thai-bible-1.0.1.zip` an OpenAI-specific `eremos-thai-bible-1.0.1-openai.zip`, and `SHA256SUMS`. The site build publishes the same ZIPs under `/ai/`.
+Output: `mcp/dist/eremos-thai-bible-1.0.2.zip` an OpenAI-specific `eremos-thai-bible-1.0.2-openai.zip`, and `SHA256SUMS`. The site build publishes the same ZIPs under `/ai/`.
 
 The archive has `plugin.json`, `mcp.json`, and `skills/` at its root. It contains no executable hooks, credentials, or private data. `mcp.json` declares Streamable HTTP without credentials; presentation metadata declares Read capability. The OpenAI ZIP additionally declares `extensions.com.openai.auth.type: none` on the MCP server. Tool-level read-only hints come from the hosted server, not a fabricated manifest permission field.
 
