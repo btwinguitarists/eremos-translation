@@ -32,12 +32,18 @@ import json
 import os
 import re
 import shutil
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 READER = ROOT / "output" / "reader"
 DIST = Path(__file__).resolve().parent / "dist"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from export_to_usfm import BOOKS as USFM_BOOKS
+
+USFM_BY_SLUG = {book[0]: code for code, book in USFM_BOOKS.items()}
 
 SITE_ORIGIN = "https://bible.eremosapp.com"
 SITE_DESCRIPTION = ("พระคัมภีร์ไทยฉบับเอเรโมส — a free, public-domain Thai Bible "
@@ -193,11 +199,8 @@ def _overlay_canonical_text(book: "Book") -> None:
     line by line cut short the few verses written over several lines (Daniel 2:20-23,
     4:1). Notes and titles still come from the markdown; only verse text is replaced,
     and line breaks inside a verse become spaces."""
-    import sys as _sys
-    _sys.path.insert(0, str(ROOT / "scripts"))
     from versification_english import load_versification_map, to_english_rows
-    from export_to_usfm import BOOKS as USFM_BOOKS
-    code = next((c for c, v in USFM_BOOKS.items() if v[0] == book.slug), None)
+    code = USFM_BY_SLUG.get(book.slug)
     if code is None:
         return
     files = sorted(
@@ -703,12 +706,15 @@ def chapter_description(book: Book, ch: Chapter, limit: int = META_DESCRIPTION_L
 
 
 def page(title: str, body: str, depth: int, description: str | None = None,
-         canonical: str | None = None, jsonld: dict | None = None) -> str:
+         canonical: str | None = None, jsonld: dict | None = None,
+         chapter_json: str | None = None) -> str:
     rel = "../" * depth
     sb_head = sb_config_script()
     meta_description = html.escape(description or SITE_DESCRIPTION, quote=True)
     canonical_link = (f'\n<link rel="canonical" href="{html.escape(canonical, quote=True)}">'
                       if canonical else "")
+    if chapter_json:
+        canonical_link += f'\n<link rel="alternate" type="application/json" href="{html.escape(chapter_json, quote=True)}">'
     if jsonld:
         # schema.org labels so search engines and AI tools can name, date and
         # license what they quote. "</" is escaped so text can never close the tag.
@@ -728,8 +734,8 @@ def page(title: str, body: str, depth: int, description: str | None = None,
 <body>
 <main>
 <div class="top">
-  <a class="brand" href="{rel}index.html">เอเรโมส · Eremos Thai Bible</a>
-  <nav><a href="{rel}ai/">{bi("ใช้กับ AI", "Use with AI")}</a> <a href="{rel}index.html#books">{bi('หนังสือ', 'Books')}</a> <a href="{rel}data/index.html">{bi('ข้อมูล', 'Data')}</a> <a href="{GIVE_URL}">{bi('ร่วมสมทบ', 'Give')}</a> {LANG_TOGGLE}</nav>
+  <a class="brand" href="{rel or "./"}">เอเรโมส · Eremos Thai Bible</a>
+  <nav><a href="{rel}ai/">{bi("ใช้กับ AI", "Use with AI")}</a> <a href="{rel}#books">{bi('หนังสือ', 'Books')}</a> <a href="{rel}data/">{bi('ข้อมูล', 'Data')}</a> <a href="{GIVE_URL}">{bi('ร่วมสมทบ', 'Give')}</a> {LANG_TOGGLE}</nav>
 </div>
 {body}
 <footer>
@@ -836,8 +842,8 @@ def build_chapter_body(book: Book, ch: Chapter, prev_link: str, next_link: str, 
     note_count = len(ch.notes)
     study_count = f" ({note_count})" if note_count else ""
 
-    return f"""<p class="eyebrow"><a href="index.html">{html.escape(book.th)} · {html.escape(book.en)}</a></p>
-<h1>{bi(f'บทที่ {ch.number}', f'Chapter {ch.number}')}</h1>
+    return f"""<p class="eyebrow"><a href="./">{html.escape(book.th)} · {html.escape(book.en)}</a></p>
+<h1>{bi(f'{html.escape(book.th)} {ch.number}', f'{html.escape(book.en)} {ch.number}')}</h1>
 <div class="toolbar">
   <button id="view-reading" aria-pressed="true">{bi('อ่าน', 'Reading')}</button>
   <button id="view-study" aria-pressed="false">{bi('ศึกษา', 'Study')}{study_count}</button>
@@ -963,7 +969,7 @@ def main() -> None:
         bdir = DIST / "th" / b.slug
         bdir.mkdir(parents=True)
         struct = load_structure(b.slug)
-        grid = "".join(f'<a href="{c.number}.html">{c.number}</a>' for c in b.chapters)
+        grid = "".join(f'<a href="{c.number}.html" aria-label="{html.escape(b.th)} {c.number}">{c.number}</a>' for c in b.chapters)
         body = (
             f'<p class="eyebrow">{ bi("พันธสัญญาเดิม", "Old Testament") if b.testament == "ot" else bi("พันธสัญญาใหม่", "New Testament") }</p>'
             f"<h1>{html.escape(b.th)}</h1>"
@@ -975,27 +981,30 @@ def main() -> None:
         book_url = f"{SITE_ORIGIN}/th/{b.slug}/"
         urls.append(book_url)
         (bdir / "index.html").write_text(
-            page(f"{b.th} · Eremos Thai Bible", body, 2, canonical=book_url), encoding="utf-8"
+            page(f"{b.th} · Eremos Thai Bible", body, 2, canonical=book_url,
+                 description=f"อ่าน{b.th} ({b.en}) ทั้ง {len(b.chapters)} บท ในพระคัมภีร์ไทยฉบับเอเรโมส เผยแพร่เป็นสาธารณสมบัติ (CC0)"), encoding="utf-8"
         )
         for i, ch in enumerate(b.chapters):
             prev_link = (
                 f'<a href="{b.chapters[i-1].number}.html">← บทที่ {b.chapters[i-1].number}</a>'
-                if i > 0 else f'<a href="index.html">← {html.escape(b.th)}</a>'
+                if i > 0 else f'<a href="./">← {html.escape(b.th)}</a>'
             )
             next_link = (
                 f'<a href="{b.chapters[i+1].number}.html">บทที่ {b.chapters[i+1].number} →</a>'
-                if i < len(b.chapters) - 1 else f'<a href="index.html">{html.escape(b.th)} →</a>'
+                if i < len(b.chapters) - 1 else f'<a href="./">{html.escape(b.th)} →</a>'
             )
             chapter_url = f"{book_url}{ch.number}.html"
+            chapter_json = f"{SITE_ORIGIN}/api/v1/{USFM_BY_SLUG[b.slug]}/{ch.number}.json"
             urls.append(chapter_url)
             (bdir / f"{ch.number}.html").write_text(
                 page(f"{b.th} {ch.number} · Eremos Thai Bible",
                      build_chapter_body(b, ch, prev_link, next_link, struct), 2,
-                     description=chapter_description(b, ch), canonical=chapter_url,
+                     description=chapter_description(b, ch), canonical=chapter_url, chapter_json=chapter_json,
                      jsonld={
                          "@context": "https://schema.org",
                          "@type": "Chapter",
                          "name": f"{b.th} {ch.number} ({b.en} {ch.number})",
+                         "encoding": {"@type": "MediaObject", "encodingFormat": "application/json", "contentUrl": chapter_json},
                          "position": ch.number,
                          "url": chapter_url,
                          "inLanguage": "th",
@@ -1008,7 +1017,7 @@ def main() -> None:
 
     def book_grid(subset: list[Book]) -> str:
         return '<div class="books">' + "".join(
-            f'<a href="th/{b.slug}/index.html">{html.escape(b.th)}<em>{html.escape(b.en)}</em></a>'
+            f'<a href="th/{b.slug}/">{html.escape(b.th)}<em>{html.escape(b.en)}</em></a>'
             for b in subset
         ) + "</div>"
 
@@ -1052,7 +1061,7 @@ slides, a second display, or Chromecast.</p>
   <a class="card" href="{APP_URL}"><b>{bi('อ่านในแอป', 'Read in the app')}</b><span>{bi('ฉบับนี้อยู่ในแอป Eremos ทั้งเล่ม — อ่านแล้วบอกเราว่าตรงไหนสะดุด', 'The whole translation lives in the Eremos app — read it there and tell us where it stumbles.')}</span></a>
   <a class="card" href="{HELP_URL}"><b>{bi('ช่วยตรวจทาน', 'Help review it')}</b><span>{bi('อ่านภาษาไทยได้ใช่ไหม? มาร่วมตรวจทาน — เราต้องการทั้งเจ้าของภาษา ศิษยาภิบาล และผู้อ่านที่ใส่ใจ', 'Read Thai? Join the review — native speakers, pastors, and careful readers all needed.')}</span></a>
   <a class="card" href="{GIVE_URL}"><b>{bi('ร่วมสนับสนุน', 'Support the work')}</b><span>{bi('การถวายช่วยสนับสนุนงานแปลและพันธกิจการสร้างสาวกของเอเรโมส', 'Tax-deductible gifts to Eremos sustain the translation and discipleship ministry.')}</span></a>
-  <a class="card" href="data/index.html"><b>{bi('ใช้ข้อมูล', 'Use the data')}</b><span>{bi('ดาวน์โหลดได้ทุกเล่ม — CC0 ทั้งไฟล์ markdown และ JSON จากคลังข้อมูลเปิด', 'Download every book — CC0, markdown and JSON, straight from the open repository.')}</span></a>
+  <a class="card" href="data/"><b>{bi('ใช้ข้อมูล', 'Use the data')}</b><span>{bi('ดาวน์โหลดได้ทุกเล่ม — CC0 ทั้งไฟล์ markdown และ JSON จากคลังข้อมูลเปิด', 'Download every book — CC0, markdown and JSON, straight from the open repository.')}</span></a>
 </div>
 <section id="books">
   <h2>{bi('พันธสัญญาเดิม', 'Old Testament')}</h2>
@@ -1084,7 +1093,7 @@ slides, a second display, or Chromecast.</p>
 """
     (DIST / "index.html").write_text(
         page("Eremos Thai Bible · พระคัมภีร์ไทยฉบับเอเรโมส", index_body, 0,
-             canonical=f"{SITE_ORIGIN}/"), encoding="utf-8"
+             canonical=f"{SITE_ORIGIN}/", jsonld={"@context": "https://schema.org", **WORK_JSONLD}), encoding="utf-8"
     )
 
     book_links = "".join(
@@ -1216,15 +1225,11 @@ def write_ai_files(books: list["Book"]) -> None:
     """llms.txt, the static verse API (/api/v1/<USFM>/<chapter>.json) and the
     whole-Bible bundle + fingerprints under /data/. Verse text is the same canonical
     text the pages use."""
-    import sys as _sys
-    _sys.path.insert(0, str(ROOT / "scripts"))
-    from export_to_usfm import BOOKS as USFM_BOOKS
-    slug_to_code = {v[0]: c for c, v in USFM_BOOKS.items()}
     (DIST / "llms.txt").write_text(LLMS_TXT, encoding="utf-8")
     api = DIST / "api" / "v1"
     index = []
     for b in books:
-        code = slug_to_code[b.slug]
+        code = USFM_BY_SLUG[b.slug]
         index.append({"usfm": code, "name_en": b.en, "name_th": b.th, "chapters": len(b.chapters),
                       "url": f"{SITE_ORIGIN}/api/v1/{code}/1.json"})
         (api / code).mkdir(parents=True, exist_ok=True)
