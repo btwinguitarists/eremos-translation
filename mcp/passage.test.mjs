@@ -36,3 +36,12 @@ test("a nonexistent verse or incomplete range cannot return a successful quotati
     assert.doesNotMatch(result.content[0].text, /\n\d+ verse /);
   }
 });
+
+test("Thai chapter and verse words preserve range boundaries", async () => {
+  for (const reference of ["สดุดี บทที่ ๒๓ ข้อ ๔ ถึงข้อ ๕", "สดุดีบท23ข้อที่4–5"]) {
+    const result = await retrieve(reference);
+    assert.equal(result.isError, undefined);
+    assert.match(result.content[0].text, /\n4 verse 4\n5 verse 5\n\n/);
+  }
+  assert.equal((await retrieve("สดุดี บทที่ 23 ข้อ 4 ถึง 99")).isError, true);
+});
