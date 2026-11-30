@@ -53,7 +53,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/1corinthians_03.json` | 23 | `6240666bc4fb2439e40bd602294f0e414e510c1560e754e69908d17f01c75f3b` | `b64d4872` |
 | `output/translations/1corinthians_04.json` | 21 | `4536415a447fce88ba361a537b38fc1db66b532761166cd9003558b9bef1f31c` | `b64d4872` |
 | `output/translations/1corinthians_05.json` | 13 | `2b18dd9af8a2a911db5573df7bc1784703ee24cf48cd77470fe68e7d5d782ee1` | `b64d4872` |
-| `output/translations/1corinthians_06.json` | 20 | `98bde3693adc66990cbe7cc07f212506e9425d5e801338c3237e39c3eba977e8` | `f6bc480f` |
+| `output/translations/1corinthians_06.json` | 20 | `9fcc3fdde7578ec497860913e6d2d34c7c282881c09712de02a80cc89e6e01b4` | `f6bc480f` |
 | `output/translations/1corinthians_07.json` | 40 | `af137b17ecbb6e025c0535f9b173647c27688d22720acca6c50e05774d2035bf` | `5e4fac48` |
 | `output/translations/1corinthians_08.json` | 13 | `58c43e14380de6ee2e768bade504059ffebf60b1e3d80df0929508a0969ab81a` | `27a64bff` |
 | `output/translations/1corinthians_09.json` | 27 | `7bc436d223cceca78b7f513aa69d50353a6fc84c0f1422ca9470abc4fb3c3c37` | `b64d4872` |
@@ -68,7 +68,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/1john_02.json` | 29 | `ff195613ac4f985dbe898a1d5db31635bb7812210c84e2b41580926622454ad4` | `cd99b6b7` |
 | `output/translations/1john_03.json` | 24 | `39c8f29c2c26cc2d9437fdf57348986481404ee7db6bc4e27a2719752495449b` | `53678fba` |
 | `output/translations/1john_04.json` | 21 | `a8cd5c599e70d780b8de3ecbc3be371b1f9c38dd3d446b3edf5350573d949f56` | `7df238de` |
-| `output/translations/1john_05.json` | 21 | `a8bcb4fc83f81c354efb472c6a097785589f6e9824cbb11b3263a83431db9edd` | `7040ad9f` |
+| `output/translations/1john_05.json` | 21 | `b641ddf0c448d30bc3e94e6afb934ba28fcfd79ae87a8e4bea12ec052cb3908d` | `7040ad9f` |
 | `output/translations/1kings_01.json` | 53 | `6f7dd08c009b3adb38cd841e1c5a8675c4535d5c260f5b6609f85cf87aab8927` | `32c4b197` |
 | `output/translations/1kings_02.json` | 46 | `ac63c78fa1ee01e45caaaf29499176548fd43990f56574ab016dcff13573a3a9` | `655d0f4e` |
 | `output/translations/1kings_03.json` | 28 | `f048e76835ff0397efe85db8aadf508bde4cb9959acf878febddb0d8b5cb1b3f` | `020e0ba4` |
@@ -393,7 +393,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/exodus_28.json` | 43 | `ad4981bb558989c564f78b0d6ada75f87e08f821cbe1a711bbe44b31bb517067` | `f6ec341f` |
 | `output/translations/exodus_29.json` | 46 | `82caa5085fbbadedfadfd45dcc37cbc2c879af2fd0baa6901600945c4edbc3a2` | `04802d47` |
 | `output/translations/exodus_30.json` | 38 | `c8debee5b854e0cc2f2097f88e090ba808962d0310ae7cfd85f85e21590aba8a` | `1a4178cd` |
-| `output/translations/exodus_31.json` | 18 | `4fd032a679c468f82b06cc45d68f40ca0163fc9dc4911a3fb1d81e5ab37e339a` | `a5346c29` |
+| `output/translations/exodus_31.json` | 18 | `d6c646786b882d465d60d61b314bdfc1d58ac35553e22af8090105a3b9435059` | `a5346c29` |
 | `output/translations/exodus_32.json` | 35 | `a9646123fd389f10eb0a4792f34b79f4d8267fd5d5441a773cd406704c29b1e8` | `a8835f6e` |
 | `output/translations/exodus_33.json` | 23 | `7809ad95a69858671361beff7a2fbe0b6956172aab7ce6790c4e9e3c4e3e3b43` | `a8835f6e` |
 | `output/translations/exodus_34.json` | 35 | `ef85e98527bbc6211564cdd8fc5b4c8200c60f3376dc2ed27271b9796606f685` | `a8835f6e` |
@@ -476,7 +476,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/genesis_07.json` | 24 | `ec6ee1b1dbc413d47a2d274aba2c9c720b530f5787f6d46d19c0774bc3cadb56` | `8493be9a` |
 | `output/translations/genesis_08.json` | 22 | `73681ec9b6c0ab4ffa84f2705056420979a53442f07ac493259c94a6e3724646` | `7040ad9f` |
 | `output/translations/genesis_09.json` | 29 | `1f3fc8b53770717145a7605359566af107c1d6ae72811d36da8a81f33759d75a` | `7040ad9f` |
-| `output/translations/genesis_10.json` | 32 | `ee636c3a0ae14411ad8a03a5bfa6b7c23041458e2ec5c3c8d9243743197a85ad` | `d03c3a1a` |
+| `output/translations/genesis_10.json` | 32 | `f8c76600f2bc2c05b8fc508804001fc43e57ce4cf22755a13ef5132560c18fcc` | `d03c3a1a` |
 | `output/translations/genesis_11.json` | 32 | `3fe38fbf6dab139a0a97e5aa3f6a2dec1986dba747c05614881da081eb7ef7e0` | `d03c3a1a` |
 | `output/translations/genesis_12.json` | 20 | `921f4f7aad35cc2825e681a2b1df0a303d17fe69b69fbed9ce246c46521d34f2` | `7040ad9f` |
 | `output/translations/genesis_13.json` | 18 | `ba0f6cdcbd64277e8d27fe685b67c0e634771ce68ca73bc53d7f8b1ca293c999` | `7040ad9f` |
@@ -725,7 +725,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/john_05.json` | 46 | `fd32864e7844c90e7ce3ad4ae7fa6a5a6c2cc880c1d0f31f5d467c56cb124468` | `d03c3a1a` |
 | `output/translations/john_06.json` | 71 | `80c655036905c20f77f64c79842ac403427ba67c45a726f4966f7adb3f6c3c0e` | `d03c3a1a` |
 | `output/translations/john_07.json` | 53 | `c17d2d8ccaf0dc3a56bd83b2eecc00ac60c78b892fb65168cb91766612e1b699` | `d03c3a1a` |
-| `output/translations/john_08.json` | 59 | `f050d66ecb9a32e1fc772e4abd4a89b61a281f319b2fda66eeb77a388eb0c57c` | `d03c3a1a` |
+| `output/translations/john_08.json` | 59 | `d1919777e42a28c002889e2530657123d4e91505d9bdd40906fec1cf9c52e7c4` | `d03c3a1a` |
 | `output/translations/john_09.json` | 41 | `e1b930161979919531cfe3c84d3f3bf295704a41242b3b7c00bbd153ffb695a2` | `d03c3a1a` |
 | `output/translations/john_10.json` | 42 | `9c2ff90c35fe3362a27e7ec07382366d72324f4eae39673650d5f7e2bcd1163c` | `b64d4872` |
 | `output/translations/john_11.json` | 57 | `e476b313e425c845f14b378821d3d01429351853cc2bdf23faaea0819796a466` | `cf6bd38f` |
@@ -734,7 +734,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/john_14.json` | 31 | `89ff25e7c1411959ff9527ca2a566a0cea3ff713dffcf8b198c91f7fcdf52f71` | `7040ad9f` |
 | `output/translations/john_15.json` | 27 | `ecb7739e6726fc45c10e27881d556f7e013a695124dc91c5f12de1e8a780244d` | `53678fba` |
 | `output/translations/john_16.json` | 33 | `935461a9ca96d8b1600cfe2821d7d705c8300ec7e964b68f8796bd0cd7771b26` | `8586ed56` |
-| `output/translations/john_17.json` | 26 | `59cddea3f3f9129580e37c69fb24cc5bc6abe3fd6d23f39f889ecdc448b4494b` | `0c41b77e` |
+| `output/translations/john_17.json` | 26 | `d0f25b5bc0c3cdb81ba93968fa4ce6945bf409a1dd8dd3b95212ef93a384694a` | `0c41b77e` |
 | `output/translations/john_18.json` | 40 | `c2ac0cd379ddf9ac708e33a285aadd61b13fc9bf00de471fe6ccfda6aede71c6` | `1ec0a338` |
 | `output/translations/john_19.json` | 42 | `a14761a864c38720c4a84696b37440490bdc5e64ade11951baa45390082685cf` | `c23d3a49` |
 | `output/translations/john_20.json` | 31 | `7dabeed7d4f984f5bc9ac7de5c938720e37a48a0c9372d0fd5c701e31164dd7c` | `b64d4872` |
@@ -835,15 +835,15 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/luke_12.json` | 59 | `394a1fee5b3db9001f046a94d8465c42937d5c456886f500a8c4c4816ef0a3c4` | `7040ad9f` |
 | `output/translations/luke_13.json` | 35 | `01ce27008c40b82ac9176d1dc0cb593407fc8403f3ea0b0763c8dcd8b1740c6f` | `d03c3a1a` |
 | `output/translations/luke_14.json` | 35 | `a9f2aef8ac8bb76e634fc07b7c10a68aad936b9802f9d9f01d11caa613e1d2e7` | `d03c3a1a` |
-| `output/translations/luke_15.json` | 32 | `eb09d1a3915ef5e44e634799a23498fec5a9df06b4c468758d8e9dd8aca10f14` | `d03c3a1a` |
+| `output/translations/luke_15.json` | 32 | `14d6437d576fc6bb624491afc32b71520ba4c46d399533474bba5ef98611fc4c` | `d03c3a1a` |
 | `output/translations/luke_16.json` | 31 | `cc0c85da49de3b3597c5908a2a8322ea850213d8680539f96a322af4d086e663` | `7040ad9f` |
 | `output/translations/luke_17.json` | 36 | `ffd3dadc947ec357e97417fb45809420ff43be73f6ebe13cfb06b8b8e0443a7e` | `7040ad9f` |
 | `output/translations/luke_18.json` | 43 | `ff95059f8a8b7b966abb7df551a1f026008ecb898e4569c18b37f8ff8f9fefdf` | `d03c3a1a` |
 | `output/translations/luke_19.json` | 48 | `436ad54b52fc0248967ddb8c03737b445f63896b3727780fae2e3a84530ab88d` | `d03c3a1a` |
 | `output/translations/luke_20.json` | 47 | `c5e85be460823e2b5acd9380e54f9535197bf2fda6a523cf79cbb9f446da86ca` | `cf6bd38f` |
 | `output/translations/luke_21.json` | 38 | `23b0733128fb12be4faedb0dd17b8ab37dfdd75c04dca6b3a3d953e660f76a48` | `d03c3a1a` |
-| `output/translations/luke_22.json` | 71 | `8b078a9beda22bbf4bf3f1b84cdecb6e5c92dda1213ca6b0091ac9689379ecf0` | `d03c3a1a` |
-| `output/translations/luke_23.json` | 55 | `18f6f9bb2b75233b21009e56758985563070689dd972e09cc5883e2de00b0634` | `421ea6fc` |
+| `output/translations/luke_22.json` | 71 | `896d029b85dc0971478fc87bf519b7baa6872e9be751b15973b36d4d9612ef73` | `d03c3a1a` |
+| `output/translations/luke_23.json` | 55 | `b3ef76c9b458f7993f65ee0f5cfcd77be1f54ef68f3684095d20a5fec5dc4b4a` | `421ea6fc` |
 | `output/translations/luke_24.json` | 53 | `a9d3243dab523eee552b2e84a139723e8d7e417361cf1dd5e6c17d924c2b1a7a` | `7040ad9f` |
 | `output/translations/malachi_01.json` | 14 | `a73ecacab8ab4d28ae904a457f49e894de5bdb77c74497a909e01005555d022b` | `5078c2e8` |
 | `output/translations/malachi_02.json` | 17 | `7304f706aba3c861237622c7a6da946f54b8cec50d2659897c4955cc37347e07` | `66c79d55` |
@@ -1138,9 +1138,9 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/psalms_97.json` | 12 | `af3c5e478345a5b44229f2cca503658ee878db449bf1d017164bf72839f98233` | `e85ada53` |
 | `output/translations/psalms_98.json` | 9 | `515b7e00f7ddc8e2aa10486643c060740160f191a753155f78ca5c9ac2175d08` | `e5eaeae6` |
 | `output/translations/psalms_99.json` | 9 | `5617000221fa877be526d5dd7ae464a0bace451ee7009c37a2f749c35bf90faf` | `a29fb8a6` |
-| `output/translations/revelation_01.json` | 20 | `23c556483a074fb98a5f569d40fbbf3c799536caab6072860ed3e9ff6c1d91ab` | `b71f5a2b` |
+| `output/translations/revelation_01.json` | 20 | `8d286ac330ab123bd74048e46eb389a7687fb16252e2d5570a28b5f810bc864f` | `b71f5a2b` |
 | `output/translations/revelation_02.json` | 29 | `6bbd8cf1a7fe8488af5a80c5e735b9c2e2d61839fd5a4f30c638abd780bf6976` | `b64d4872` |
-| `output/translations/revelation_03.json` | 22 | `9a506f95e9478fa4a1a112d275b47bc57a31bc5d3aa1d0dc3841abf1d37ca482` | `d03c3a1a` |
+| `output/translations/revelation_03.json` | 22 | `013b27bb9c81562af7b914f46ffeeb1868f611f8929110ff6f6e8de12c2f7685` | `d03c3a1a` |
 | `output/translations/revelation_04.json` | 11 | `41b6c2cb4fec6c763e4f6d07c91c8ee8d52876862d8040b20b4036a061882abc` | `b64d4872` |
 | `output/translations/revelation_05.json` | 14 | `edb2bf1b217070dda21071687ce571960d56bffbda0d7074e4dec667cf8e1a73` | `b64d4872` |
 | `output/translations/revelation_06.json` | 17 | `317a6c22cdd3210140e0164b0ac48495f89272efea45922798f7b407f1bedd0b` | `b64d4872` |
@@ -1150,7 +1150,7 @@ shasum -a 256 output/translations/mark_06.json
 | `output/translations/revelation_10.json` | 11 | `628eb3f0341b94af10259a14a4921c4ff99a04d52c8b739adb5552b99b86966a` | `f6bc480f` |
 | `output/translations/revelation_11.json` | 19 | `5a462509073406b9ebf025734d4ec0875a55899be68bb25eb46bc924b68b7671` | `f6bc480f` |
 | `output/translations/revelation_12.json` | 18 | `c5d3c62e73e90a16009098919d94a25143104d124f2071e55e42ae68edc16f0d` | `982b79de` |
-| `output/translations/revelation_13.json` | 18 | `91ddf5a573c4d9b5e08749489a06357b440824e44e0981a3a0e38500109c3965` | `c04d139d` |
+| `output/translations/revelation_13.json` | 18 | `3cb53a983927769b73c7a27dc0f76c20386f61ae27875695c6a5445ccb5637d9` | `c04d139d` |
 | `output/translations/revelation_14.json` | 20 | `d27c1eb39ae67adc146e6a7b0964bf65436a460cf0d08593f0fb941d6e65eaf8` | `b64d4872` |
 | `output/translations/revelation_15.json` | 8 | `83514d00b08a603488c583efe567f68fb67f9a4cf149ff9a380e058f09c8a743` | `90956999` |
 | `output/translations/revelation_16.json` | 21 | `416b82e2eed43556a95ab72544ce7e15c69ffd60c5267c3831f8b9627dacfd46` | `b64d4872` |
