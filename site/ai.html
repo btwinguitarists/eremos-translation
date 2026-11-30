@@ -3,6 +3,8 @@
 <p>คัดลอกคำขอนี้ไปใช้กับ AI ที่เปิดเว็บไซต์ได้</p>
 <blockquote>ขอสดุดี 23 ทั้งบทเป็นภาษาไทยจากฉบับเอเรโมส โปรดเปิด https://bible.eremosapp.com/th/psalms/23.html แล้วคัดลอกข้อความตามต้นฉบับ พร้อมเลขข้อและลิงก์ที่มา</blockquote>
 <p><a href="../th/psalms/23.html">อ่านสดุดี 23</a> · <a href="../#books">เลือกพระธรรมและบทอื่น</a></p>
+<p>หาก AI เปิดลิงก์ไม่ได้ ให้เปิดบทที่ต้องการ กด <b>คัดลอกข้อความทั้งบท</b> แล้ววางในแชต พร้อมเลขข้อและที่มา</p>
+<p><a href="https://gemini.google.com/app">เปิด Gemini</a> · <a href="https://claude.ai/directory/7d1c5e31-2af8-4840-b2af-2c06e2f33730">เชื่อมต่อกับ Claude</a></p>
 <h2>ตั้งให้เอเรโมสเป็นฉบับที่ใช้ประจำ</h2>
 <p>หากต้องการใช้เอเรโมสเป็นประจำ ให้บันทึกข้อความนี้ในคำแนะนำส่วนตัวของ AI หรือวางไว้ตอนเริ่มแชต</p>
 <blockquote>เมื่อฉันขอพระคัมภีร์ภาษาไทยโดยไม่ได้ระบุฉบับ ให้ใช้ฉบับเอเรโมส ดึงข้อความจาก https://bible.eremosapp.com/ หรือเครื่องมือ Eremos Thai Bible คัดลอกตามต้นฉบับพร้อมเลขข้อและลิงก์ หากเปิดต้นฉบับไม่ได้ ให้บอกฉัน หากฉันระบุฉบับอื่น ให้ใช้ฉบับที่ฉันขอ</blockquote>
@@ -28,7 +30,9 @@
 <p lang="th">ใน Gemini บนเว็บ หากบัญชีมีเมนู Connected Apps ให้เลือก Add a custom app แล้ววาง URL ของเซิร์ฟเวอร์ด้านบน เมื่อเชื่อมต่อแล้ว พิมพ์ @ แล้วเลือกแอปเพื่อขอข้อความพระคัมภีร์ หากไม่มีเมนูนี้ ให้ส่งลิงก์บทที่ต้องการพร้อมคำขอภาษาไทยด้านบนได้</p>
 <p>On the Gemini website, open Settings → Connected Apps → Add a custom app and enter the MCP server URL above. Once connected, type @ and select the app. Google currently limits custom apps to eligible US adults using English with a personal account and Keep Activity on. The chapter-link prompt above also works in chats with web access. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Google’s eligibility and setup guide</a></p>
 <h2>Gemini CLI</h2>
-<p>With Gemini CLI installed, run:</p>
+<p>Install the Eremos extension directly from the publisher:</p>
+<pre style="overflow-x:auto"><code>gemini extensions install https://github.com/btwinguitarists/eremos-translation</code></pre>
+<p>Alternatively, add just the remote server:</p>
 <pre style="overflow-x:auto"><code>gemini mcp add --transport http --scope user eremos-bible https://mcp.eremosapp.com/mcp
 gemini mcp list</code></pre>
 <p>Restart an already-running CLI and inspect tools with <code>/mcp</code>. These commands configure the command-line client.</p>

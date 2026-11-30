@@ -395,6 +395,31 @@ PRESENT_JS = r"""
   var dataEl = document.getElementById('chapter-data');
   if (!dataEl) return;
   var DATA = JSON.parse(dataEl.textContent); // {slug, th, en, ch, verses:[{n,t}]}
+  var copyChapter = document.getElementById('copy-chapter');
+  if (copyChapter) {
+    copyChapter.hidden = false;
+    copyChapter.addEventListener('click', async function () {
+      var lines = DATA.verses.map(function (verse) { return verse.n + ' ' + verse.t; });
+      if (DATA.superscription) lines.unshift(DATA.superscription);
+      var source = document.querySelector('link[rel="canonical"]').href;
+      var text = [DATA.th + ' ' + DATA.ch + ' · พระคัมภีร์ไทยฉบับเอเรโมส',
+                  ...lines, '', 'ฉบับร่าง · CC0', source].join('\n');
+      var thai = document.documentElement.dataset.lang !== 'en';
+      var status = document.getElementById('copy-chapter-status');
+      var manual = document.getElementById('copy-chapter-manual');
+      try {
+        await navigator.clipboard.writeText(text);
+        manual.hidden = true;
+        status.textContent = thai ? 'คัดลอกแล้ว' : 'Chapter copied';
+      } catch {
+        manual.value = text;
+        manual.hidden = false;
+        manual.focus();
+        manual.select();
+        status.textContent = thai ? 'เลือกข้อความไว้แล้ว กดคัดลอกได้เลย' : 'Text selected. Choose Copy.';
+      }
+    });
+  }
   var params = new URLSearchParams(location.search);
   var SB = window.__EREMOS_SB || null;
   var localCH = 'eremos-present:' + DATA.slug + ':' + DATA.ch;
@@ -835,7 +860,7 @@ def build_chapter_body(book: Book, ch: Chapter, prev_link: str, next_link: str, 
     study = "\n".join(study_parts)
 
     chapter_data = json.dumps(
-        {"slug": book.slug, "th": book.th, "en": book.en, "ch": ch.number,
+        {"slug": book.slug, "th": book.th, "en": book.en, "ch": ch.number, "superscription": ch.superscription,
          "verses": [{"n": n, "t": t} for n, t in ch.verses]},
         ensure_ascii=False, separators=(",", ":"),
     )
@@ -852,6 +877,9 @@ def build_chapter_body(book: Book, ch: Chapter, prev_link: str, next_link: str, 
   <button id="view-study" aria-pressed="false">{bi('ศึกษา', 'Study')}{study_count}</button>
   <button id="present-start" class="present-btn">{bi('▶ นำเสนอ', '▶ Present')}</button>
 </div>
+<div><button hidden id="copy-chapter">{bi('คัดลอกข้อความทั้งบท', 'Copy chapter text')}</button>
+<span id="copy-chapter-status" role="status"></span>
+<textarea hidden readonly id="copy-chapter-manual" aria-label="ข้อความพระคัมภีร์ / Chapter text"></textarea></div>
 <div class="prose" id="reading">{reading}</div>
 <div id="study" hidden>
 {study}

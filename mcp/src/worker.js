@@ -85,7 +85,10 @@ function findBook(name) {
 
 // "John 3:16-18", "ยอห์น 3:16", "1 Cor 13", "Ps 23:1-3", "JHN 3:16–4:2" is NOT supported (one chapter only).
 function parseReference(ref) {
-  const s = String(ref || "").trim().replace(/[๐-๙]/g, (digit) => String(digit.charCodeAt(0) - 0x0e50)).replace(/[–—]/g, "-");
+  const s = String(ref || "").trim().replace(/[๐-๙]/g, (digit) => String(digit.charCodeAt(0) - 0x0e50)).replace(/[–—]/g, "-")
+    .replace(/บท(?:ที่)?\s*(?=\d)/g, " ")
+    .replace(/(\d)\s*ข้อ(?:ที่)?\s*(?=\d)/g, "$1:")
+    .replace(/(\d)\s*ถึง\s*(?:ข้อ(?:ที่)?\s*)?(?=\d)/g, "$1-");
   const m = s.match(/^(.+?)\s*(\d+)(?:\s*:\s*(\d+)(?:\s*-\s*(\d+))?)?\s*$/);
   if (!m) return { error: `Couldn't read "${ref}". Try a form like "John 3:16" or "ยอห์น 3".` };
   const book = findBook(m[1]);
