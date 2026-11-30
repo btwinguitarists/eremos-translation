@@ -30,12 +30,11 @@
 <p lang="th">ใน Gemini บนเว็บ หากบัญชีมีเมนู Connected Apps ให้เลือก Add a custom app แล้ววาง URL ของเซิร์ฟเวอร์ด้านบน เมื่อเชื่อมต่อแล้ว พิมพ์ @ แล้วเลือกแอปเพื่อขอข้อความพระคัมภีร์ หากไม่มีเมนูนี้ ให้ส่งลิงก์บทที่ต้องการพร้อมคำขอภาษาไทยด้านบนได้</p>
 <p>On the Gemini website, open Settings → Connected Apps → Add a custom app and enter the MCP server URL above. Once connected, type @ and select the app. Google currently limits custom apps to eligible US adults using English with a personal account and Keep Activity on. The chapter-link prompt above also works in chats with web access. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Google’s eligibility and setup guide</a></p>
 <h2>Gemini CLI</h2>
-<p>Install the Eremos extension directly from the publisher:</p>
-<pre style="overflow-x:auto"><code>gemini extensions install https://github.com/btwinguitarists/eremos-translation</code></pre>
-<p>Alternatively, add just the remote server:</p>
+<p>Connect directly to the public server:</p>
 <pre style="overflow-x:auto"><code>gemini mcp add --transport http --scope user eremos-bible https://mcp.eremosapp.com/mcp
 gemini mcp list</code></pre>
 <p>Restart an already-running CLI and inspect tools with <code>/mcp</code>. These commands configure the command-line client.</p>
+<p>For an extension install, <a href="eremos-thai-bible-gemini.zip">download the Gemini extension</a>, extract it into an empty folder, then run <code>gemini extensions install ./eremos-thai-bible-gemini</code> from its parent directory, using the extracted folder’s name.</p>
 <h2>Try a passage</h2>
 <blockquote>Use Eremos Thai Bible to retrieve John 3:16–18. Quote the returned Thai exactly, name the translation, include the source link, and mention its draft-under-review status.</blockquote>
 <p>Compare with <a href="../th/john/3.html#v16">John 3:16 in the reader</a>. You can also ask it to list available books, search for <span lang="th">ความรัก</span>, or show the published notes for a single verse. Keep interpretations separate from the quoted text.</p>
