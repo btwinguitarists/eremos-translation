@@ -33,6 +33,7 @@ import os
 import re
 import shutil
 import sys
+import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlencode
@@ -1201,6 +1202,9 @@ public domain, no attribution required (though we love hearing what you build).<
     plugin_builder = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(plugin_builder)
     plugin_builder.build(DIST / "ai")
+    with zipfile.ZipFile(DIST / "ai" / "eremos-thai-bible-gemini.zip", "w") as archive:
+        archive.writestr(zipfile.ZipInfo("gemini-extension.json"),
+                         (ROOT / "gemini-extension.json").read_bytes())
     shutil.copyfile(ROOT / "mcp" / "connector-walkthrough.mp4", DIST / "ai" / "connector-walkthrough.mp4")
     # Keep existing versioned download links and their original checksums usable.
     with (DIST / "ai" / "SHA256SUMS").open("a", encoding="utf-8") as checksums:
