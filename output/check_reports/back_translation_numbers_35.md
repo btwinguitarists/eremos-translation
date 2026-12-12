@@ -5,8 +5,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 - Verses checked: 34
 - Missing back-translations: **0**
 - Flagged (low similarity AND no rationale): **0**
-- Low similarity but with rationale: 4
-- Acceptable similarity: 30
+- Low similarity but with rationale: 3
+- Acceptable similarity: 31
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
@@ -22,11 +22,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และชุมชนจะช่วยผู้ฆ่าจากมือของผู้แก้แค้นเลือด และชุมชนจะคืนเขากลับไปยังเมืองลี้ภัยของเขาที่เขาหนีไป และเขาจะพำนักในที่นั้นจนถึงการตายของมหาปุโรหิต ผู้ได้รับการเจิมด้วยน้ำมันบริสุทธิ์
   - Back: 'And the congregation shall save the manslayer from the hand of the avenger of blood; and the congregation shall return him to the city of his refuge to which he fled; and he shall dwell in it until the death of the high priest who was anointed with the holy oil.'
   - BSB:  The assembly is to protect the manslayer from the hand of the avenger of blood. Then the assembly will return him to the city of refuge to which he fled, and he must live there until the death of the high priest, who was anointed with the holy oil.
-- **NUM 35:30** (sim=0.31)
-  - Thai: ทุกคนที่ฆ่าคน ฆาตกรจะถูกประหารชีวิตตามคำพยานทั้งหลาย และพยานหนึ่งคนจะไม่ตอบเรื่องชีวิตเพื่อตาย
-  - Back: 'Everyone who strikes a soul — according to the mouth of witnesses the murderer shall be killed; and one witness shall not testify against a soul for death.'
-  - BSB:  If anyone kills a person, the murderer is to be put to death on the testimony of the witnesses. But no one is to be put to death based on the testimony of a lone witness.
 
 ## Acceptable
 
-30 verses passed the similarity threshold without issue.
+31 verses passed the similarity threshold without issue.

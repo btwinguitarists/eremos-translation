@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: 'As you rebelled against My mouth in the Wilderness of Zin, in the strife of the congregation, and failed to show My holiness at the waters before their eyes; these are the waters of Meribah-Kadesh, the Wilderness of Zin.'
   - BSB:  for when the congregation contended in the Wilderness of Zin, both of you rebelled against My command to show My holiness in their sight regarding the waters.” Those were the waters of Meribah in Kadesh, in the Wilderness of Zin.
 - **NUM 27:21** (sim=0.27)
-  - Thai: เขาจะยืนต่อหน้าเอเลอาซาร์ปุโรหิต ผู้ที่จะถามคำแนะนำสำหรับเขาโดยคำพิพากษาของอูริมต่อพระพักตร์องค์พระผู้เป็นเจ้า ตามพระดำรัสของเขา พวกเขาจะออกไปและเข้ามา ทั้งเขา บุตรอิสราเอลทั้งหมดที่อยู่กับเขา และชุมชนทั้งหมด”
+  - Thai: เขาจะยืนต่อหน้าเอเลอาซาร์ปุโรหิต ผู้ที่จะถามคำแนะนำสำหรับเขาโดยคำพิพากษาของอูริมต่อพระพักตร์องค์พระผู้เป็นเจ้า พวกเขาจะออกไปตามคำสั่งนั้นและกลับเข้ามาตามคำสั่งนั้น ทั้งเขา บุตรอิสราเอลทั้งหมดที่อยู่กับเขา และชุมชนทั้งหมด”
   - Back: 'And before Eleazar the priest he shall stand, and he shall ask for him by the judgment of the Urim before the LORD; according to his mouth they shall go out, and according to his mouth they shall come in — he, and all the sons of Israel with him, and all the congregation.'
   - BSB:  He shall stand before Eleazar the priest, who will seek counsel for him before the LORD by the judgment of the Urim. At his command, he and all the Israelites with him—the entire congregation—will go out and come in.”
 
