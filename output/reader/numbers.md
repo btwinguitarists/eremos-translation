@@ -1032,7 +1032,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > _บริบท: **SECOND-MONTH PASSOVER PROVISION.** กฎเสริม: ผู้ที่ไม่สามารถถือปัสกาในเดือนหนึ่ง (เพราะมลทินหรือเดินทาง) สามารถถือในเดือนสอง._
 
-**11** ในวันที่สิบสี่ของเดือนที่สอง ระหว่างเวลาเย็น พวกเขาจะถือปัสกา และจะกินลูกแกะพร้อมกับขนมปังไร้เชื้อและผักขม
+**11** ในวันที่สิบสี่ของเดือนที่สอง ระหว่างเวลาเย็น พวกเขาจะถือปัสกา และจะกินเนื้อสัตว์พร้อมกับขนมปังไร้เชื้อและผักรสขม
 
 **12** พวกเขาจะไม่เก็บอะไรของมันไว้ถึงเช้า และจะไม่หักกระดูกใด ๆ ของมัน พวกเขาจะถือปัสกาตามกฎทั้งหมดของปัสกา
 
@@ -3634,7 +3634,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/numbers_06.json` | `575d0a98d3c09c37d1379e2d9157838e269f5c65f7285470a91c7b8844afdcbd` |
 | `output/translations/numbers_07.json` | `399fff73b21f192eb628e38b78dc4935d5ea38432d5f081eed53b0756a7f2dfc` |
 | `output/translations/numbers_08.json` | `9c0b40b9789ae9eb306a29aae6dce48867ecd45fd6c3958abcf4fbb1da9321b1` |
-| `output/translations/numbers_09.json` | `bf73fd776966e01c81abe316f89cc351f7cd687cea49ecaf99f2890987b07a2c` |
+| `output/translations/numbers_09.json` | `59f197049cfa7ec6b1aec9dcec3af33534a94de81e190efd772f594ebc4bbc19` |
 | `output/translations/numbers_10.json` | `80043c453dfcd99d1ebfe28399cd117031ffcaefe0e34194ab66595c00801e81` |
 | `output/translations/numbers_11.json` | `4c84fcfb8a1609b7fb36c217f0d561c9602f2e4bded783ccd9966134ecea5221` |
 | `output/translations/numbers_12.json` | `48407b9b096ca7161bce2e38b814ee208b1f2981d093899e73c6637d9a595e39` |
