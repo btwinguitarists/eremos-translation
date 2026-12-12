@@ -18,9 +18,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และฟีเนหัสบุตรเอเลอาซาร์บุตรอาโรนยืนต่อพระพักตร์หีบในวันเหล่านั้น) พูดว่า "ข้าพระองค์จะออกไปทำสงครามกับลูกหลานเบนยามิน พี่น้องของข้าพระองค์ อีกหรือ ข้าพระองค์ควรจะหยุดหรือไม่" และองค์พระผู้เป็นเจ้าตรัสว่า "จงขึ้นไปเถิด เพราะพรุ่งนี้เราจะมอบเขาในมือของเจ้า"
   - Back: And Phinehas son of Eleazar son of Aaron was standing before it in those days, saying, 'Shall I again go out for war with the sons of Benjamin my brother, or shall I cease?' And the LORD said, 'Go up, for tomorrow I will give him into your hand.'
   - BSB:  and Phinehas son of Eleazar, the son of Aaron, served before it.) The Israelites asked, “Should we again go out to battle against our brothers the Benjamites, or should we stop?” The LORD answered, “Fight, for tomorrow I will deliver them into your hand.”
-- **JDG 20:31** (sim=0.26)
-  - Thai: และลูกหลานเบนยามินออกมาต้อนต่อประชาชน พวกเขาถูกชักออกห่างจากเมือง และพวกเขาเริ่มฆ่าผู้บาดเจ็บในประชาชนเหมือนครั้งก่อนๆ ในทางทั้งหลาย ซึ่งทางหนึ่งขึ้นไปเบธเอล อีกทางหนึ่งไปกิเบอาห์ในทุ่ง ประมาณสามสิบคนในอิสราเอล
-  - Back: The sons of Benjamin came out against the people; they were drawn from the city. They began to strike from the people slain as time after time, on the roads — one going up to Bethel and one to Gibeah in the field — about thirty men in Israel.
+- **JDG 20:31** (sim=0.29)
+  - Thai: และลูกหลานเบนยามินออกมาเผชิญหน้ากับประชาชน พวกเขาถูกชักออกห่างจากเมือง และพวกเขาเริ่มฆ่าคนในกองทัพอิสราเอลเหมือนครั้งก่อน ๆ ตามถนนสองสาย ซึ่งทางหนึ่งขึ้นไปเบธเอล อีกทางหนึ่งไปกิเบอาห์ในทุ่ง มีชาวอิสราเอลตายประมาณสามสิบคน
+  - Back: The sons of Benjamin came out against the people; they were drawn from the city. They began to kill some of the people as before, on the roads — one going up to Bethel and one to Gibeah in the field — about thirty men in Israel.
   - BSB:  The Benjamites came out against them and were drawn away from the city. They began to attack the people as before, killing about thirty men of Israel in the fields and on the roads, one of which led up to Bethel and the other to Gibeah.
 - **JDG 20:48** (sim=0.22)
   - Thai: และชายของอิสราเอลก็หันกลับมาต่อลูกหลานเบนยามิน และตีพวกเขาด้วยคมดาบ ตั้งแต่เมืองทั้งเมืองจนถึงสัตว์ใช้งาน จนถึงทุกอย่างที่พบ และยังเผาเมืองทั้งหมดที่พวกเขาพบด้วยไฟ

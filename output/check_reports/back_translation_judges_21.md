@@ -18,9 +18,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และจงดูเถิด เมื่อบุตรสาวของชาวชิโลห์ออกมาเต้นรำในวงเต้น พวกเจ้าจงออกมาจากไร่องุ่นและจับให้พวกเจ้าทุกคนซึ่งภรรยาของเขาจากบุตรสาวของชิโลห์ และจงไปสู่แผ่นดินของเบนยามิน
   - Back: 'And you shall see, and behold, if the daughters of Shiloh come out to dance in the dances, you shall come out from the vineyards, and you shall seize for yourselves each man his wife from the daughters of Shiloh, and go to the land of Benjamin.'
   - BSB:  and watch. When you see the daughters of Shiloh come out to perform their dances, each of you is to come out of the vineyards, catch for himself a wife from the daughters of Shiloh, and go to the land of Benjamin.
-- **JDG 21:22** (sim=0.03)
-  - Thai: และเป็นไปว่าเมื่อบิดาของพวกนางหรือพี่น้องของพวกนางมาเพื่อร้องเรียนต่อพวกเรา พวกเราจะพูดต่อพวกเขาว่า 'จงให้แก่พวกเราเพื่อพวกเขา เพราะพวกเราไม่ได้รับภรรยาให้แต่ละคนในการสงคราม เพราะพวกท่านเองไม่ได้ให้พวกเขาแก่พวกเขา — ขณะนี้พวกท่านจะมีความผิด'"
-  - Back: 'And it shall be when their fathers or their brothers come to complain to us, we shall say to them, Give to us them, because we did not receive each man a wife in the war, because you did not give to them — it is a time you would be guilty.'
+- **JDG 21:22** (sim=0.20)
+  - Thai: เมื่อบิดาหรือพี่น้องของพวกนางมาร้องเรียนกับพวกเรา พวกเราจะพูดต่อพวกเขาว่า 'ขอโปรดเห็นแก่พวกเรา ยอมให้หญิงเหล่านี้อยู่กับชาวเบนยามินเถิด เพราะในการสงครามพวกเราหาภรรยาให้พวกเขาได้ไม่ครบทุกคน พวกท่านไม่ได้เป็นผู้ยกหญิงเหล่านี้ให้พวกเขา ถ้าพวกท่านยกให้เอง ตอนนี้พวกท่านก็คงมีความผิด'"
+  - Back: When their fathers or brothers come to complain to us, we will say to them, “Please do us a favor and let these women stay with the Benjaminites. We could not get wives for all of them in the war. You did not give these women to them yourselves. Had you done so, you would now be guilty.”
   - BSB:  When their fathers or brothers come to us to complain, we will tell them, ‘Do us a favor by helping them, since we did not get wives for each of them in the war. Since you did not actually give them your daughters, you have no guilt.’”
 
 ## Acceptable
