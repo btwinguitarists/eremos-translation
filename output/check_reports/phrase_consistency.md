@@ -175,7 +175,7 @@
 ## אֲנִי יְהוָה (I-am-YHWH Holiness/recognition formula) → องค์พระผู้เป็นเจ้า (leitwort divine name)
 **Doc:** `i_am_yhwh_holiness_formula_2026-05.md`  
 **Expected Thai contains:** `องค์พระผู้เป็นเจ้า`  
-**Total matching verses:** 131
+**Total matching verses:** 131  
 **OK:** 131 · **Excepted:** 0 · **Violations:** 0
 
 ## כַּפֹּרֶת (kapporet — mercy seat / cover of ark)
