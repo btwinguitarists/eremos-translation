@@ -39,7 +39,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: 'Why will you kick at my sacrifice and at my offering that I commanded for the dwelling place? And you have honored your sons more than me, to make yourselves fat from the firstfruits of every offering of Israel my people.'
   - BSB:  Why then do you kick at My sacrifice and offering that I have prescribed for My dwelling place? You have honored your sons more than Me by fattening yourselves with the best of all the offerings of My people Israel.’
 - **1SA 2:30** (sim=0.28)
-  - Thai: เพราะฉะนั้นองค์พระผู้เป็นเจ้า พระเจ้าของอิสราเอล ตรัสว่า 'พูดเราได้พูดว่าบ้านของเจ้าและบ้านของบิดาของเจ้าจะเดินต่อพระพักตร์เราจนถึงนิรันดร์ แต่บัดนี้องค์พระผู้เป็นเจ้าตรัสว่า ห่างไกลแก่เรา เพราะผู้ที่ให้เกียรติเราเราจะให้เกียรติ และผู้ที่ดูหมิ่นเราพวกเขาจะถูกดูหมิ่น
+  - Thai: เพราะฉะนั้นองค์พระผู้เป็นเจ้า พระเจ้าของอิสราเอล ตรัสว่า เราเคยกล่าวไว้อย่างแน่นอนว่าบ้านของเจ้าและบ้านของบิดาของเจ้าจะเดินต่อพระพักตร์เราจนถึงนิรันดร์ แต่บัดนี้องค์พระผู้เป็นเจ้าตรัสว่า ขออย่าให้เป็นเช่นนั้นเลย เพราะผู้ที่ให้เกียรติเรา เราจะให้เกียรติ และผู้ที่ดูหมิ่นเราพวกเขาจะถูกดูหมิ่น
   - Back: 'Therefore, declaration of the LORD God of Israel: I surely said that your house and the house of your father would walk before my face forever. But now, declaration of the LORD: far be it from me, for those who honor me I will honor, and those who despise me will be lightly esteemed.'
   - BSB:  Therefore, the LORD, the God of Israel, declares: ‘I did indeed say that your house and the house of your father would walk before Me forever. But now the LORD declares: Far be it from Me! For I will honor those who honor Me, but those who despise Me will be disdained.
 
