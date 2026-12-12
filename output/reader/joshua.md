@@ -1335,7 +1335,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 **12** แต่ลูกหลานของมนัสเสห์ไม่สามารถยึดเมืองเหล่านี้ได้ เพราะชาวคานาอันมุ่งมั่นจะอยู่อาศัยในแผ่นดินนี้
 
-**13** แต่เมื่อชนชาติอิสราเอลแข็งแกร่งขึ้น พวกเขาก็ทำให้ชาวคานาอันเป็นแรงงานบังคับ แต่ไม่ได้ขับไล่พวกเขาออกอย่างสมบูรณ์
+**13** แต่เมื่อชนชาติอิสราเอลแข็งแกร่งขึ้น พวกเขาก็ทำให้ชาวคานาอันเป็นแรงงานบังคับ แต่ไม่ได้ขับไล่พวกเขาออกไปเลย
 
 > _บริบท: **ความล้มเหลวซ้ำ — ใช้คานาอันเป็นแรงงานแทนการขับไล่**: เหมือนกับ ยชว 16:10 (เอฟราอิมที่เกเซอร์) — มนัสเสห์ใช้คานาอันเป็นแรงงานบังคับแทนการขับไล่. โครงสร้างเทววิทยา: ความประนีประนอมจะนำมาซึ่งปัญหาทางวิญญาณในยุคของผู้พิพากษา (ผพษ 2:1-3)._
 
@@ -2069,7 +2069,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/joshua_14.json` | `320b70d9fdf273c1d04712a3968ba68622ff68d872a976ab04896f3c030aae86` |
 | `output/translations/joshua_15.json` | `88622222e5eeaf064fcdc2118a918141f71f5bc608d24627c0dabb1688555890` |
 | `output/translations/joshua_16.json` | `ac4f673805bf4dcc0c3ef2afecd0a7fb259327bd3e563d02ade47d418e8bf2af` |
-| `output/translations/joshua_17.json` | `5c78e16f07b731a951754137e55b54f0a3ad384fd265ef24cb63a93e39ebc2d9` |
+| `output/translations/joshua_17.json` | `6fd1883edbdae17564a826d60c8acdda9c6383f87f1fba8dbbd167c2592a16d2` |
 | `output/translations/joshua_18.json` | `9bf2810611f0ecf7e09d669c1c8434d516d2e9b12364ea01cd072d503fdffb21` |
 | `output/translations/joshua_19.json` | `dd94a5806d19d24f67d0df6b0d9dd210c0e80abf2e8109c3b1f77017ea7ce52e` |
 | `output/translations/joshua_20.json` | `f310b5ad0b4285cc37f7eb8a707ba8e836dabaccceb2d7975503dcc38c27c43f` |
