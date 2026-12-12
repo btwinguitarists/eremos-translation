@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **DEU 14:7** (sim=0.13)
-  - Thai: แต่ในบรรดาสัตว์ที่เคี้ยวเอื้องและที่มีกีบแยก พวกเจ้าต้องไม่กินสิ่งต่อไปนี้: อูฐ กระต่าย และแบดเจอร์หิน เพราะแม้พวกมันเคี้ยวเอื้อง แต่ไม่มีกีบแยก พวกมันเป็นมลทินสำหรับพวกเจ้า
-  - Back: But this you shall not eat from those that bring up the cud and from those that part the divided hoof: the camel and the rabbit and the rock badger, for they bring up the cud and the hoof they have not parted; unclean they are to you.
+- **DEU 14:7** (sim=0.10)
+  - Thai: แต่ในบรรดาสัตว์ที่เคี้ยวเอื้องและที่มีกีบแยก พวกเจ้าต้องไม่กินสิ่งต่อไปนี้: อูฐ กระต่าย และตัวกระจงผา เพราะแม้พวกมันเคี้ยวเอื้อง แต่ไม่มีกีบแยก พวกมันเป็นมลทินสำหรับพวกเจ้า
+  - Back: But this you shall not eat from those that bring up the cud and from those that part the divided hoof: the camel and the rabbit and the rock hyrax, for they bring up the cud and the hoof they have not parted; unclean they are to you.
   - BSB:  But of those that chew the cud or have a completely divided hoof, you are not to eat the following: the camel, the rabbit, or the rock badger. Although they chew the cud, they do not have a divided hoof. They are unclean for you,
 - **DEU 14:23** (sim=0.32)
   - Thai: และเจ้าต้องกินสิบลดของข้าว เหล้าองุ่นใหม่ และน้ำมัน และบุตรหัวปีของฝูงโคและฝูงแกะของเจ้าต่อหน้าองค์พระผู้เป็นเจ้าพระเจ้าของเจ้า ในสถานที่ที่พระองค์จะทรงเลือกให้พระนามของพระองค์สถิตอยู่ที่นั่น เพื่อเจ้าจะได้เรียนรู้ที่จะเกรงกลัวองค์พระผู้เป็นเจ้าพระเจ้าของเจ้าตลอดไป

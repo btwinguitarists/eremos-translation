@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: This you may eat from all that is in the water: anything that has fins and scales in the water, in the seas and in the streams—you may eat them.
   - BSB:  Of all the creatures that live in the water, whether in the seas or in the streams, you may eat anything with fins and scales.
 - **LEV 11:10** (sim=0.27)
-  - Thai: แต่ทั้งหมดที่อยู่ในทะเลและในลำธารที่ไม่มีครีบและเกล็ด จากสัตว์เลื้อยคลานในน้ำและจากชีวิตทั้งหมดในน้ำ เป็นสิ่งน่ารังเกียจสำหรับพวกเจ้า
+  - Thai: แต่ทั้งหมดที่อยู่ในทะเลและในลำธารที่ไม่มีครีบและเกล็ด จากสัตว์เล็กที่ชุกชุมในน้ำและจากชีวิตทั้งหมดในน้ำ เป็นสิ่งน่ารังเกียจสำหรับพวกเจ้า
   - Back: And everything that does not have fins and scales in the seas and in the streams, from all the swarming life of the water and from all the living creatures that are in the water—they are detestable to you.
   - BSB:  But the following among all the teeming life and creatures in the water are detestable to you: everything in the seas or streams that does not have fins and scales.
 - **LEV 11:15** (sim=0.27)

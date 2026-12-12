@@ -1883,7 +1883,7 @@ _**ข้อ 14 — 'พวกบุตรของเบลีอัล' (בְ�
 
 > ___
 
-**7** แต่ในบรรดาสัตว์ที่เคี้ยวเอื้องและที่มีกีบแยก พวกเจ้าต้องไม่กินสิ่งต่อไปนี้: อูฐ กระต่าย และแบดเจอร์หิน เพราะแม้พวกมันเคี้ยวเอื้อง แต่ไม่มีกีบแยก พวกมันเป็นมลทินสำหรับพวกเจ้า
+**7** แต่ในบรรดาสัตว์ที่เคี้ยวเอื้องและที่มีกีบแยก พวกเจ้าต้องไม่กินสิ่งต่อไปนี้: อูฐ กระต่าย และตัวกระจงผา เพราะแม้พวกมันเคี้ยวเอื้อง แต่ไม่มีกีบแยก พวกมันเป็นมลทินสำหรับพวกเจ้า
 
 > ___
 
@@ -1923,11 +1923,11 @@ _**ข้อ 14 — 'พวกบุตรของเบลีอัล' (בְ�
 
 > ___
 
-**17** นกกระทุง เหยี่ยวอาหารปลา และนกกาน้ำ
+**17** นกกระทุง เหยี่ยวปลา และนกกาน้ำ
 
 > ___
 
-**18** นกกระสา นกกระสาขาวทุกชนิด นกตะขาบ และค้างคาว
+**18** นกกระสา นกกระยางทุกชนิด นกกะรางหัวขวาน และค้างคาว
 
 > ___
 
@@ -4637,7 +4637,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/deuteronomy_11.json` | `e8c9e81262b43bc545e2985ece7eb3024f062301560740c2f956ab507d6ec5d9` |
 | `output/translations/deuteronomy_12.json` | `0bd0881575270aae7bd87ab9cd5e3bba73cfb7184deb6eee5b13e4da9abf9911` |
 | `output/translations/deuteronomy_13.json` | `7d9cb6a34ed235032424057f5249de157d81b06401eef03468fdfb45bb3b9db3` |
-| `output/translations/deuteronomy_14.json` | `f86acb39a8775cf1a790a6ab888250f0fed2d3b01cebc860d36bb2e3e3a48159` |
+| `output/translations/deuteronomy_14.json` | `ecba023302bf4c04a109cf6e1499d79f78d8ae0e288fd85b6dd324a41753f9a0` |
 | `output/translations/deuteronomy_15.json` | `3391c261f64dd4cf1fdae8578e56acead13401db8a1ed702250d1bb320861cb2` |
 | `output/translations/deuteronomy_16.json` | `89b3fe242f249a8a94b87144abf0f40a62bd6b0703ec3099b96efd49db5564ea` |
 | `output/translations/deuteronomy_17.json` | `0f0f279cfb2e82edfe98274456c6648d784c0719620d865add38bfb5ab81b706` |
