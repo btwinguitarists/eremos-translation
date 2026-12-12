@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And Moses called to Joshua and said to him before the eyes of all Israel: Be strong and courageous, for you will go with this people to the land that the Lord swore to their fathers to give them, and you shall cause them to inherit it.
   - BSB:  Then Moses called for Joshua and said to him in the presence of all Israel, "Be strong and courageous, for you will go with this people into the land that the LORD swore to their fathers to give them, and you shall give it to them as an inheritance.
 - **DEU 31:16** (sim=0.22)
-  - Thai: และองค์พระผู้เป็นเจ้าตรัสกับโมเสสว่า “เจ้าจะพักกับบรรพบุรุษของเจ้าในไม่ช้านี้ และประชาชนเหล่านี้จะลุกขึ้นและปล่อยตัวเป็นโสเภณีหลังเทพต่างชาติของแผ่นดินที่พวกเขากำลังจะเข้าไป พวกเขาจะละทิ้งเราและทำลายพันธสัญญาที่เราได้ทำกับพวกเขา
+  - Thai: และองค์พระผู้เป็นเจ้าตรัสกับโมเสสว่า “เจ้าจะพักกับบรรพบุรุษของเจ้าในไม่ช้านี้ และประชาชนเหล่านี้จะลุกขึ้นและนอกใจเราเหมือนคนที่ขายตัว โดยหันไปปรนนิบัติเทพต่างชาติของแผ่นดินที่พวกเขากำลังจะเข้าไป พวกเขาจะละทิ้งเราและทำลายพันธสัญญาที่เราได้ทำกับพวกเขา
   - Back: And the Lord said to Moses: Behold, you are about to lie with your fathers, and this people will rise up and play the harlot after the foreign gods of the land where they are coming into the midst of it, and they will forsake Me and break My covenant that I have cut with them.
   - BSB:  And the LORD said to Moses, "You will soon rest with your fathers, and these people will rise up and prostitute themselves with the foreign gods of the land they are entering. They will forsake Me and break the covenant I have made with them.
 - **DEU 31:17** (sim=0.01)

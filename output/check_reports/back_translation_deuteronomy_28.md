@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And it shall be, if listening you will listen to the voice of the Lord your God, to keep to do all His commandments that I am commanding you today, then the Lord your God will set you high above all the nations of the earth.
   - BSB:  "Now if you faithfully obey the voice of the LORD your God and are careful to follow all His commandments I am giving you today, the LORD your God will set you high above all the nations of the earth.
 - **DEU 28:25** (sim=0.18)
-  - Thai: องค์พระผู้เป็นเจ้าจะทรงทำให้เจ้าพ่ายแพ้ต่อหน้าศัตรูของเจ้า เจ้าจะออกไปต่อสู้กับพวกเขาทางเดียว แต่จะหนีจากพวกเขาไปเจ็ดทาง เจ้าจะกลายเป็นที่น่าหวาดกลัวสำหรับอาณาจักรทั้งหมดของแผ่นดิน
+  - Thai: องค์พระผู้เป็นเจ้าจะทรงทำให้เจ้าพ่ายแพ้ต่อหน้าศัตรูของเจ้า เจ้าจะออกไปต่อสู้กับพวกเขาทางเดียว แต่จะหนีจากพวกเขาไปเจ็ดทาง ทุกอาณาจักรในโลกจะตกตะลึงพรึงเพริดเมื่อเห็นสภาพของเจ้า
   - Back: The Lord will give you defeated before your enemies; in one way you shall come out against him, and in seven ways you shall flee before him, and you shall become an object of horror to all the kingdoms of the earth.
   - BSB:  The LORD will cause you to be defeated before your enemies. You will march out against them in one direction but flee from them in seven. You will be an object of horror to all the kingdoms of the earth.
 - **DEU 28:51** (sim=0.29)
@@ -23,7 +23,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And he shall eat the fruit of your livestock and the fruit of your ground until you are destroyed, who shall not leave for you grain, new wine and oil, the calves of your herds and the lambs and kids of your flocks, until he has caused you to perish.
   - BSB:  They will eat the offspring of your livestock and the produce of your land until you are destroyed. They will leave you no grain or new wine or oil, no calves of your herds or lambs of your flocks, until they have caused you to perish.
 - **DEU 28:57** (sim=0.11)
-  - Thai: และรกที่ออกมาจากระหว่างขาของเธอและบุตรที่เธอจะให้กำเนิด เพราะเธอจะกินพวกมันอย่างลับๆ เพราะการขาดทุกสิ่งในการล้อมและความทุกข์ที่ศัตรูของเจ้าจะนำมายังเจ้าในประตูเมืองของเจ้า
+  - Thai: เธอจะหวงแม้กระทั่งรกที่ออกมาจากระหว่างขาของเธอและบุตรที่เธอจะให้กำเนิด เพราะเธอจะกินพวกมันอย่างลับๆ เพราะการขาดทุกสิ่งในการล้อมและความทุกข์ที่ศัตรูของเจ้าจะนำมายังเจ้าในประตูเมืองของเจ้า
   - Back: and toward her afterbirth that comes out from between her legs, and toward her sons whom she bears, for she shall eat them in lack of everything in secret, in the siege and in the distress that your enemy shall inflict on you in your gates.
   - BSB:  the afterbirth that comes from between her legs and the children she bears, because she will secretly eat them for lack of anything else in the siege and distress that your enemy will inflict on you within your gates.
 - **DEU 28:64** (sim=0.19)

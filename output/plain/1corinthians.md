@@ -410,7 +410,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **8** ข้าพเจ้ากล่าวสิ่งเหล่านี้จากมุมมองของมนุษย์เท่านั้นหรือ? หรือว่าธรรมบัญญัติก็ไม่ได้กล่าวสิ่งเหล่านี้ด้วยหรือ?
 
-**9** เพราะในธรรมบัญญัติของโมเสสมีคำเขียนไว้ว่า “อย่าเอาผ้าผูกปากวัวขณะมันกำลังนวดข้าว” พระเจ้าทรงห่วงเรื่องวัวหรือ?
+**9** เพราะในธรรมบัญญัติของโมเสสมีคำเขียนไว้ว่า “อย่าครอบปากวัวขณะที่มันกำลังนวดข้าว” พระเจ้าทรงห่วงเรื่องวัวหรือ?
 
 **10** หรือว่าพระองค์ตรัสเช่นนั้นเพื่อเราเป็นสำคัญ? เพราะมีคำเขียนไว้เพื่อเรา ว่าผู้ที่ไถจงไถด้วยความหวัง และผู้ที่นวดข้าวก็ควรนวดด้วยความหวังที่จะได้รับส่วนแบ่ง
 
@@ -955,10 +955,10 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/1corinthians_03.json` | `6240666bc4fb2439e40bd602294f0e414e510c1560e754e69908d17f01c75f3b` |
 | `output/translations/1corinthians_04.json` | `4536415a447fce88ba361a537b38fc1db66b532761166cd9003558b9bef1f31c` |
 | `output/translations/1corinthians_05.json` | `2b18dd9af8a2a911db5573df7bc1784703ee24cf48cd77470fe68e7d5d782ee1` |
-| `output/translations/1corinthians_06.json` | `98bde3693adc66990cbe7cc07f212506e9425d5e801338c3237e39c3eba977e8` |
+| `output/translations/1corinthians_06.json` | `9fcc3fdde7578ec497860913e6d2d34c7c282881c09712de02a80cc89e6e01b4` |
 | `output/translations/1corinthians_07.json` | `af137b17ecbb6e025c0535f9b173647c27688d22720acca6c50e05774d2035bf` |
 | `output/translations/1corinthians_08.json` | `58c43e14380de6ee2e768bade504059ffebf60b1e3d80df0929508a0969ab81a` |
-| `output/translations/1corinthians_09.json` | `7bc436d223cceca78b7f513aa69d50353a6fc84c0f1422ca9470abc4fb3c3c37` |
+| `output/translations/1corinthians_09.json` | `5f85672279a62217fb77808214422c0253e7517fc8401da28ee45dde96daf377` |
 | `output/translations/1corinthians_10.json` | `b877eb72b4777aa4b7875354a151d19af5c3cdd7f8848bb1c7c83528d6d5d2c0` |
 | `output/translations/1corinthians_11.json` | `60fd6d2dab2a3225d8918647df875f43ef2d6978cef079d5433829bc31f7ada0` |
 | `output/translations/1corinthians_12.json` | `3020ac317fd6482b9b5f1b807576ab4f1e5472c359569ad544b6d48d8b16e33f` |
