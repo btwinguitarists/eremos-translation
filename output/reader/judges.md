@@ -1771,7 +1771,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > _บริบท: อิสราเอลส่งคนถามเบนยามินว่าความชั่วนี้คืออะไร_
 
-**13** และบัดนี้จงมอบชายทั้งหลายผู้เป็นบุตรของเบลีอัลซึ่งอยู่ในกิเบอาห์ และเราจะฆ่าพวกเขาและขจัดความชั่วออกจากอิสราเอล" แต่ลูกหลานเบนยามินไม่ยอมฟังเสียงของพี่น้องของพวกเขา ลูกหลานอิสราเอล
+**13** และบัดนี้จงมอบพวกคนชั่วที่อยู่ในกิเบอาห์ และเราจะฆ่าพวกเขาและขจัดความชั่วออกจากอิสราเอล" แต่ลูกหลานเบนยามินไม่ยอมฟังเสียงของพี่น้องของพวกเขา ลูกหลานอิสราเอล
 
 > _บริบท: มอบคนชั่วกิเบอาห์ให้เรา เบนยามินปฏิเสธ_
 
@@ -2064,6 +2064,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/judges_17.json` | `f7fd6083e8d0d54979c052fdf66aad369f4a658a09353feb81cca646d8a0db94` |
 | `output/translations/judges_18.json` | `1e56b70594a3b683261ecae02146983c0d55c8e9e630d62e03165be99aaabffb` |
 | `output/translations/judges_19.json` | `be42f64682d148c2cb476bbec7928193c3ee8b77376f502235806747328a1798` |
-| `output/translations/judges_20.json` | `9a7da98bb0d5509b4ac9de1f6f2a420c7b71a973131b075674314c33659c29b4` |
+| `output/translations/judges_20.json` | `f3663c08c50dd833943fa78180eb3ae0fd9b29ad6ab1ed0768215007ec6e6f5b` |
 | `output/translations/judges_21.json` | `aeb217c7881b9e09e2f35620426a06fec337eca54fe7f8dfc5b2b5306a350236` |
 

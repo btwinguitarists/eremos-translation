@@ -11,15 +11,15 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **1SA 2:8** (sim=0.13)
-  - Thai: พระองค์ทรงยกผู้ยากจนขึ้นจากผง ทรงยกผู้ขัดสนจากกองขี้เถ้า เพื่อให้เขาทั้งหลายนั่งกับเจ้านาย ทั้งหลาย และเขาทั้งหลายได้รับมรดกบัลลังก์แห่งเกียรติยศ เพราะของพระเจ้าผู้เป็นนายคือเสาทั้งหลายของแผ่นดิน — เสาขององค์พระผู้เป็นเจ้า และพระองค์ทรงตั้งโลกบนเสาเหล่านั้น
+  - Thai: พระองค์ทรงยกผู้ยากจนขึ้นจากผง ทรงยกผู้ขัดสนจากกองขี้เถ้า เพื่อให้เขาทั้งหลายนั่งกับเจ้านายทั้งหลาย และเขาทั้งหลายได้รับมรดกบัลลังก์แห่งเกียรติยศ เพราะเสาทั้งหลายของแผ่นดินเป็นขององค์พระผู้เป็นเจ้า และพระองค์ทรงตั้งโลกบนเสาเหล่านั้น
   - Back: He raises from the dust the poor, from the ash heap he lifts the needy, to seat them with princes, and a throne of glory he causes them to inherit; for the LORD's are the pillars of the earth, and he has set upon them the world.
   - BSB:  He raises the poor from the dust and lifts the needy from the ash heap. He seats them among princes and bestows on them a throne of honor. For the foundations of the earth are the LORD’s, and upon them He has set the world.
 - **1SA 2:14** (sim=0.20)
-  - Thai: และเขาเอาคีมจิ้มในชามอ่าง หรือในกระทะ หรือในหม้อ หรือในหม้อต้ม ทั้งหมดที่คีมยกขึ้นมาปุโรหิตก็เอาเป็นของตน เช่นนั้นเขาทำต่ออิสราเอลทั้งหมดที่มาที่นั่นที่ชิโลห์
+  - Thai: และเขาเอาส้อมจิ้มในชามอ่าง หรือในกระทะ หรือในหม้อ หรือในหม้อต้ม ทั้งหมดที่ส้อมยกขึ้นมาปุโรหิตก็เอาเป็นของตน เช่นนั้นเขาทำต่ออิสราเอลทั้งหมดที่มาที่นั่นที่ชิโลห์
   - Back: He would thrust into the pan or into the kettle, or into the cauldron or into the pot — all that the fork brought up the priest would take in it. So they did to all Israel who came there at Shiloh.
   - BSB:  and plunge it into the pan or kettle or cauldron or cooking pot. And the priest would claim for himself whatever the meat fork brought up. This is how they treated all the Israelites who came to Shiloh.
 - **1SA 2:15** (sim=0.11)
-  - Thai: ก่อนที่ไขมันจะถูกเผา คนหนุ่มของปุโรหิตก็มาและพูดต่อชายผู้ถวายบูชาว่า "จงให้เนื้อปิ้งสำหรับปุโรหิต และเขาจะไม่เอาจากเจ้าเนื้อต้ม เพียงดิบเท่านั้น"
+  - Thai: ก่อนที่ไขมันจะถูกเผา คนหนุ่มของปุโรหิตก็มาและพูดต่อชายผู้ถวายบูชาว่า "จงเอาเนื้อมาให้ปุโรหิตนำไปปิ้ง เขาไม่เอาเนื้อต้มจากเจ้า เขาเอาแต่เนื้อดิบเท่านั้น"
   - Back: Also before they would burn the fat as smoke, the priest's young man would come and say to the man sacrificing, 'Give meat to roast for the priest — he will not take from you boiled meat, only raw.'
   - BSB:  Even before the fat was burned, the servant of the priest would come and say to the man who was sacrificing, “Give the priest some meat to roast, because he will not accept boiled meat from you, but only raw.”
 - **1SA 2:16** (sim=0.10)
