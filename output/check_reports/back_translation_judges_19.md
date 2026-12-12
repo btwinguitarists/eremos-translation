@@ -22,9 +22,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: เลวีตอบเขาว่า "พวกเราเดินทางผ่านจากเบธเลเฮมในยูดาห์ไปสู่ส่วนลึกของแดนเทือกเขาเอฟราอิม ข้าพเจ้ามาจากที่นั่น และข้าพเจ้าไปจนถึงเบธเลเฮมในยูดาห์ และข้าพเจ้ากำลังไปสู่พระนิเวศขององค์พระผู้เป็นเจ้า แต่ไม่มีคนใดเก็บข้าพเจ้าเข้าสู่บ้าน
   - Back: He said to him, 'We are passing through from Bethlehem in Judah as far as the remote parts of the hill country of Ephraim — I am from there. I went as far as Bethlehem in Judah, and I am going to the house of the LORD, but no man takes me into his house.'
   - BSB:  The Levite replied, “We are traveling from Bethlehem in Judah to the remote hill country of Ephraim, where I am from. I went to Bethlehem in Judah, and now I am going to the house of the LORD; but no one has taken me into his home,
-- **JDG 19:22** (sim=0.04)
-  - Thai: เมื่อพวกเขากำลังให้หัวใจของตนชื่นชม ดูเถิด พวกคนของเมือง คือพวกบุตรของเบลีอัล ได้ล้อมบ้านไว้ ตีประตูและพูดต่อชายเจ้าของบ้าน ชายชราว่า "จงนำชายผู้ที่เข้ามาในบ้านของเจ้าออกมา เพื่อพวกเราจะรู้จักเขา"
-  - Back: They were making their hearts merry, and behold, the men of the city — sons of Belial — surrounded the house, beating on the door. They said to the man, the owner of the house, the old man, 'Bring out the man who has come into your house, that we may know him.'
+- **JDG 19:22** (sim=0.07)
+  - Thai: เมื่อพวกเขากำลังให้หัวใจของตนชื่นชม ดูเถิด พวกคนชั่วในเมือง ได้ล้อมบ้านไว้ ตีประตูและพูดต่อชายเจ้าของบ้าน ชายชราว่า "จงนำชายผู้ที่เข้ามาในบ้านของเจ้าออกมา เพื่อพวกเราจะได้ร่วมประเวณีกับเขา"
+  - Back: They were making their hearts merry, and behold, wicked men of the city surrounded the house, beating on the door. They said to the man, the owner of the house, the old man, 'Bring out the man who has come into your house, that we may have sexual relations with him.'
   - BSB:  While they were enjoying themselves, suddenly the wicked men of the city surrounded the house. Pounding on the door, they said to the old man who owned the house, “Bring out the man who came to your house, so we can have relations with him!”
 
 ## Acceptable
