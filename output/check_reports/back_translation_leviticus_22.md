@@ -27,7 +27,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Blind, or broken, or maimed, or with a sore, or scab, or rash—these you shall not offer to the Lord, and a fire offering you shall not place from them on the altar to the Lord.
   - BSB:  You are not to present to the LORD any animal that is blind, injured, or maimed, or anything with a running sore, a festering rash, or a scab; you must not put any of these on the altar as a food offering to the LORD.
 - **LEV 22:24** (sim=0.33)
-  - Thai: พวกเจ้าจะต้องไม่ถวายแก่องค์พระผู้เป็นเจ้า สัตว์ที่ลูกอัณฑะช้ำ บด ฉีก หรือตัด พวกเจ้าจะต้องไม่ถวายในแผ่นดินของพวกเจ้า
+  - Thai: พวกเจ้าจะต้องไม่ถวายแก่องค์พระผู้เป็นเจ้า สัตว์ที่ลูกอัณฑะช้ำ บด ฉีก หรือตัด พวกเจ้าจะต้องไม่ทำเช่นนี้ในแผ่นดินของพวกเจ้า
   - Back: And bruised, and crushed, and torn, and cut—you shall not offer to the Lord, and in your land you shall not do this.
   - BSB:  You are not to present to the LORD an animal whose testicles are bruised, crushed, torn, or cut; you are not to sacrifice them in your land.
 
