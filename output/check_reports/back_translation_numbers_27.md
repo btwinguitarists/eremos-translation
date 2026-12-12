@@ -15,8 +15,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: 'And if his father has no brothers, then you shall give his inheritance to his kinsman nearest to him from his clan, and he shall possess it; and it shall be for the sons of Israel a statute of judgment, as the LORD commanded Moses.'
   - BSB:  And if his father has no brothers, give his inheritance to the next of kin from his clan, that he may take possession of it. This is to be a statutory ordinance for the Israelites, as the LORD has commanded Moses.’”
 - **NUM 27:14** (sim=0.23)
-  - Thai: เพราะเมื่อชุมชนทะเลาะในถิ่นทุรกันดารศิน พวกเจ้ากบฏต่อพระดำรัสของเราเพื่อสำแดงความบริสุทธิ์ของเราในสายตาของพวกเขาเกี่ยวกับน้ำ” นั่นคือน้ำของเมรีบาห์ที่คาเดช ในถิ่นทุรกันดารศิน
-  - Back: 'As you rebelled against My mouth in the Wilderness of Zin, in the strife of the congregation, to sanctify Me by the waters before their eyes; these are the waters of Meribah-Kadesh, the Wilderness of Zin.'
+  - Thai: เพราะเมื่อชุมชนทะเลาะในถิ่นทุรกันดารศิน พวกเจ้ากบฏต่อพระดำรัสของเรา ไม่ได้สำแดงความบริสุทธิ์ของเราต่อหน้าพวกเขาที่น้ำนั้น” นั่นคือน้ำของเมรีบาห์ที่คาเดช ในถิ่นทุรกันดารศิน
+  - Back: 'As you rebelled against My mouth in the Wilderness of Zin, in the strife of the congregation, and failed to show My holiness at the waters before their eyes; these are the waters of Meribah-Kadesh, the Wilderness of Zin.'
   - BSB:  for when the congregation contended in the Wilderness of Zin, both of you rebelled against My command to show My holiness in their sight regarding the waters.” Those were the waters of Meribah in Kadesh, in the Wilderness of Zin.
 - **NUM 27:21** (sim=0.27)
   - Thai: เขาจะยืนต่อหน้าเอเลอาซาร์ปุโรหิต ผู้ที่จะถามคำแนะนำสำหรับเขาโดยคำพิพากษาของอูริมต่อพระพักตร์องค์พระผู้เป็นเจ้า ตามพระดำรัสของเขา พวกเขาจะออกไปและเข้ามา ทั้งเขา บุตรอิสราเอลทั้งหมดที่อยู่กับเขา และชุมชนทั้งหมด”
