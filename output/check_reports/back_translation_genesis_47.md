@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The land of Egypt is before you. Settle your father and your brothers in the best of the land. Let them dwell in the land of Goshen. And if you know that there are men of ability among them, set them as chiefs over my livestock.'
   - BSB:  the land of Egypt is before you; settle your father and brothers in the best part of the land. They may dwell in the land of Goshen. And if you know of any talented men among them, put them in charge of my own livestock.”
 - **Genesis 47:17** (sim=0.34)
-  - Thai: พวกเขาจึงนำสัตว์ของพวกเขามาให้โยเซฟ โยเซฟให้อาหารแลกกับม้า ฝูงแกะ ฝูงวัว และลา พระองค์เลี้ยงพวกเขาด้วยอาหารแลกกับสัตว์ทั้งหมดในปีนั้น
+  - Thai: พวกเขาจึงนำสัตว์ของพวกเขามาให้โยเซฟ โยเซฟให้อาหารแลกกับม้า ฝูงแกะ ฝูงวัว และลา เขาเลี้ยงพวกเขาด้วยอาหารแลกกับสัตว์ทั้งหมดในปีนั้น
   - Back: So they brought their livestock to Joseph, and Joseph gave them bread in exchange for the horses, the flocks, the herds, and the donkeys. He provided them with bread in exchange for all their livestock that year.
   - BSB:  So they brought their livestock to Joseph, and he gave them food in exchange for their horses, their flocks and herds, and their donkeys. Throughout that year he provided them with food in exchange for all their livestock.
 - **Genesis 47:19** (sim=0.32)
