@@ -252,7 +252,7 @@ _**ข้อ 34 — 'ถวายเฮเรม' (חָרַם, ḥerem)** เป
 
 **24** “ข้าแต่องค์พระผู้เป็นเจ้า พระองค์ทรงเริ่มสำแดงความยิ่งใหญ่และอำนาจของพระองค์แก่ผู้รับใช้ของพระองค์แล้ว เพราะพระแห่งใดในสวรรค์หรือบนแผ่นดินจะสามารถกระทำกิจและการเดชานุภาพเช่นเดียวกับพระองค์ได้?
 
-**25** ขอโปรดให้ข้าพระองค์ข้ามไปและได้เห็นแผ่นดินอันดีที่อยู่ฝั่งตะวันออกของแม่น้ำจอร์แดน — ภูเขาอันงดงามนี้และเลบานอนเถิด!”
+**25** ขอโปรดให้ข้าพระองค์ข้ามไปและได้เห็นแผ่นดินอันดีที่อยู่อีกฟากหนึ่งของแม่น้ำจอร์แดน — ภูเขาอันงดงามนี้และเลบานอนเถิด!”
 
 **26** แต่องค์พระผู้เป็นเจ้าทรงพิโรธต่อข้าพเจ้าเพราะเหตุของพวกเจ้า และพระองค์ไม่ทรงฟังข้าพเจ้า “พอแล้ว” องค์พระผู้เป็นเจ้าตรัสกับข้าพเจ้า “อย่าพูดกับเราในเรื่องนี้อีก
 
@@ -1781,7 +1781,7 @@ _**ข้อ 22-24 — คำปฏิญาณ** — การปฏิญา�
 
 **20** เมื่อเจ้าตีลูกมะกอกจากต้นของเจ้า เจ้าต้องไม่กลับไปตีกิ่งซ้ำ สิ่งที่เหลือจะเป็นของคนต่างชาติ ลูกกำพร้า และหญิงม่าย
 
-**21** เมื่อเจ้าเก็บองุ่นในสวนองุ่นของเจ้า เจ้าต้องไม่กลับไปเก็บเล็บซ้ำ สิ่งที่เหลือจะเป็นของคนต่างชาติ ลูกกำพร้า และหญิงม่าย
+**21** เมื่อเจ้าเก็บองุ่นในสวนองุ่นของเจ้า เจ้าต้องไม่กลับไปเก็บองุ่นที่เหลือ สิ่งที่เหลือจะเป็นของคนต่างชาติ ลูกกำพร้า และหญิงม่าย
 
 **22** จงระลึกว่าเจ้าเคยเป็นทาสในแผ่นดินอียิปต์ ด้วยเหตุนี้ ข้าพเจ้าจึงบัญชาเจ้าให้ทำสิ่งนี้
 
@@ -2686,7 +2686,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/deuteronomy_01.json` | `7f01a37ad00205416ba43ccebea7313ec29070a381e228d8990772452696c686` |
 | `output/translations/deuteronomy_02.json` | `6fccd8efbc81ff508cb043f3e04b6ad592b81666bec86aa4dad9b1dd06dc0771` |
-| `output/translations/deuteronomy_03.json` | `08d1fbc1fe99c7ed788d14ba37909a1aa8a33410e53e38caf4aed183bc6b6c22` |
+| `output/translations/deuteronomy_03.json` | `2347affeb68222a99bd1cd176e6ff471c4cfc31731f1d0dfade9ca5dc1134628` |
 | `output/translations/deuteronomy_04.json` | `47c8041b1dd39c9f18bb5fa655ab64b7184b1d0a4fac0f1084ab3a4091008fbf` |
 | `output/translations/deuteronomy_05.json` | `2881f748d33835c2ff6e9eb9840bf87c8e6ad567200b5d784bdd64c2ca8aadbb` |
 | `output/translations/deuteronomy_06.json` | `dcac961235dfdd536c48994bd01a7c632555fc345acea6dea8075ec03c30199f` |
@@ -2707,7 +2707,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/deuteronomy_21.json` | `c79fc05bd87f3385d025de5e321e9a9f4c7ead5d3bf4afba8595c15284bb9860` |
 | `output/translations/deuteronomy_22.json` | `702ed7729417dcac93544dea0aaf409caebae62baa010e5c0912a569ef53ad71` |
 | `output/translations/deuteronomy_23.json` | `345ca6a75d516cd322843bf31f30cdf9f1baef1d8d7951bb4d45ee41bbf2bc3d` |
-| `output/translations/deuteronomy_24.json` | `87367c8dddff37b51cd2b8968870a56785cb7a813d5c68fb856219f96408733c` |
+| `output/translations/deuteronomy_24.json` | `77b2fa53bbcc67354209073f475907f2c072385bc5b18f7e8f926af6309bcc91` |
 | `output/translations/deuteronomy_25.json` | `b303d41fbffce5226cc2995b68492fde7986eab2434bf8dfdd08a1c43d1591b5` |
 | `output/translations/deuteronomy_26.json` | `9d4380108f46a694aca4e48459b153057d3278dc9a4f1792a4698d2e83457d40` |
 | `output/translations/deuteronomy_27.json` | `2198347190580332eba285a28411400010814adee70380b6383cc9928b1d390c` |

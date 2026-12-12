@@ -3276,11 +3276,11 @@ _บทที่ 37 ไม่มี יהוה (Tetragrammaton) หรือ אֱ�
 
 **28** ขณะที่นางคลอด คนหนึ่งยื่นมือออกมา หมอตำแยจึงเอาด้ายสีแดงมาผูกที่ข้อมือ และกล่าวว่า “คนนี้ออกมาก่อน”
 
-**29** แต่เมื่อเขาดึงมือกลับ น้องของเขาก็ออกมา นางจึงกล่าวว่า “เจ้าทะลุออกมาได้อย่างไร?” เขาจึงได้ชื่อว่า เปเรส
+**29** แต่เมื่อเขาดึงมือกลับ คู่แฝดของเขาก็ออกมา นางจึงกล่าวว่า “เจ้าทะลุออกมาได้อย่างไร?” เขาจึงได้ชื่อว่า เปเรส
 
 > _บริบท: เปเรส (פֶּרֶץ) แปลตรงตัวว่า 'การทะลุ/การฝ่าออกมา' — รากศัพท์ פרץ 'ทะลุ/ฝ่า'. การเล่นคำของหมอตำแยกลายเป็นชื่อของบุตรชาย เปเรสกลายเป็นบรรพบุรุษของเผ่ายูดาห์ในเชื้อสายของดาวิดและพระคริสต์ (รธ. 4:18-22 'เปเรสให้กำเนิดเฮสโรน...' จนถึงดาวิด; มธ. 1:3 'ยูดาห์มีเปเรสและเศราห์โดยทามาร์'; ลก. 3:33). น่าทึ่งที่ลำดับวงศ์ของพระคริสต์ผ่านบุตรของการเล่นชู้ + สตรีต่างชาติ — แสดงพระคุณของพระเจ้าที่รวมสภาพชีวิตที่ซับซ้อนในแผนการของพระองค์_
 
-**30** หลังจากนั้น น้องของเขาก็ออกมา ผู้ที่มีด้ายสีแดงผูกอยู่ที่ข้อมือ เขาจึงได้ชื่อว่า เศราห์
+**30** หลังจากนั้น คู่แฝดของเขาก็ออกมา ผู้ที่มีด้ายสีแดงผูกอยู่ที่ข้อมือ เขาจึงได้ชื่อว่า เศราห์
 
 ---
 
@@ -4326,7 +4326,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_07.json` | `ec6ee1b1dbc413d47a2d274aba2c9c720b530f5787f6d46d19c0774bc3cadb56` |
 | `output/translations/genesis_08.json` | `73681ec9b6c0ab4ffa84f2705056420979a53442f07ac493259c94a6e3724646` |
 | `output/translations/genesis_09.json` | `1f3fc8b53770717145a7605359566af107c1d6ae72811d36da8a81f33759d75a` |
-| `output/translations/genesis_10.json` | `ee636c3a0ae14411ad8a03a5bfa6b7c23041458e2ec5c3c8d9243743197a85ad` |
+| `output/translations/genesis_10.json` | `f8c76600f2bc2c05b8fc508804001fc43e57ce4cf22755a13ef5132560c18fcc` |
 | `output/translations/genesis_11.json` | `3fe38fbf6dab139a0a97e5aa3f6a2dec1986dba747c05614881da081eb7ef7e0` |
 | `output/translations/genesis_12.json` | `921f4f7aad35cc2825e681a2b1df0a303d17fe69b69fbed9ce246c46521d34f2` |
 | `output/translations/genesis_13.json` | `ba0f6cdcbd64277e8d27fe685b67c0e634771ce68ca73bc53d7f8b1ca293c999` |
@@ -4354,7 +4354,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_35.json` | `e7d668eecb3e7f9cf331bdb2812f32cdc70da332d48498a272c14715ef66da48` |
 | `output/translations/genesis_36.json` | `38019c2b8a814cc69221f6777ac3847da0f6dfaa7b98cc7b1b382af4f2f3614a` |
 | `output/translations/genesis_37.json` | `31f608a3106bcd2be94e294bd1310bbf1fbe02a591fc5934f407d95a94f6463b` |
-| `output/translations/genesis_38.json` | `114e12c580802a10da6c6d24d32b23fbe07aeecd72b48fa7d16c783d3539bea3` |
+| `output/translations/genesis_38.json` | `c9ecfacdf64c024ca46f33328d1b0cde0236edcae421d89404fac3f31d8278ce` |
 | `output/translations/genesis_39.json` | `6cc30dc73ca9e519070a436be7aedf19941c8b483f3c40e7a13e8405782e05dc` |
 | `output/translations/genesis_40.json` | `320c4f3ebf9435f0789fafb07c9f0972c4dd00eeeeb145ceb1714ac80ff8a90f` |
 | `output/translations/genesis_41.json` | `45334fb12af70195aa04c4deee2cf3d78f31da79e2e68a96abd4d2660918f170` |

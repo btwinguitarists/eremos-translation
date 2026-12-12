@@ -410,7 +410,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**4** ดูเถิด ค่าจ้างของคนงานที่เก็บเกี่ยวในไร่ของท่าน ซึ่งท่านยึดเอาไว้ กำลังร้องครวญคราม และเสียงร้องของคนเก็บเกี่ยวก็ดังขึ้นถึงพระกรรณขององค์พระผู้เป็นเจ้าจอมโยธาแล้ว
+**4** ดูเถิด ค่าจ้างของคนงานที่เก็บเกี่ยวในไร่ของท่าน ซึ่งท่านยึดเอาไว้ กำลังร้องครวญคราง และเสียงร้องของคนเก็บเกี่ยวก็ดังขึ้นถึงพระกรรณขององค์พระผู้เป็นเจ้าจอมโยธาแล้ว
 
 > ___
 
@@ -490,5 +490,5 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/james_02.json` | `c09208dd703e1ef7cb4fd23c4ac7e74457f44c33ae73f47278196fd3b746f65a` |
 | `output/translations/james_03.json` | `2069e47be3f837b042d0c2d41ed6b5ae7d7eba50d182ec213cc1a193468ddfcc` |
 | `output/translations/james_04.json` | `0a59743caf75b650e8d167c6a5ef980752dcbd15cb71a5bba739889c78f7971c` |
-| `output/translations/james_05.json` | `61b2a35732454230bce81755b364e02c62857190a7796001ac5ca895f5656058` |
+| `output/translations/james_05.json` | `04b06c19bcc7f97cb5ff0f0762e95c19140d36e25eecf0f051e7e87d0ac063ef` |
 

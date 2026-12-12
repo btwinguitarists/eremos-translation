@@ -386,7 +386,7 @@ _**ลำดับข้อที่ต่างจากฉบับ BSB:** ใ
 
 **12** ถ้าเขาถวายเป็นการโมทนาขอบคุณ พร้อมกับเครื่องบูชาแห่งการโมทนาขอบคุณ เขาจะถวายขนมไร้เชื้อผสมกับน้ำมัน แผ่นแป้งไร้เชื้อทาด้วยน้ำมัน และขนมแป้งละเอียดผสมจนเข้ากันดีกับน้ำมัน
 
-**13** พร้อมกับเครื่องสันติบูชาแห่งการโมทนาขอบคุณของเขา เขาจะถวายเครื่องบูชาที่มีขนมขนมปังมีเชื้อด้วย
+**13** เขาจะถวายขนมปังมีเชื้อพร้อมกับเครื่องสันติบูชาแห่งการโมทนาขอบคุณของเขาด้วย
 
 **14** จากขนม เขาจะถวายหนึ่งจากแต่ละชนิดของเครื่องบูชาเป็นเครื่องถวายแด่องค์พระผู้เป็นเจ้า จะเป็นของปุโรหิตที่ประพรมเลือดของเครื่องสันติบูชา
 
@@ -2111,7 +2111,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/leviticus_04.json` | `6d0051bed7ccc722e5a02fefe74cb8bf906820ea40e21ffa3ad254e36465d010` |
 | `output/translations/leviticus_05.json` | `f5516d0e8a7eaba17a870b9af9ae332d1d731a5b6f854a430ed9922c0feff752` |
 | `output/translations/leviticus_06.json` | `b8f74f79a8ebf879be850692bdbca65f10ec4efbfc0fb2e5e51fc697be8a52a7` |
-| `output/translations/leviticus_07.json` | `f504e8d26d0830cfed5aa67d78fc7d39ae7f55c1f2bb0919f53a9e67cf80fdd5` |
+| `output/translations/leviticus_07.json` | `36c31a1065b5fd329341ae3440dd02a51839ca668f23f555e5b96ae8afdb164c` |
 | `output/translations/leviticus_08.json` | `73cfb646a403c5ebdc8e8d611e63ee74b5fe90e8145a348c2dc63633f594fc39` |
 | `output/translations/leviticus_09.json` | `331bdefb3afdebe96bcdda0d5aa85e2761b7a875ea8f7b3a557b7e28fcd8bb0c` |
 | `output/translations/leviticus_10.json` | `dfca1eecb48bbc6ee958e105a42d887babe42ffb39f9f911a3dc91e6a4137e61` |

@@ -184,7 +184,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **23** เพราะทุกคนได้ทำบาป และขาดพระเกียรติของพระเจ้า
 
-**24** และถูกประกาศว่าชอบธรรมโดยเปล่าเปลือง โดยพระคุณของพระองค์ ผ่านการไถ่ที่มีในพระเยซูคริสต์
+**24** และถูกประกาศว่าชอบธรรมเป็นของประทานให้เปล่า โดยพระคุณของพระองค์ ผ่านการไถ่ที่มีในพระเยซูคริสต์
 
 **25** พระเจ้าทรงตั้งพระองค์ไว้เป็นเครื่องบูชาไถ่บาป โดยทางความเชื่อ ในพระโลหิตของพระองค์ — เพื่อสำแดงความชอบธรรมของพระเจ้า เพราะทรงงดเว้นการลงโทษบาปที่ได้ทำไว้ก่อน
 
@@ -944,7 +944,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/romans_01.json` | `ff33e5aae3ffae0bc67689b15107ccba2f51f6ece7fc3c9ac8c38d683d6b548d` |
 | `output/translations/romans_02.json` | `3c3f1a39e916fd4792337ce5547f322c41c3b88052f20ffac4624440d57ea86b` |
-| `output/translations/romans_03.json` | `cf3858c15d269dcf1b552a65f039126323e4d1856e4d4c36d29122dd428e4d79` |
+| `output/translations/romans_03.json` | `41335a6c69aa25c3c962040dc6259772f19394cd0c58a4ecdf0c0d1a60e2183a` |
 | `output/translations/romans_04.json` | `3f8be6bcd4779dea50a8a41b2dfbcb18825193074647d4dddf01b9ee98c9f394` |
 | `output/translations/romans_05.json` | `c22ee0ec40c3d1938165894d5d132e3d587144592d7e3ca555390a837777b1a6` |
 | `output/translations/romans_06.json` | `8688144a161e467d83232a9dc37b2e9743576881964e1e9a664e34c4eb787a21` |

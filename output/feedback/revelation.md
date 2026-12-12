@@ -490,7 +490,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**15** และบรรดากษัตริย์แห่งแผ่นดินโลก ขุนนาง ผู้บัญชาการกองทัพ คนมั่งคั่ง คนมีกำลัง และทาสและไทยทุกคน ซ่อนตัวเข้าในถ้ำและในซอกหินบนภูเขา
+**15** และบรรดากษัตริย์แห่งแผ่นดินโลก ขุนนาง ผู้บัญชาการกองทัพ คนมั่งคั่ง คนมีกำลัง รวมทั้งคนเป็นทาสและคนเป็นไททุกคน ซ่อนตัวเข้าในถ้ำและในซอกหินบนภูเขา
 
 > ___
 
@@ -1738,19 +1738,19 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/revelation_01.json` | `23c556483a074fb98a5f569d40fbbf3c799536caab6072860ed3e9ff6c1d91ab` |
+| `output/translations/revelation_01.json` | `8d286ac330ab123bd74048e46eb389a7687fb16252e2d5570a28b5f810bc864f` |
 | `output/translations/revelation_02.json` | `6bbd8cf1a7fe8488af5a80c5e735b9c2e2d61839fd5a4f30c638abd780bf6976` |
-| `output/translations/revelation_03.json` | `9a506f95e9478fa4a1a112d275b47bc57a31bc5d3aa1d0dc3841abf1d37ca482` |
+| `output/translations/revelation_03.json` | `013b27bb9c81562af7b914f46ffeeb1868f611f8929110ff6f6e8de12c2f7685` |
 | `output/translations/revelation_04.json` | `41b6c2cb4fec6c763e4f6d07c91c8ee8d52876862d8040b20b4036a061882abc` |
 | `output/translations/revelation_05.json` | `edb2bf1b217070dda21071687ce571960d56bffbda0d7074e4dec667cf8e1a73` |
-| `output/translations/revelation_06.json` | `317a6c22cdd3210140e0164b0ac48495f89272efea45922798f7b407f1bedd0b` |
+| `output/translations/revelation_06.json` | `2229266163b11d8a39babca5f89912b1d5ee0c8b2c6162bf8e6a8fbc6c13bade` |
 | `output/translations/revelation_07.json` | `d7e4ddc9ae824bff2155481cc107d7b696eb5ec7cb037be2c6704b5e71984a60` |
 | `output/translations/revelation_08.json` | `00e9b7ae315aca39c2df1ef0ee89d46a80e9f6d8d35b1f645ea6e34c92a750d3` |
 | `output/translations/revelation_09.json` | `46a863c1ef3a213dc87e9d29777c50e496ab3058bf0b2e37598621537eddf0fa` |
 | `output/translations/revelation_10.json` | `628eb3f0341b94af10259a14a4921c4ff99a04d52c8b739adb5552b99b86966a` |
 | `output/translations/revelation_11.json` | `5a462509073406b9ebf025734d4ec0875a55899be68bb25eb46bc924b68b7671` |
 | `output/translations/revelation_12.json` | `c5d3c62e73e90a16009098919d94a25143104d124f2071e55e42ae68edc16f0d` |
-| `output/translations/revelation_13.json` | `91ddf5a573c4d9b5e08749489a06357b440824e44e0981a3a0e38500109c3965` |
+| `output/translations/revelation_13.json` | `3cb53a983927769b73c7a27dc0f76c20386f61ae27875695c6a5445ccb5637d9` |
 | `output/translations/revelation_14.json` | `d27c1eb39ae67adc146e6a7b0964bf65436a460cf0d08593f0fb941d6e65eaf8` |
 | `output/translations/revelation_15.json` | `83514d00b08a603488c583efe567f68fb67f9a4cf149ff9a380e058f09c8a743` |
 | `output/translations/revelation_16.json` | `416b82e2eed43556a95ab72544ce7e15c69ffd60c5267c3831f8b9627dacfd46` |
