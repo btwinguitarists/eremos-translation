@@ -1033,7 +1033,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**19** กิดเอนตอบว่า “พวกเขาเป็นพี่น้องชายของข้าพเจ้า บุตรของมารดาเดียวกับข้าพเจ้า ข้าพเจ้าขอสาบานต่อองค์พระผู้เป็นเจ้าผู้ทรงพระชนม์อยู่ ถ้าตอนนั้นพวกท่านปล่อยพวกเขาให้มีชีวิตอยู่ ข้าพเจ้าก็จะไม่ฆ่าพวกท่าน”
+**19** กิดเอนตอบว่า “พวกเขาเป็นพี่น้องชายของข้าพเจ้า บุตรของมารดาเดียวกับข้าพเจ้า ข้าพเจ้าขอสาบานว่า ตราบใดที่องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่ ถ้าตอนนั้นพวกท่านปล่อยพวกเขาให้มีชีวิตอยู่ ข้าพเจ้าก็จะไม่ฆ่าพวกท่าน”
 
 > ___
 
@@ -2790,7 +2790,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/judges_05.json` | `5e4d74c7be4c184e82006d9c78cdae522ba49020c6dbfcbffb9f7358be99944b` |
 | `output/translations/judges_06.json` | `bc497cac2650bd1ce7049843ea01c7e01a7298486971bcf66ea1287160b7933d` |
 | `output/translations/judges_07.json` | `40222b354473d32a48be2a8d115a98e1d2f25522b21341bb1f44c4f02a10f9cd` |
-| `output/translations/judges_08.json` | `1dcbca13f7829e2d9da93ac1bba8da93188857bd3bc51fdcd2e76653ce48932f` |
+| `output/translations/judges_08.json` | `61081def18a8320c148a721c311e67d7c81d4446435fd7e6e483983d65dd04ea` |
 | `output/translations/judges_09.json` | `80cfd9042435e23c3dfa7ee6e886f08c2467b4ed1b76e9a57cad7e36cb6a7be2` |
 | `output/translations/judges_10.json` | `20f267d6ed0fc94f40bfe3cd3b3ad39b99c0b9b79a9327809737421f22b9674a` |
 | `output/translations/judges_11.json` | `a35868f3f00677f1197ef61caacebde727ac1c38d036044a77451f7261fd36bd` |
