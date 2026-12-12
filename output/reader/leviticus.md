@@ -351,7 +351,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > _บริบท: **ธรรมบัญญัติของเครื่องเผาบูชา (vv.2–6).** ระเบียบเฉพาะของปุโรหิต — รักษาไฟไม่ให้ดับ, จัดการเถ้า, เครื่องเผาบูชาเผาตลอดคืน._
 
-**10** และปุโรหิตจะสวมเสื้อคลุมผ้าป่านของตน และจะสวมเสื้อชั้นในผ้าป่านทับเนื้อหนัง และเขาจะเอาเถ้าของเครื่องเผาบูชาที่ไฟได้กินแล้วจากแท่นบูชาออก แล้ววางไว้ข้างแท่นบูชา
+**10** และปุโรหิตจะสวมเสื้อคลุมผ้าป่านของตน และจะสวมกางเกงชั้นในผ้าป่านทับเนื้อหนัง และเขาจะเอาเถ้าของเครื่องเผาบูชาที่ไฟได้กินแล้วจากแท่นบูชาออก แล้ววางไว้ข้างแท่นบูชา
 
 **11** แล้วเขาจะถอดเสื้อผ้าและสวมเสื้อผ้าอื่น และนำเถ้าออกไปนอกค่ายไปยังที่ที่บริสุทธิ์
 
@@ -1279,7 +1279,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 **3** อาโรนจะเข้าสู่บริสุทธิสถานด้วยวิธีนี้: ด้วยวัวหนุ่ม ลูกของฝูงโค เป็นเครื่องบูชาไถ่บาป และแกะตัวผู้เป็นเครื่องเผาบูชา
 
-**4** เขาจะสวมเสื้อตัวในผ้าป่านศักดิ์สิทธิ์ พร้อมเสื้อชั้นในผ้าป่าน เขาต้องคาดผ้าคาดเอวผ้าป่านและสวมผ้าโพกศีรษะผ้าป่าน เหล่านี้คือเครื่องแต่งกายศักดิ์สิทธิ์ ดังนั้นเขาต้องอาบน้ำก่อนจะสวม
+**4** เขาจะสวมเสื้อตัวในผ้าป่านศักดิ์สิทธิ์ พร้อมกางเกงชั้นในผ้าป่าน เขาต้องคาดผ้าคาดเอวผ้าป่านและสวมผ้าโพกศีรษะผ้าป่าน เหล่านี้คือเครื่องแต่งกายศักดิ์สิทธิ์ ดังนั้นเขาต้องอาบน้ำก่อนจะสวม
 
 **5** และเขาจะเอาจากชุมชนอิสราเอลแพะตัวผู้สองตัวสำหรับเครื่องบูชาไถ่บาป และแกะตัวผู้หนึ่งตัวเป็นเครื่องเผาบูชา
 
@@ -2420,7 +2420,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/leviticus_03.json` | `b3bf9e73771469c8f6f4dad4cf2864924400f14bf5d92ae1057527a3591fa912` |
 | `output/translations/leviticus_04.json` | `6d0051bed7ccc722e5a02fefe74cb8bf906820ea40e21ffa3ad254e36465d010` |
 | `output/translations/leviticus_05.json` | `f5516d0e8a7eaba17a870b9af9ae332d1d731a5b6f854a430ed9922c0feff752` |
-| `output/translations/leviticus_06.json` | `b8f74f79a8ebf879be850692bdbca65f10ec4efbfc0fb2e5e51fc697be8a52a7` |
+| `output/translations/leviticus_06.json` | `fc06f6d530c46f3d2c72935ff2924346619e2c4bd90b49e4dca3267f94c0cb17` |
 | `output/translations/leviticus_07.json` | `36c31a1065b5fd329341ae3440dd02a51839ca668f23f555e5b96ae8afdb164c` |
 | `output/translations/leviticus_08.json` | `73cfb646a403c5ebdc8e8d611e63ee74b5fe90e8145a348c2dc63633f594fc39` |
 | `output/translations/leviticus_09.json` | `331bdefb3afdebe96bcdda0d5aa85e2761b7a875ea8f7b3a557b7e28fcd8bb0c` |
@@ -2430,7 +2430,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/leviticus_13.json` | `b519fe0e60dbeb2b80379380f8530ff81373b89560fe486014366fc32d43a23d` |
 | `output/translations/leviticus_14.json` | `f35b06719888e3d2074a659623b40f0d8bda57ae40a6323ea8357c16c989c569` |
 | `output/translations/leviticus_15.json` | `b70a8aa90b6e82ee918a75d1afc1900ea943da4cd988a91bdcf7428ba166121f` |
-| `output/translations/leviticus_16.json` | `16883377237dd6cd9113591107846fd81bf3944aff3b4601fb9886af50e1f086` |
+| `output/translations/leviticus_16.json` | `ace9cca533af3537e7d6d101d4a2c36dc291073488312f635207af32be544b05` |
 | `output/translations/leviticus_17.json` | `bfcfb2841e2b8aed8c56f8cb2df511cf33f4132808c8fd69c6a065e6aa2a17be` |
 | `output/translations/leviticus_18.json` | `20a32088d2be2831de1c9bb5eec61ff18f88ecf3121b1ef1d06ad8a71fc60db0` |
 | `output/translations/leviticus_19.json` | `fbe5c6c8a2369207df9a9f549e5ee52c338a2aab95684b038e3751635e1f222d` |

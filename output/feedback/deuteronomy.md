@@ -2000,7 +2000,7 @@ _**ข้อ 8 — หมูเป็นมลทิน** — เป็นส่
 
 > ___
 
-**2** นี่คือวิธีของการยกเว้นหนี้: เจ้าหนี้ทุกคนต้องยกเลิกสิ่งที่เขาได้ให้เพื่อนบ้านของเขายืม เขาไม่ต้องเรียกร้องสิ่งใดจากเพื่อนบ้านหรือพี่น้องของเขา เพราะการยกเว้นหนี้แด่องค์พระผู้เป็นเจ้าได้ถูกประกาศแล้ว
+**2** นี่คือวิธีของการยกเว้นหนี้: เจ้าหนี้ทุกคนต้องยกเลิกสิ่งที่เขาได้ให้เพื่อนบ้านของเขายืม เขาต้องไม่เรียกร้องสิ่งใดจากเพื่อนบ้านหรือพี่น้องของเขา เพราะการยกเว้นหนี้แด่องค์พระผู้เป็นเจ้าได้ถูกประกาศแล้ว
 
 > ___
 
@@ -4638,7 +4638,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/deuteronomy_12.json` | `0bd0881575270aae7bd87ab9cd5e3bba73cfb7184deb6eee5b13e4da9abf9911` |
 | `output/translations/deuteronomy_13.json` | `7d9cb6a34ed235032424057f5249de157d81b06401eef03468fdfb45bb3b9db3` |
 | `output/translations/deuteronomy_14.json` | `f86acb39a8775cf1a790a6ab888250f0fed2d3b01cebc860d36bb2e3e3a48159` |
-| `output/translations/deuteronomy_15.json` | `2c285a81b0707e0e9beb996b6938a27a9baba432c7d31e26c4dbb70bcb46a82e` |
+| `output/translations/deuteronomy_15.json` | `3391c261f64dd4cf1fdae8578e56acead13401db8a1ed702250d1bb320861cb2` |
 | `output/translations/deuteronomy_16.json` | `4590fa3663a745cad79a9ee86fe85ae4a30ac32a9a33b5357f70607040efcf9a` |
 | `output/translations/deuteronomy_17.json` | `a3178746d0d74117b100b79bc9df056f8ea48d22de1515f322ff52fed1e7d77a` |
 | `output/translations/deuteronomy_18.json` | `5ead0c1c40370ece289bc66647a94a6b9a778de0153b0b54f5ff582d45447daf` |

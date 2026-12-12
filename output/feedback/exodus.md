@@ -2726,7 +2726,7 @@ _**บทบัญญัติพันธสัญญา.** บทนี้ค�
 
 > ___
 
-**25** ถ้าเจ้าให้เงินยืมแก่ชนชาติของเราในหมู่พวกเจ้าที่ยากจน เจ้าจะต้องไม่ทำตัวเป็นเจ้าหนี้ต่อเขา ไม่ต้องเรียกเก็บดอกเบี้ยจากเขา
+**25** ถ้าเจ้าให้เงินยืมแก่ชนชาติของเราในหมู่พวกเจ้าที่ยากจน เจ้าจะต้องไม่ทำตัวเป็นเจ้าหนี้ต่อเขา พวกเจ้าต้องไม่เรียกเก็บดอกเบี้ยจากเขา
 
 > ___
 
@@ -5163,7 +5163,7 @@ _**องค์พระผู้เป็นเจ้า** ในข้อ 22 �
 
 > ___
 
-**28** พร้อมผ้าโพกศีรษะผ้าป่านเนื้อดี หมวกประดับและเสื้อชั้นในผ้าป่านปั่นเนื้อดี
+**28** พร้อมผ้าโพกศีรษะผ้าป่านเนื้อดี หมวกประดับและกางเกงชั้นในผ้าป่านปั่นเนื้อดี
 
 > ___
 
@@ -5430,7 +5430,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/exodus_19.json` | `3cb087ae3431bafb468a7b5fa427fc46fbbd49799a1d6e146b47f5c60d0473d5` |
 | `output/translations/exodus_20.json` | `80d6dcac98ec264466d760005a1697f2ff6cc71350d2c5426a245d5e5f3e5855` |
 | `output/translations/exodus_21.json` | `eb61c86c8d487d82ed3122c5403488a6570337b48ead46c6e357afb699478854` |
-| `output/translations/exodus_22.json` | `9a9fb2b85fc1df1f296d4cf1bcb68e7c397e5fcde809998dd92d990edff6b816` |
+| `output/translations/exodus_22.json` | `1fc83bcf0bbbbf4cb4d78852b7a0ac6b27b8a56f725c55f49c58f5e3bada2031` |
 | `output/translations/exodus_23.json` | `84986388daad4cd8db18f56281f76d85a857cefb403a03f5d9285bebe83d5080` |
 | `output/translations/exodus_24.json` | `174383df3b5bddacc150f04030a4aba1a95de6d5ff661ec952a85fd9227d5deb` |
 | `output/translations/exodus_25.json` | `ea30bfe1b91f53c4498d88590bee83c48e12b5889930b6696a17afd5aafa2eca` |
@@ -5439,7 +5439,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/exodus_28.json` | `ad4981bb558989c564f78b0d6ada75f87e08f821cbe1a711bbe44b31bb517067` |
 | `output/translations/exodus_29.json` | `82caa5085fbbadedfadfd45dcc37cbc2c879af2fd0baa6901600945c4edbc3a2` |
 | `output/translations/exodus_30.json` | `c8debee5b854e0cc2f2097f88e090ba808962d0310ae7cfd85f85e21590aba8a` |
-| `output/translations/exodus_31.json` | `4fd032a679c468f82b06cc45d68f40ca0163fc9dc4911a3fb1d81e5ab37e339a` |
+| `output/translations/exodus_31.json` | `d6c646786b882d465d60d61b314bdfc1d58ac35553e22af8090105a3b9435059` |
 | `output/translations/exodus_32.json` | `a9646123fd389f10eb0a4792f34b79f4d8267fd5d5441a773cd406704c29b1e8` |
 | `output/translations/exodus_33.json` | `7809ad95a69858671361beff7a2fbe0b6956172aab7ce6790c4e9e3c4e3e3b43` |
 | `output/translations/exodus_34.json` | `ef85e98527bbc6211564cdd8fc5b4c8200c60f3376dc2ed27271b9796606f685` |
@@ -5447,6 +5447,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/exodus_36.json` | `5ba53cc4dc371da43c8573cb4029b9ea5879138710a16808fbf67198ec398015` |
 | `output/translations/exodus_37.json` | `99f2b2e17414597cc9934fd31b268a7fe9b2f39321ab97d9fc37044db67b8b35` |
 | `output/translations/exodus_38.json` | `3fd94e9677db2527b06fb0f4ab8350a86abd14129ea0631620b2d83c4f6a3b41` |
-| `output/translations/exodus_39.json` | `29ea91639c9f3af27f4fdd67065983c45c7d74ec5c586747291b6f5d74594cb1` |
+| `output/translations/exodus_39.json` | `a9c4f318531065893189319c4186da7b1f74e62d2bda35e6979c18bfd46c3a05` |
 | `output/translations/exodus_40.json` | `82b2151c50ae405d93b8dca162c3e44984a9af393995209577d8e788bab50ce6` |
 

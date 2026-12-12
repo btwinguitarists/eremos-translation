@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **LEV 16:4** (sim=0.13)
-  - Thai: เขาจะสวมเสื้อตัวในผ้าป่านศักดิ์สิทธิ์ พร้อมเสื้อชั้นในผ้าป่าน เขาต้องคาดผ้าคาดเอวผ้าป่านและสวมผ้าโพกศีรษะผ้าป่าน เหล่านี้คือเครื่องแต่งกายศักดิ์สิทธิ์ ดังนั้นเขาต้องอาบน้ำก่อนจะสวม
-  - Back: A holy linen tunic he shall wear, and linen undergarments shall be on his flesh; and in a linen sash he shall gird, and in a linen turban he shall wrap—these are holy garments—and he shall bathe his flesh in water and put them on.
+- **LEV 16:4** (sim=0.07)
+  - Thai: เขาจะสวมเสื้อตัวในผ้าป่านศักดิ์สิทธิ์ พร้อมกางเกงชั้นในผ้าป่าน เขาต้องคาดผ้าคาดเอวผ้าป่านและสวมผ้าโพกศีรษะผ้าป่าน เหล่านี้คือเครื่องแต่งกายศักดิ์สิทธิ์ ดังนั้นเขาต้องอาบน้ำก่อนจะสวม
+  - Back: A holy linen tunic he shall wear, and linen underpants shall be on his flesh; and in a linen sash he shall gird, and in a linen turban he shall wrap—these are holy garments—and he shall bathe his flesh in water and put them on.
   - BSB:  He is to wear the sacred linen tunic, with linen undergarments. He must tie a linen sash around him and put on the linen turban. These are holy garments; so he must bathe himself with water before he puts them on.
 - **LEV 16:16** (sim=0.19)
   - Thai: ดังนั้นเขาจะทำการลบมลทินบาปสำหรับอภิสุทธิสถานเพราะมลทินและการกบฏของบุตรอิสราเอลในเรื่องบาปทั้งหมดของพวกเขา และเขาจะทำเช่นเดียวกันสำหรับเต็นท์นัดพบที่ประทับท่ามกลางพวกเขา เพราะถูกล้อมรอบด้วยมลทินของพวกเขา
