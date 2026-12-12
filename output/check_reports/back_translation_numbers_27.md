@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **NUM 27:11** (sim=0.25)
-  - Thai: และถ้าบิดาของเขาไม่มีพี่น้อง พวกเจ้าจงให้มรดกของเขาแก่ญาติของเขาที่อยู่ใกล้ที่สุดจากตระกูลของเขา และเขาจะครอบครอง สิ่งนี้จะเป็นกฎเกณฑ์แห่งคำพิพากษาสำหรับชนอิสราเอล ตามที่องค์พระผู้เป็นเจ้าทรงบัญชาโมเสส’”
+  - Thai: และถ้าบิดาของเขาไม่มีพี่ชายหรือน้องชาย พวกเจ้าจงให้มรดกของเขาแก่ญาติของเขาที่อยู่ใกล้ที่สุดจากตระกูลของเขา และเขาจะครอบครอง สิ่งนี้จะเป็นกฎเกณฑ์แห่งคำพิพากษาสำหรับชนอิสราเอล ตามที่องค์พระผู้เป็นเจ้าทรงบัญชาโมเสส’”
   - Back: 'And if his father has no brothers, then you shall give his inheritance to his kinsman nearest to him from his clan, and he shall possess it; and it shall be for the sons of Israel a statute of judgment, as the LORD commanded Moses.'
   - BSB:  And if his father has no brothers, give his inheritance to the next of kin from his clan, that he may take possession of it. This is to be a statutory ordinance for the Israelites, as the LORD has commanded Moses.’”
 - **NUM 27:14** (sim=0.23)
