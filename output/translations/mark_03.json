@@ -613,7 +613,7 @@
     "greek": "καὶ Ἀνδρέαν καὶ Φίλιππον καὶ Βαρθολομαῖον καὶ Μαθθαῖον καὶ Θωμᾶν καὶ Ἰάκωβον τὸν τοῦ Ἁλφαίου καὶ Θαδδαῖον καὶ Σίμωνα τὸν Καναναῖον",
     "bsb_english": "Andrew, Philip, Bartholomew, Matthew, Thomas, James son of Alphaeus, Thaddaeus, Simon the Zealot,",
     "translation": {
-      "thai": "อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนชาวคานาอัน",
+      "thai": "อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนเศโลเท",
       "key_decisions": [
         {
           "greek": "Ἀνδρέαν / Φίλιππον / Βαρθολομαῖον / Μαθθαῖον / Θωμᾶν",
@@ -632,12 +632,12 @@
         },
         {
           "greek": "τὸν Καναναῖον",
-          "thai": "ชาวคานาอัน",
-          "rationale": "Καναναῖος — transliterated Aramaic qanʾana (zealot). Mark preserves the Aramaic form (unlike Luke 6:15's Greek ζηλωτής). Translation decision: transliterate 'ชาวคานาอัน' (the Cananaean) rather than translate as 'ผู้คลั่งศาสนา' (the Zealot). Rationale: (1) Mark deliberately kept the Aramaic — losing this flavor in Thai would erase Markan style; (2) BSB translates but our project's optimal-equivalence principle preserves the author's distinctive choice. Note: this is NOT 'Canaanite' (ethnic); it is 'Zealot' (political faction, supporters of Jewish independence from Rome). Must be flagged in notes to prevent misreading."
+          "thai": "เศโลเท",
+          "rationale": "Mark preserves the Aramaic epithet in Greek letters. เศโลเท conveys the equivalent title used in Acts 1:13 without implying ethnicity."
         }
       ],
-      "notes": "'Simon the Cananaean' (ὁ Καναναῖος) is Mark's preferred form; Luke writes 'Simon the Zealot' (ὁ ζηλωτής). Both refer to the political-religious movement of Jewish nationalist fervor against Rome (eventually leading to the 66–70 AD revolt). The Thai rendering 'ชาวคานาอัน' is transliteration, not the ethnic 'Canaanite' of the Old Testament. Thai readers may need a footnote clarifying that 'คานาอัน' here = 'Zealot (Aramaic qanʾana),' not 'Canaan' the ancient territory.",
-      "thai_summary": "‘ซีโมนชาวคานาอัน’ ในมาระโก = ‘ซีโมนคนที่นิยมความเคร่งศาสนา’ (Zealot) ในลูกา 6:15 ชาวเศโลทเป็นกลุ่มชาวยิวที่ต่อต้านโรมอย่างรุนแรง การที่พระเยซูเรียกทั้งคนเก็บภาษี (รับใช้โรม) และคนเศโลท (ต่อต้านโรม) มาเป็นสาวกร่วมกันเป็นการประกาศถึงการเปลี่ยนแปลงที่อาณาจักรของพระเจ้าสร้าง",
+      "notes": "Compare Καναναῖος in Matthew 10:4 and ζηλωτής in Luke 6:15 and Acts 1:13. The epithet alone does not establish political membership.",
+      "thai_summary": "มาระโกถอดเสียงฉายาของซีโมนจากภาษาอาราเมค ส่วนลูกา 6:15 และกิจการ 1:13 ใช้คำกรีกว่า “เศโลเท” หมายถึงผู้กระตือรือร้น ฉายานี้เพียงอย่างเดียวยังบอกไม่ได้ว่าซีโมนเป็นสมาชิกกลุ่มต่อต้านโรมหรือไม่",
       "thai_literal": null
     },
     "model": "claude-opus-4-6 (manual)"

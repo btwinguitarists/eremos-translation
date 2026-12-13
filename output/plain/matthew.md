@@ -596,7 +596,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **3** ฟีลิปและบารโธโลมิว โธมัสและมัทธิวคนเก็บภาษี ยากอบบุตรอัลเฟอัสและธัดเดอัส
 
-**4** ซีโมนชาวคานาอัน และยูดาสอิสคาริโอทผู้ที่ได้ทรยศพระองค์ในภายหลัง
+**4** ซีโมนเศโลเท และยูดาสอิสคาริโอทผู้ที่ได้ทรยศพระองค์ในภายหลัง
 
 **5** พระเยซูทรงใช้สาวกสิบสองคนนี้ออกไปและทรงสั่งพวกเขาว่า “อย่าไปในทางของคนต่างชาติ และอย่าเข้าไปในเมืองของชาวสะมาเรียใดๆ
 
@@ -2269,7 +2269,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_07.json` | `d6cfb339904854105146f5f10ed36a892ce2ab99b58afda9ea28359c681d5a6c` |
 | `output/translations/matthew_08.json` | `2e960561185109225d8e6795cf3a9c4fc47b25d5267f50b691d86021f5fb2dc0` |
 | `output/translations/matthew_09.json` | `75a92406c6e13d1b502ee832ab45a7f202ef05a2152ef589b97fee330ddf4b74` |
-| `output/translations/matthew_10.json` | `50988770a4453d1498a62819ea15ef0ae103f4701eaed7707877835f5253a72a` |
+| `output/translations/matthew_10.json` | `632fe7319bfc1d18893f015f62cabcc047c43bb80050b6e58727f125fe7ae1f8` |
 | `output/translations/matthew_11.json` | `b8f2695e5592a05f23560511b617e8141a8e7e6635933182df29e5b8e21385b4` |
 | `output/translations/matthew_12.json` | `f8897523d81339d091affae6d85fc3df98b8b4b552f3c4aae609b19c8d8aa0cf` |
 | `output/translations/matthew_13.json` | `4f5fe873cd372e0a35816bba3985ae5ae53b7121efc3cadfa986538fe1c53f89` |

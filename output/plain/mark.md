@@ -209,7 +209,7 @@ _วลี "พระบุตรของพระเจ้า" (υἱοῦ θ�
 
 **17** ยากอบบุตรเศเบดี และยอห์นน้องชายของยากอบ (พระองค์ทรงประทานชื่อให้ทั้งสองว่า “โบอาเนอเกส” ซึ่งแปลว่า “บุตรแห่งฟ้าร้อง”)
 
-**18** อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนชาวคานาอัน
+**18** อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนเศโลเท
 
 **19** และยูดาสอิสคาริโอท ผู้ที่ต่อมาได้ทรยศขายพระองค์
 
@@ -1450,7 +1450,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/mark_01.json` | `9830dd61a265d814ac7af2b5f9c67a14f5316be9fd47e287064b5b8f43b04f21` |
 | `output/translations/mark_02.json` | `fdc642826e585baba9a9f6cc3c660a0cd007bad8704fa10662e831647dcf1dfe` |
-| `output/translations/mark_03.json` | `df882baba184abf3f5b3e50608c1276a3523cb833e575cea204e25bc63498c94` |
+| `output/translations/mark_03.json` | `0081e21387ead4fce0c2a952ac634843af53d9df0e7960a757f31970e200db8e` |
 | `output/translations/mark_04.json` | `53baa4265344515a55719344bffac569f3d673304c5274061f8faae101493e19` |
 | `output/translations/mark_05.json` | `29bf7f6b4fc6672bc13c720a4878b8a717f8ba4ee03516924d55a7a99269c905` |
 | `output/translations/mark_06.json` | `3bb56a8d1419a895de99294cd4eb1f624753e17ef948bb9a68d26cb6d00dfef3` |
