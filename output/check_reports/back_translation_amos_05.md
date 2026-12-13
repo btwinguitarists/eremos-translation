@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **Amos 5:3** (sim=0.15)
-  - Thai: เพราะองค์พระผู้เป็นเจ้าผู้ทรงเป็นเจ้านายตรัสดังนี้ว่า เมืองที่ส่งคนออกไปพันคน จะเหลือกลับมาเพียงร้อยคน และเมืองที่ส่งออกไปร้อยคน จะเหลือเพียงสิบคนสำหรับพงศ์พันธุ์อิสราเอล
+  - Thai: เพราะองค์พระผู้เป็นเจ้าตรัสดังนี้ว่า เมืองที่ส่งคนออกไปพันคน จะเหลือกลับมาเพียงร้อยคน และเมืองที่ส่งออกไปร้อยคน จะเหลือเพียงสิบคนสำหรับพงศ์พันธุ์อิสราเอล
   - Back: For thus says the Lord GOD: The city that sends out a thousand will have a hundred left, and the one that sends out a hundred will have ten left, for the house of Israel.
   - BSB:  This is what the Lord GOD says: “The city that marches out a thousand strong will have but a hundred left, and the one that marches out a hundred strong will have but ten left in the house of Israel.”
 - **Amos 5:16** (sim=0.35)
