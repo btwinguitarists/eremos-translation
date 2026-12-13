@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **Jeremiah 23:8** (sim=0.12)
-  - Thai: แต่จะกล่าวว่า “องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่แน่ฉันใด ผู้ทรงนำและพาเชื้อสายของวงศ์วานอิสราเอลขึ้นมาจากแผ่นดินทางเหนือ และจากแผ่นดินทั้งปวงที่เราได้ขับไล่พวกเขาไป” แล้วพวกเขาจะได้อาศัยในแผ่นดินของตน
-  - Back: but they will say, As surely as the LORD lives, who brought and led the descendants of the house of Israel up out of the land of the north and from all the lands to which I had driven them. Then they will dwell in their own land.
+- **Jeremiah 23:8** (sim=0.11)
+  - Thai: แต่จะกล่าวว่า “องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่แน่ ผู้ทรงนำและพาเชื้อสายของวงศ์วานอิสราเอลขึ้นมาจากแผ่นดินทางเหนือ และจากแผ่นดินทั้งปวง” คือแผ่นดินที่เราได้ขับไล่พวกเขาไป แล้วพวกเขาจะได้อาศัยในแผ่นดินของตน
+  - Back: but they will say, “As surely as the LORD lives, who brought and led the descendants of the house of Israel up out of the land of the north and from all the lands” — the lands to which I had driven them. Then they will dwell in their own land.
   - BSB:  Instead they will say, ‘As surely as the LORD lives, who brought and led the descendants of the house of Israel up out of the land of the north and all the other lands to which He had banished them.’ Then they will dwell once more in their own land.”
 - **Jeremiah 23:32** (sim=0.08)
   - Thai: ดูเถิด เราจะต่อสู้กับบรรดาผู้ที่เผยความฝันเท็จ องค์พระผู้เป็นเจ้าตรัสไว้ดังนี้ คือผู้ที่เล่าความฝันเหล่านั้นและนำประชากรของเราให้หลงผิดด้วยความเท็จและความเลินเล่อโอหังของพวกเขา ทั้งที่เราไม่ได้ใช้หรือบัญชาพวกเขา และพวกเขาก็ไม่เป็นประโยชน์อันใดแก่ชนชาตินี้เลย องค์พระผู้เป็นเจ้าตรัสไว้ดังนี้
