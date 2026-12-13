@@ -1218,7 +1218,7 @@ _**องค์พระผู้เป็นเจ้า** ในข้อ 26 (
 
 > ___
 
-**25** เอเบอร์มีบุตรชายสองคน คนหนึ่งชื่อเปเลก เพราะในสมัยของเขาแผ่นดินโลกถูกแบ่งแยก น้องชายของเขาชื่อโยคทาน
+**25** เอเบอร์มีบุตรชายสองคน คนหนึ่งชื่อเปเลก เพราะในสมัยของเขาแผ่นดินโลกถูกแบ่งแยก อีกคนหนึ่งชื่อโยคทาน
 
 > ___
 
@@ -4816,7 +4816,7 @@ _บทที่ 35 ไม่มีคำ יהוה (Tetragrammaton) ปราก
 
 > ___
 
-**22** บุตรของโลทานคือ โฮรี และเฮมาม น้องสาวของโลทานคือทิมนา
+**22** บุตรของโลทานคือ โฮรี และเฮมาม พี่น้องหญิงของโลทานคือทิมนา
 
 > ___
 
@@ -6940,7 +6940,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_07.json` | `ea065d6a070ff43308a4c5e032d0e1e5bf82236abceda56bb5f1ba835c565365` |
 | `output/translations/genesis_08.json` | `1370664622a2039f030cd4c82391da89c60c01f55bca0d787d524c136dbd384c` |
 | `output/translations/genesis_09.json` | `c08244b233063b40b540c6b6c68d01cd8f6358e1a1965ce6e4265d72f374c95f` |
-| `output/translations/genesis_10.json` | `042ab4b5b66090163a81a14dba27180a8c6e63ce9baff287b53a1a6bfb00ae2b` |
+| `output/translations/genesis_10.json` | `dd9db8f8c3e60bf697d48df6b59720bb4fdce589b29bad54e669ad60ff74e6e7` |
 | `output/translations/genesis_11.json` | `3fe38fbf6dab139a0a97e5aa3f6a2dec1986dba747c05614881da081eb7ef7e0` |
 | `output/translations/genesis_12.json` | `921f4f7aad35cc2825e681a2b1df0a303d17fe69b69fbed9ce246c46521d34f2` |
 | `output/translations/genesis_13.json` | `ba0f6cdcbd64277e8d27fe685b67c0e634771ce68ca73bc53d7f8b1ca293c999` |
@@ -6966,7 +6966,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_33.json` | `00abf556eb7457ab41d5f8a6c484c38184a0dc48d73764ed661caeba88a93049` |
 | `output/translations/genesis_34.json` | `8ef423c66e3e0802ffca389e498bfc8dc8caa4c0309810062574f7da75766bc4` |
 | `output/translations/genesis_35.json` | `1e10e22a6a6468edc56f08e2f0e719912eb2c36bc7692932abfcacb00c9e72bf` |
-| `output/translations/genesis_36.json` | `5df764212e0a9582e871d09661d939aa1a8a9b9e82c85d3644267f5c9b6c2b95` |
+| `output/translations/genesis_36.json` | `a2e09085f0834d00e4ab314e281a5d8684821556aa26316bf90927188322437a` |
 | `output/translations/genesis_37.json` | `a4aa8cae1871887eed7d6b4bedfd3f82904790852689e01c0e5784a947daab56` |
 | `output/translations/genesis_38.json` | `06b50acd9bd46e6aab0d9215ab32bdefac5db05ca1d5bf5f71dadcec9787f11a` |
 | `output/translations/genesis_39.json` | `6cc30dc73ca9e519070a436be7aedf19941c8b483f3c40e7a13e8405782e05dc` |
