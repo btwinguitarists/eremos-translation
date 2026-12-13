@@ -34,7 +34,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **13** เมื่อเข้าไปในเมืองแล้ว พวกเขาก็ขึ้นไปยังห้องชั้นบนซึ่งเป็นที่พักของพวกเขา คือ เปโตร ยอห์น ยากอบ อันดรูว์ ฟีลิป โธมัส บารโธโลมิว มัทธิว ยากอบบุตรอัลเฟอัส ซีโมนเศโลเท และยูดาสบุตรยากอบ
 
-**14** คนเหล่านี้ทุกคนร่วมใจกันอุทิศตัวในการอธิษฐาน พร้อมกับพวกผู้หญิง มารีย์มารดาของพระเยซู และกับบรรดาน้องชายของพระองค์
+**14** คนเหล่านี้ทุกคนร่วมใจกันอุทิศตัวในการอธิษฐาน พร้อมกับพวกผู้หญิง มารีย์มารดาของพระเยซู และกับบรรดาพี่น้องของพระองค์
 
 **15** ในวันเหล่านั้น เปโตรยืนขึ้นท่ามกลางหมู่พี่น้อง (ซึ่งเป็นฝูงชนรวมกันประมาณหนึ่งร้อยยี่สิบคน) แล้วกล่าวว่า
 
@@ -2130,7 +2130,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/acts_01.json` | `b9bb9c302c1d5e1c6a6d9951649f96e1a86df0d479924f74b59693aebe1ce4b1` |
+| `output/translations/acts_01.json` | `befeaea6a5133e8d77cce88f64fc32462b367832d248bc7a8251b21e518b3c50` |
 | `output/translations/acts_02.json` | `5d4e96b389a31d8889e8d1c43a72fba8a1a81519b4db957e88b8c27ece3740f2` |
 | `output/translations/acts_03.json` | `c30a58a2c763efa91a6049a46e488635eb588602788cfe6788b081bae0fd9a8d` |
 | `output/translations/acts_04.json` | `b2971f25f6c6af991be7636c7564e3f61c995857cc25f1dceb1f71addffc8a1c` |
@@ -2141,16 +2141,16 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/acts_09.json` | `51b1a01cd54f2154fc0f520fd67aa3bf6272111b1e0579f1d7ec4ad94d9814d9` |
 | `output/translations/acts_10.json` | `f9caf2e053c44167fac2658348d0c6571400bf9d22e2701b710acdbc3affd2bc` |
 | `output/translations/acts_11.json` | `429a97c600dcb6903d79436d45d4969a94b97ff805dce57cd3f8f939e32be64e` |
-| `output/translations/acts_12.json` | `a9bc38e70a656c110d4a1d18bc6547f559d1059fe4dd36f061d4820ec135cffb` |
+| `output/translations/acts_12.json` | `e771fe633871e5590b81de73085ba7ab26a7f527acd1cb76762721da524985a7` |
 | `output/translations/acts_13.json` | `fe4eb57bbbc4482e8479d54850ec973b5a185634eb42d309e0f52a05682bccb9` |
 | `output/translations/acts_14.json` | `0e54b5f8c2d4d14047d73fe1b4ea37d6b55b8785028cb8b69b0c8e257af38534` |
-| `output/translations/acts_15.json` | `146080f46c07c5cd77300bd19a113f748627b9caed7fcb8ee183e0e3effb2330` |
+| `output/translations/acts_15.json` | `d9a21791203f7acbdf7cd49189e03e3835bd1fdf838dcc6995e9a2a687792aae` |
 | `output/translations/acts_16.json` | `3f1c4fd7c2b74876e9cb7865dac423839dbd08f98e40234a99dd7fcc0ba5e887` |
 | `output/translations/acts_17.json` | `35ca9f34eadac0a1d95ae85f8b90c1f4c7097cadc0eb2ef86c14671b746ce98b` |
 | `output/translations/acts_18.json` | `df0fc78a49988499024df8462c2ceab8954c8488eb051b8d2a031dc8e96510eb` |
 | `output/translations/acts_19.json` | `198061e13bb957e162bdf86f350359b8b3b4ac9d44a0aa0bc37266ecf4004425` |
 | `output/translations/acts_20.json` | `9d1d8f8f68e9eb3f10a1a57859754f4632bb882e7ecff8471a77e4192adf1be6` |
-| `output/translations/acts_21.json` | `6c5834db09b38581b556389c0164f3da37cf6c9b52e61e81320c3836a282521a` |
+| `output/translations/acts_21.json` | `9bab9618073ea8d9974312f6a74298bcc1a9288eccc32cfdeb5f70147f06cbfc` |
 | `output/translations/acts_22.json` | `e552f96004c134ec23387ab25051ac92b1579580d84117afec44c63db66f5415` |
 | `output/translations/acts_23.json` | `82577ed4684b8c1a76178f9772e1ff29c67596031e12cbc79e09f68f9a44bf6c` |
 | `output/translations/acts_24.json` | `ad216ab83a4cf4027a89234fe508c15e286f54283eaaf8a20debb2c73f0ac393` |

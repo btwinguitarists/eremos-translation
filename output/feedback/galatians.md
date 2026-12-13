@@ -102,7 +102,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**19** แต่ข้าพเจ้าไม่ได้พบกับอัครทูตคนอื่นเลย นอกจากยากอบ น้องชายขององค์พระผู้เป็นเจ้า
+**19** แต่ข้าพเจ้าไม่ได้พบกับอัครทูตคนอื่นเลย นอกจากยากอบผู้เป็นพี่น้องกับองค์พระผู้เป็นเจ้า
 
 > ___
 
@@ -654,7 +654,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/galatians_01.json` | `cde7c8b0d6b1d372dfb6142602d97cd55443edfce2b69f23b69ba3c71077617f` |
+| `output/translations/galatians_01.json` | `d3d9f22894c39c2f43fd8a6e75823342daa89391cd35a39a411b6090b6688583` |
 | `output/translations/galatians_02.json` | `8af726c9545f70b6237e627ec84eb1e930e58007f100a3c61b5e47e22685009d` |
 | `output/translations/galatians_03.json` | `da14bbdedc5e5667185e451d13b1a757feb4772feacba74099502b697c1e4009` |
 | `output/translations/galatians_04.json` | `2a4c3f6389dd63525fdae29be12c1fdb3b141ba392a500889221ba28f5724249` |

@@ -282,7 +282,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** ภายหลังเหตุการณ์นี้ พระองค์เสด็จลงไปยังเมืองคาเปอรนาอุม พร้อมด้วยมารดา พวกน้องชาย และพวกสาวกของพระองค์ และพักอยู่ที่นั่นไม่กี่วัน
+**12** ภายหลังเหตุการณ์นี้ พระองค์เสด็จลงไปยังเมืองคาเปอรนาอุม พร้อมด้วยมารดา พวกพี่น้อง และพวกสาวกของพระองค์ และพักอยู่ที่นั่นไม่กี่วัน
 
 > ___
 
@@ -1194,7 +1194,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**3** พวกน้องชายของพระองค์จึงทูลพระองค์ว่า “จงออกจากที่นี่และไปยังแคว้นยูเดีย เพื่อสาวกของท่านจะได้เห็นการงานที่ท่านกระทำด้วย
+**3** พวกพี่น้องของพระองค์จึงทูลพระองค์ว่า “จงออกจากที่นี่และไปยังแคว้นยูเดีย เพื่อสาวกของท่านจะได้เห็นการงานที่ท่านกระทำด้วย
 
 > ___
 
@@ -1202,7 +1202,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**5** เพราะแม้แต่พวกน้องชายของพระองค์ก็ยังไม่เชื่อในพระองค์
+**5** เพราะแม้แต่พวกพี่น้องของพระองค์ก็ยังไม่เชื่อในพระองค์
 
 > ___
 
@@ -1222,7 +1222,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**10** แต่เมื่อพวกน้องชายของพระองค์ขึ้นไปยังเทศกาลแล้ว พระองค์เองก็เสด็จขึ้นไปด้วย ไม่ใช่อย่างเปิดเผย แต่อย่างเป็นการลับ
+**10** แต่เมื่อพวกพี่น้องของพระองค์ขึ้นไปยังเทศกาลแล้ว พระองค์เองก็เสด็จขึ้นไปด้วย ไม่ใช่อย่างเปิดเผย แต่อย่างเป็นการลับ
 
 > ___
 
@@ -3631,12 +3631,12 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/john_01.json` | `bea357926a88eacacc73db4f43eb2d94bbb874c073e589fea662608e3263d42e` |
-| `output/translations/john_02.json` | `8982e4ce40574fac04acf20d04c59372136fe4a3664468ff819ea72413e0ae91` |
+| `output/translations/john_02.json` | `8b09f8bbfebe8299cf1f59e6fa1c75b1d15896b40a24f21ee116711298674b0c` |
 | `output/translations/john_03.json` | `0c21c8a112635a21a69359fb033adf64a27da7bd014cb0fca80ad1b497dc9e8d` |
 | `output/translations/john_04.json` | `d93549d3bc65e97eb2312a31e7884d01a54cd08b6188b58acb14c9f56bd8da2d` |
 | `output/translations/john_05.json` | `fd32864e7844c90e7ce3ad4ae7fa6a5a6c2cc880c1d0f31f5d467c56cb124468` |
 | `output/translations/john_06.json` | `906f5886e1e02beb185c4126505a545ef2433c838be02ac891c492a1fca1b867` |
-| `output/translations/john_07.json` | `c17d2d8ccaf0dc3a56bd83b2eecc00ac60c78b892fb65168cb91766612e1b699` |
+| `output/translations/john_07.json` | `bab939a03e2ac245089280c96ea8244738e0670785e3e8694ec8be887db3320c` |
 | `output/translations/john_08.json` | `d1919777e42a28c002889e2530657123d4e91505d9bdd40906fec1cf9c52e7c4` |
 | `output/translations/john_09.json` | `e1b930161979919531cfe3c84d3f3bf295704a41242b3b7c00bbd153ffb695a2` |
 | `output/translations/john_10.json` | `9c2ff90c35fe3362a27e7ec07382366d72324f4eae39673650d5f7e2bcd1163c` |

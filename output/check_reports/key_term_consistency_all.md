@@ -2,8 +2,8 @@
 
 - Rule violations: **0**
 - Undocumented multi-renderings: **0**
-- Documented multi-renderings: 479
-- Consistent single renderings: 18786
+- Documented multi-renderings: 478
+- Consistent single renderings: 18787
 
 ## ✅ Documented multi-renderings (contextual variance)
 
@@ -169,8 +169,7 @@
 - **οἱ μὲν...οἱ δὲ** — บางพวก...บ้างก็ (1x), บางคน...แต่บางคน (1x)
 - **οἱ πατέρες ἡμῶν** — บรรพบุรุษของเรา (1x), บรรพบุรุษของพวกเรา (1x)
 - **οἱ τὰ χρήματα ἔχοντες** — คนที่มีทรัพย์สมบัติ (1x), คนมั่งมี (1x)
-- **οἱ ἀδελφοὶ** — พวกพี่น้อง (2x), พวกน้องชาย (1x)
-- **οἱ ἀδελφοὶ αὐτοῦ** — พวกน้องชายของพระองค์ (1x), บรรดาพี่น้องของพระองค์ (1x)
+- **οἱ ἀδελφοὶ αὐτοῦ** — พวกพี่น้องของพระองค์ (1x), บรรดาพี่น้องของพระองค์ (1x)
 - **οἱ ἀρχιερεῖς καὶ οἱ Φαρισαῖοι** — พวกมหาปุโรหิตและพวกฟารιสี (2x), บรรดาหัวหน้าปุโรหิตและพวกฟาริสี (1x)
 - **οἱ ἀρχιερεῖς καὶ οἱ πρεσβύτεροι τοῦ λαοῦ** — พวกมหาปุโรหิตและพวกผู้อาวุโสของประชาชน (1x), บรรดาหัวหน้าปุโรหิตและพวกผู้อาวุโสของประชาชน (1x)
 - **οἱ ἄνθρωποι** — คนทั้งหลาย (2x), คนเหล่านั้น (1x)
@@ -489,4 +488,4 @@
 
 ## ✅ Single-rendering lemmas
 
-18786 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.
+18787 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.
