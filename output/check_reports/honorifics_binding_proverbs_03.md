@@ -7,4 +7,4 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 ## ⚠ Warnings
 
-- **Proverbs 3:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้ทางเด` — `…ทุกวิถีทางของเจ้า และพระองค์จะทรงทำให้ทางเดินของเจ้าราบเรียบ…`
+- **Proverbs 3:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้ทางเด` — `…ทุกวิถีทางของเจ้า และพระองค์จะทรงทำให้ทางเดินของเจ้าตรง…`
