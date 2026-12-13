@@ -3946,7 +3946,7 @@ _บทที่ 45 ไม่มีคำ יהוה (Tetragrammaton) ปราก
 
 **16** บุตรของกาด คือศิฟโยน ฮักกี ชูนี เอสโบน เอรี อาโรดี และอาเรลี
 
-**17** บุตรของอาเชอร์ คืออิมนาห์ อิชวาห์ อิชวี เบรียาห์ และเสราห์น้องสาวของพวกเขา บุตรของเบรียาห์คือเฮเบอร์และมัลคีเอล
+**17** บุตรของอาเชอร์ คืออิมนาห์ อิชวาห์ อิชวี เบรียาห์ และเสราห์พี่น้องหญิงของพวกเขา บุตรของเบรียาห์คือเฮเบอร์และมัลคีเอล
 
 **18** เหล่านี้คือบุตรของศิลปาห์ที่ลาบันให้แก่เลอาห์บุตรสาวของท่าน นางคลอดเหล่านี้ให้ยาโคบ — สิบหกคน
 
@@ -4362,7 +4362,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_43.json` | `e5b4bd0e677b5e1dd805da078810fa4e5dc80ff7f2e20bbe35d37730644df78d` |
 | `output/translations/genesis_44.json` | `f3583a0de59f7e741d8376b447516af3a88deb034690e97a7de1b03b6a665611` |
 | `output/translations/genesis_45.json` | `139b3925592ebe40f5fc0bc5d4ca6168b83d3434fe544f33c06d06ef73dd2e7b` |
-| `output/translations/genesis_46.json` | `aca519e79c2ef67e402920602b1569c9ce9f162d21b8fbd2e9c09d9ba392ecba` |
+| `output/translations/genesis_46.json` | `4e74d6de0d96de61a20296107e8d75bec2f2321a47c4916ddc0475cd415d18eb` |
 | `output/translations/genesis_47.json` | `02e40d9b3e5beb97f1b78bc9868bac45c4b4e64fbf222a14d69a0119747cf61a` |
 | `output/translations/genesis_48.json` | `d2bf4580cab847cdc83a9d048bee407ecc0f6dbb954d338c2f8b33f0c6a16204` |
 | `output/translations/genesis_49.json` | `6bc27fe247c8a3d02ea300f920c9d9fda909aea201172571ce924e8932db8ae8` |
