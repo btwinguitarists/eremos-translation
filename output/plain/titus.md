@@ -10,7 +10,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **1** เปาโล ผู้รับใช้ของพระเจ้า และเป็นอัครทูตของพระเยซูคริสต์ เพื่อความเชื่อของผู้ที่พระเจ้าทรงเลือกสรร และเพื่อความรู้แห่งความจริงซึ่งนำไปสู่ความเคร่งในพระเจ้า
 
-**2** ในความหวังแห่งชีวิตนิรันดร์ ซึ่งพระเจ้าผู้ไม่ตรัสมุสาทรงสัญญาไว้ตั้งแต่ก่อนเริ่มยุคนิรันดร์
+**2** ในความหวังแห่งชีวิตนิรันดร์ ซึ่งพระเจ้าผู้ไม่ตรัสมุสาทรงสัญญาไว้ตั้งแต่ก่อนยุคสมัยทั้งปวง
 
 **3** และในเวลาอันสมควรของพระองค์ พระองค์ทรงเปิดเผยพระวจนะของพระองค์ผ่านการประกาศ ซึ่งข้าพเจ้าได้รับมอบหมาย ตามพระบัญชาของพระเจ้าพระผู้ช่วยให้รอดของเรา
 
@@ -116,7 +116,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/titus_01.json` | `8a759eb0a17bbaa856e6b26240803be3b476cd9ba64fb4c15146a858a6178974` |
+| `output/translations/titus_01.json` | `5b6abc9396ddfec3eb641d67dddfa115545c57cab3e6134ce7fdac910e557d21` |
 | `output/translations/titus_02.json` | `73d79cad0c8c5bb5438fb1c12e7abe9229a2876110f228c9666f81711d6025ab` |
 | `output/translations/titus_03.json` | `55af111376f138db9431f22c647d40895161f2b861985378d68f95f0138abc0a` |
 
