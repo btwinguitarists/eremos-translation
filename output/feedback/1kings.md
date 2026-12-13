@@ -3011,7 +3011,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**16** และจงเจิมตั้งเยฮูบุตรของนิมชีเป็นกษัตริย์เหนืออิสราเอล และเจิมเอลีชาบุตรของชาฟัทจากอาเบลเมโฮลาห์ให้เป็นผู้เผยพระวจนะแทนเจ้า
+**16** และจงเจิมตั้งเยฮูหลานชายของนิมชีเป็นกษัตริย์เหนืออิสราเอล และเจิมเอลีชาบุตรของชาฟัทจากอาเบลเมโฮลาห์ให้เป็นผู้เผยพระวจนะแทนเจ้า
 
 > ___
 
@@ -3621,7 +3621,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/1kings_16.json` | `695e3577442579032ad225a1c1eb7c633b8b127df751029af9beadf3c204d582` |
 | `output/translations/1kings_17.json` | `73106beb04958d9484dfd4a33428a7a6d83ca3a7b398b22882d90dec9b66386d` |
 | `output/translations/1kings_18.json` | `66808329619ba1d60ab9505c58e08a8c371a99d18e52c484ca8559b5f0aae0a9` |
-| `output/translations/1kings_19.json` | `a4124a7ce7558bec999b3c8c77ef63ff6f9b4b5d3227ef2a60a925d99004d154` |
+| `output/translations/1kings_19.json` | `d20dc8f48fd513cfbcaa9568b8bdd6a97c40dc9dd8934bddb0e81123e25a8d3f` |
 | `output/translations/1kings_20.json` | `3f5915312b1e2352c0706c6556478fb8ee13a3eca5ac495fb23577664823a7b1` |
 | `output/translations/1kings_21.json` | `6163bb7fef03b1de6dc6ea91a3ab8aa519e5edb911c0f9f5a165fb4ff2e4503a` |
 | `output/translations/1kings_22.json` | `bee75db80af13ba674fb32cdb705a1f17488576aca78b50705e98eec65f14aa5` |
