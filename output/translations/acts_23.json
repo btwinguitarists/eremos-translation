@@ -41,14 +41,14 @@
     "greek": "ὁ δὲ ἀρχιερεὺς Ἁνανίας ἐπέταξεν τοῖς παρεστῶσιν αὐτῷ τύπτειν αὐτοῦ τὸ στόμα.",
     "bsb_english": "At this, the high priest Ananias ordered those standing near Paul to strike him on the mouth.",
     "translation": {
-      "thai": "หัวหน้าปุโรหิตอานาเนียจึงสั่งคนที่ยืนอยู่ใกล้เปาโลให้ตบปากท่าน",
-      "thai_literal": "แต่หัวหน้าปุโรหิตอานาเนียได้สั่งคนเหล่านั้นที่ยืนอยู่กับเขาให้ตีปากของเขา",
+      "thai": "มหาปุโรหิตอานาเนียจึงสั่งคนที่ยืนอยู่ใกล้เปาโลให้ตบปากท่าน",
+      "thai_literal": "แต่มหาปุโรหิตอานาเนียได้สั่งคนเหล่านั้นที่ยืนอยู่กับเขาให้ตีปากของเขา",
       "thai_summary": "อานาเนียสั่งให้คนใกล้เปาโลตบปากท่าน โยเซฟุสบันทึกว่าคนรับใช้ของอานาเนียใช้กำลังยึดส่วนสิบที่เป็นของพวกปุโรหิต และเล่าไว้ในอีกตอนหนึ่งว่าอานาเนียถูกฆ่าระหว่างการกบฏ",
       "key_decisions": [
         {
           "greek": "ὁ ἀρχιερεὺς Ἁνανίας",
-          "thai": "หัวหน้าปุโรหิตอานาเนีย",
-          "rationale": "ἀρχιερεύς → หัวหน้าปุโรหิต established corpus-lock (ACT 4:6, 5:17, 5:24, 5:27, 7:1, 9:1, 14, 21, 22:30 etc.). Ἁνανίας → อานาเนีย — same Thai transliteration as ACT 5:1 (Ananias-of-Sapphira) and ACT 9:10 (Ananias-of-Damascus); three different men, single Thai form per established convention. Per uW translate-names. Historical: Ananias-ben-Nedebaeus, NT-only here + 24:1 (also high-priest scene)."
+          "thai": "มหาปุโรหิตอานาเนีย",
+          "rationale": "Ananias is the high priest here and in 24:1. He is distinct from Ananias in chapters 5 and 9."
         },
         {
           "greek": "τύπτειν αὐτοῦ τὸ στόμα",
@@ -96,13 +96,13 @@
     "greek": "οἱ δὲ παρεστῶτες εἶπαν·Τὸν ἀρχιερέα τοῦ θεοῦ λοιδορεῖς;",
     "bsb_english": "But those standing nearby said, “How dare you insult the high priest of God!”",
     "translation": {
-      "thai": "คนที่ยืนอยู่ใกล้กล่าวว่า “เจ้ากล้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?”",
-      "thai_literal": "และคนเหล่านั้นที่ยืนอยู่กล่าวว่า เจ้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?",
+      "thai": "คนที่ยืนอยู่ใกล้กล่าวว่า “เจ้ากล้าด่ามหาปุโรหิตของพระเจ้าหรือ?”",
+      "thai_literal": "และคนเหล่านั้นที่ยืนอยู่กล่าวว่า เจ้าด่ามหาปุโรหิตของพระเจ้าหรือ?",
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "Τὸν ἀρχιερέα τοῦ θεοῦ λοιδορεῖς",
-          "thai": "เจ้ากล้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?",
+          "thai": "เจ้ากล้าด่ามหาปุโรหิตของพระเจ้าหรือ?",
           "rationale": "Per uW figs-rquestion: question-form-as-rebuke. λοιδορέω 'revile / insult / abuse-with-words' (NT 4x: JHN 9:28, ACT 23:4, 1 COR 4:12, 1 PE 2:23). Thai 'ด่า' (insult / verbally-abuse) naturalizes the strong reproach. Adding 'กล้า' (dare) intensifies the rebuke-form per uW recommendation. Pronoun shift: bystanders use 'เจ้า' (lower-register) for Paul — he is the accused-prisoner, addressed-down by free-citizens defending the high-priest."
         }
       ],
@@ -116,13 +116,13 @@
     "greek": "ἔφη τε ὁ Παῦλος·Οὐκ ᾔδειν,ἀδελφοί,ὅτι ἐστὶν ἀρχιερεύς·γέγραπται γὰρ ὅτι Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς.",
     "bsb_english": "“Brothers,” Paul replied, “I was not aware that he was the high priest, for it is written: ‘Do not speak evil about the ruler of your people.’”",
     "translation": {
-      "thai": "เปาโลจึงกล่าวว่า “พี่น้องทั้งหลาย ข้าพเจ้าไม่ทราบว่าท่านเป็นหัวหน้าปุโรหิต เพราะมีคำเขียนไว้ว่า ‘เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า’”",
-      "thai_literal": "และเปาโลกล่าวว่า ข้าพเจ้าไม่รู้ พี่น้องทั้งหลาย ว่าเขาเป็นหัวหน้าปุโรหิต เพราะถูกเขียนไว้ว่า ผู้ปกครองของชนชาติของเจ้า เจ้าจะไม่กล่าวร้ายต่อ",
-      "thai_summary": "คำตอบของเปาโลถูกตีความได้หลายวิธี — (1) เปาโลไม่รู้จริงๆ ว่าเป็นหัวหน้าปุโรหิต อาจเพราะอานาเนียไม่ได้สวมเสื้อคลุมที่บ่งบอกตำแหน่ง หรือเพราะสายตาของเปาโลไม่ดี (กท. 4:15; 6:11) หรือเพราะการประชุมไม่ใช่การประชุมเป็นทางการของสภา (2) เปาโลพูดเหน็บแนม คือ “ข้าพเจ้าไม่ทราบว่าผู้กระทำเช่นนี้จะเป็นหัวหน้าปุโรหิตจริงๆ” (3) เปาโลพูดในความหมายว่าอานาเนียที่เคยถูกถอดถอน (เพราะมีปัญหากับโรม) ไม่ใช่หัวหน้าปุโรหิตที่ชอบธรรมในสายตาของเปาโล แต่เปาโลก็ยังอ้างพระคัมภีร์ — อพยพ 22:27 “เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า” — และยอมรับว่าตนผิดต่อพระบัญญัติ คำว่า “พี่น้อง” (ἀδελφοί) แสดงว่าเปาโลถอยจากคำหยาบ ใช้ภาษาที่ปรองดองกับสภาอีกครั้ง",
+      "thai": "เปาโลจึงกล่าวว่า “พี่น้องทั้งหลาย ข้าพเจ้าไม่ทราบว่าท่านเป็นมหาปุโรหิต เพราะมีคำเขียนไว้ว่า ‘เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า’”",
+      "thai_literal": "และเปาโลกล่าวว่า ข้าพเจ้าไม่รู้ พี่น้องทั้งหลาย ว่าเขาเป็นมหาปุโรหิต เพราะถูกเขียนไว้ว่า ผู้ปกครองของชนชาติของเจ้า เจ้าจะไม่กล่าวร้ายต่อ",
+      "thai_summary": "คำตอบของเปาโลถูกตีความได้หลายวิธี — (1) เปาโลไม่รู้จริงๆ ว่าเป็นมหาปุโรหิต อาจเพราะอานาเนียไม่ได้สวมเสื้อคลุมที่บ่งบอกตำแหน่ง หรือเพราะสายตาของเปาโลไม่ดี (กท. 4:15; 6:11) หรือเพราะการประชุมไม่ใช่การประชุมเป็นทางการของสภา (2) เปาโลพูดเหน็บแนม คือ “ข้าพเจ้าไม่ทราบว่าผู้กระทำเช่นนี้จะเป็นมหาปุโรหิตจริงๆ” (3) เปาโลพูดในความหมายว่าอานาเนียที่เคยถูกถอดถอน (เพราะมีปัญหากับโรม) ไม่ใช่มหาปุโรหิตที่ชอบธรรมในสายตาของเปาโล แต่เปาโลก็ยังอ้างพระคัมภีร์ — อพยพ 22:27 “เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า” — และยอมรับว่าตนผิดต่อพระบัญญัติ คำว่า “พี่น้อง” (ἀδελφοί) แสดงว่าเปาโลถอยจากคำหยาบ ใช้ภาษาที่ปรองดองกับสภาอีกครั้ง",
       "key_decisions": [
         {
           "greek": "Οὐκ ᾔδειν, ἀδελφοί, ὅτι ἐστὶν ἀρχιερεύς",
-          "thai": "ข้าพเจ้าไม่ทราบว่าท่านเป็นหัวหน้าปุโรหิต",
+          "thai": "ข้าพเจ้าไม่ทราบว่าท่านเป็นมหาปุโรหิต",
           "rationale": "Plpf. ᾔδειν 'I-had-not-known/realized' (used as imperfect of οἶδα). The aspect is past-state: 'I-was-not-aware-at-the-moment-I-spoke.' Thai 'ไม่ทราบ' (didn't-know) preserves the unknowing-state. Multiple-interpretations possible (literal-ignorance vs. sarcasm vs. legal-recognition denial); the Thai-rendering preserves all of them by remaining literal. Per uW figs-metaphor: ἀδελφοί here = 'fellow-Israelites/Jews' — Paul softens the address to 'พี่น้อง' (brothers, no ท่าน-honorific) acknowledging his outburst-error and rejoining the discourse-community."
         },
         {
