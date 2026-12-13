@@ -23,7 +23,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And David took the spear and the jug of water from the head of Saul, and they went for themselves, and there was no one seeing, and no one knowing, and no one waking, for all of them were sleeping, because a deep sleep from the LORD had fallen upon them.
   - BSB:  So David took the spear and water jug by Saul’s head, and they departed. No one saw them or knew about it, nor did anyone wake up; they all remained asleep, because a deep sleep from the LORD had fallen on them.
 - **1SA 26:16** (sim=0.22)
-  - Thai: การสิ่งนี้ที่เจ้าทำไม่ดี องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่ พวกเจ้าทั้งหมดสมควรตาย เพราะเจ้าไม่ได้เฝ้ารักษาเจ้านายของเจ้า ผู้ที่องค์พระผู้เป็นเจ้าทรงเจิม บัดนี้ จงดูซิว่า หอกของกษัตริย์อยู่ที่ไหน และเหยือกน้ำที่ศีรษะของเขา”
+  - Thai: การสิ่งนี้ที่เจ้าทำไม่ดี ข้าขอสาบานว่า ตราบใดที่องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่ พวกเจ้าทั้งหมดสมควรตาย เพราะเจ้าไม่ได้เฝ้ารักษาเจ้านายของเจ้า ผู้ที่องค์พระผู้เป็นเจ้าทรงเจิม บัดนี้ จงดูซิว่า หอกของกษัตริย์อยู่ที่ไหน และเหยือกน้ำที่ศีรษะของเขา”
   - Back: Not good is this thing that you have done. As the LORD lives, you are sons of death, because you have not guarded over your lord, over the LORD's anointed. And now look — where is the king's spear, and the jug of water that was at his head?'
   - BSB:  This thing you have done is not good. As surely as the LORD lives, all of you deserve to die, since you did not protect your lord, the LORD’s anointed. Now look around. Where are the king’s spear and water jug that were by his head?”
 
