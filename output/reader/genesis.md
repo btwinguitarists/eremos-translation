@@ -1310,7 +1310,7 @@ _**องค์พระผู้เป็นเจ้า** ในข้อ 1 (�
 
 **5** ข้าพระองค์จะเอาขนมปังนิดหน่อยมาเลี้ยง เพื่อท่านทั้งหลายจะได้ฟื้นกำลัง แล้วจึงเดินทางต่อไป เพราะท่านทั้งหลายได้แวะมาเยี่ยมผู้รับใช้ของท่าน” พวกเขาตอบว่า “ตามที่ท่านพูดเถิด”
 
-**6** อับราฮัมรีบเข้าไปในเต็นท์หาซาราห์และพูดว่า “รีบเอาแป้งอย่างดีสามทะนาน นวดและทำขนมปังเร็ว”
+**6** อับราฮัมรีบเข้าไปในเต็นท์หาซาราห์และพูดว่า “รีบเอาแป้งอย่างดีสามเซอาห์ นวดและทำขนมปังเร็ว”
 
 **7** อับราฮัมรีบวิ่งไปหาฝูงวัว เลือกลูกวัวที่อ่อนนุ่มและดี ให้คนรับใช้รีบนำไปประกอบอาหาร
 
@@ -4334,7 +4334,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_15.json` | `0974289e12df8a019e3f23765196e7f0cbf6f0ebc38e59ccf4b00cfd60f5a513` |
 | `output/translations/genesis_16.json` | `50bd10c018eb92201011b4abe3cdffba071aff6e74994cb057ffc6d1f4c51c2b` |
 | `output/translations/genesis_17.json` | `e1223da305adab1b393155a86eecae96991c388640b28fe2d7c52ba92b9a9a03` |
-| `output/translations/genesis_18.json` | `df840f291da6122f771c7fb5b4182d387bc3dc50263ac93f9b6cb55a0c8e69e3` |
+| `output/translations/genesis_18.json` | `72f6ff1f20f9c20f2daa28bc037f50ca9e1f8f8d5996ef913d3c3501801be016` |
 | `output/translations/genesis_19.json` | `4b17e9706cd57f0ad9ea2d8c99509c38dd86740858868a45f163da704a097f6c` |
 | `output/translations/genesis_20.json` | `464b7eef4bb7f5657ec386873b203d8d1b5df9c9607fca8a923de606766a3f93` |
 | `output/translations/genesis_21.json` | `d1bdfba5d950ed0b121be5cb5114dbd495ea3d4306e988fb435e24f093cba6e6` |

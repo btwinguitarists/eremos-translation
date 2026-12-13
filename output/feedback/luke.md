@@ -2658,7 +2658,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**21** อาณาจักรนั้นเปรียบเหมือนเชื้อ ที่หญิงคนหนึ่งเอาไปคลุกในแป้งสามทะนาน จนแป้งทั้งก้อนฟูขึ้น”
+**21** อาณาจักรนั้นเปรียบเหมือนเชื้อ ที่หญิงคนหนึ่งเอาไปคลุกในแป้งสามเซอาห์ จนแป้งทั้งก้อนฟูขึ้น”
 
 > ___
 
@@ -4738,7 +4738,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_10.json` | `535be3f35d3e09a335de9d61e98433fff8469a293637ecd5890d431db061987e` |
 | `output/translations/luke_11.json` | `a5aabe6b984e2b16e3a12a1e6a2a044f4671587cde50ac9e3fb17a0d41652130` |
 | `output/translations/luke_12.json` | `394a1fee5b3db9001f046a94d8465c42937d5c456886f500a8c4c4816ef0a3c4` |
-| `output/translations/luke_13.json` | `01ce27008c40b82ac9176d1dc0cb593407fc8403f3ea0b0763c8dcd8b1740c6f` |
+| `output/translations/luke_13.json` | `422dba52b7f16809de455486dfcc51a578b8ef6c7de86baa2df681ad71bcb0d8` |
 | `output/translations/luke_14.json` | `a9f2aef8ac8bb76e634fc07b7c10a68aad936b9802f9d9f01d11caa613e1d2e7` |
 | `output/translations/luke_15.json` | `14d6437d576fc6bb624491afc32b71520ba4c46d399533474bba5ef98611fc4c` |
 | `output/translations/luke_16.json` | `cc0c85da49de3b3597c5908a2a8322ea850213d8680539f96a322af4d086e663` |

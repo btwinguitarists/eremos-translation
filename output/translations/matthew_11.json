@@ -411,7 +411,7 @@
     "greek": "καὶ εἰ θέλετε δέξασθαι,αὐτός ἐστιν Ἠλίας ὁ μέλλων ἔρχεσθαι.",
     "bsb_english": "And if you are willing to accept it, he is the Elijah who was to come.",
     "translation": {
-      "thai": "และถ้าพวกท่านยินดีจะยอมรับ ยอห์นนี้แหละคือเอลียาห์ที่จะเสด็จมานั้น",
+      "thai": "และถ้าพวกท่านยินดีจะยอมรับ ยอห์นนี้แหละคือเอลียาห์ที่จะมานั้น",
       "thai_literal": "และ ถ้า พวกท่านต้องการ ที่จะยอมรับ เขา คือ เอลียาห์ ผู้ที่กำลังจะ มา",
       "thai_summary": "พระเยซูทรงระบุว่ายอห์นคือ “เอลียาห์ที่จะมา” ที่พยากรณ์ไว้ในมาลาคี 4:5-6 ยอห์นไม่ใช่เอลียาห์แบบเปลี่ยนร่าง แต่เป็นผู้ที่มาในวิญญาณและฤทธิ์เดชของเอลียาห์ (เทียบ ลูกา 1:17) ยอห์นเองปฏิเสธว่าตนเป็นเอลียาห์ในยอห์น 1:21—แต่พระเยซูตรัสว่าเขาเป็นจริงๆ คำว่า “ถ้าพวกท่านยินดีจะยอมรับ” บ่งชี้ว่านี่เป็นคำสอนที่ท้าทายและต้องอาศัยการตอบรับด้วยศรัทธา",
       "key_decisions": [
@@ -422,8 +422,8 @@
         },
         {
           "greek": "αὐτός ἐστιν Ἠλίας ὁ μέλλων ἔρχεσθαι",
-          "thai": "ยอห์นนี้แหละคือเอลียาห์ที่จะเสด็จมานั้น",
-          "rationale": "Per uW figs-explicit + writing-pronouns: αὐτός = John. 'ยอห์นนี้แหละ' supplies the name for clarity. Ἠλίας → เอลียาห์ (established Mark 6:15, 9:4, etc.). ὁ μέλλων ἔρχεσθαι 'the one about to come' = futuristic-participial-construction. Thai 'ที่จะเสด็จมานั้น' preserves royal-register (เสด็จมา) since Elijah is a prophetic figure traditionally honored (and his return-bearer John is inheriting royal-prophet-register). 'นั้น' (that-definite) signals reference to the prophesied-Elijah specifically (not just 'an Elijah')."
+          "thai": "ยอห์นนี้แหละคือเอลียาห์ที่จะมานั้น",
+          "rationale": "John fulfills the anticipated role of Elijah. Use the same register as 17:11."
         }
       ],
       "notes": "ELIJAH-TYPOLOGY EXPLICIT. Grounded in MAL 4:5-6 (LXX 3:22-23) where God promises to 'send Elijah the prophet before the great and terrible day of the LORD.' 1 KGS 17-19 + 2 KGS 2:1-17 describe the original Elijah (ascended-to-heaven-without-death, prophetic-authority, wilderness-ministry, leather-belt + hair-garment at 2 KGS 1:8 — cf. John's clothing at MAT 3:4). Matthew has already hinted at this at 3:4 (John's clothing); here Jesus makes the identification explicit. Two Elijah-typology-variants in early Christianity: (a) bodily-return (some rabbinic + contemporary Jewish expectation), (b) spirit-and-power-return (Luke 1:17, NT consensus). Matthew + Mark 9:12-13 affirm (b). John 1:21 has John deny identification — resolved by seeing John's denial as referring to (a), Jesus's affirmation as referring to (b). Added to nt_ot_citations.json: MAT 11:14 composite_allusion MAL 4:5-6 LXX + 1KG 17-19 + 2KG 2:1-17 (Elijah-forerunner prophecy + original-Elijah-typology). NO HAPAX."
@@ -891,14 +891,14 @@
     "greek": "ὁ γὰρ ζυγός μου χρηστὸς καὶ τὸ φορτίον μου ἐλαφρόν ἐστιν.",
     "bsb_english": "For My yoke is easy and My burden is light.\"",
     "translation": {
-      "thai": "เพราะว่าแอกของเรานั้นพอดี และภาระของเรานั้นเบา”",
-      "thai_literal": "เพราะ แอก ของเรา พอเหมาะ และ ภาระ ของเรา เบา เป็น",
-      "thai_summary": "ข้อปิดของการเชิญ—แอกของพระเยซูไม่หนักเหมือนแอกของการพยายามถือกฎของฟาริสีและธรรมาจารย์ คำว่า “พอดี/เหมาะเจาะ” (χρηστός) เป็นการเล่นคำกับ “พระคริสต์” (χριστός) ในภาษากรีก—แอกของพระคริสต์คือแอกที่พอดี ความขัดแย้งของข้อนี้สวยงาม: การยอมตามการเป็นสาวกของพระเยซูนำมาซึ่งอิสรภาพและการพัก มากกว่าภาระ",
+      "thai": "เพราะว่าแอกของเรานั้นแบกง่าย และภาระของเรานั้นเบา”",
+      "thai_literal": "เพราะ แอก ของเรา แบกง่าย และ ภาระ ของเรา เบา เป็น",
+      "thai_summary": "พระเยซูทรงเชิญผู้เหน็ดเหนื่อยให้มาเรียนรู้จากพระองค์ คำว่า “แบกง่าย” (χρηστός) สอดคล้องกับภาพภาระที่เบาและพระสัญญาที่จะให้พวกเขาได้พัก",
       "key_decisions": [
         {
           "greek": "ὁ γὰρ ζυγός μου χρηστὸς",
-          "thai": "เพราะว่าแอกของเรานั้นพอดี",
-          "rationale": "Per uW figs-exmetaphor + figs-parallelism: χρηστός (f=7 NT) = kind/good/easy/well-fitting. With yoke-metaphor, primary-sense = 'well-fitting' (yokes needed-to-be-fitted to specific-animal — ill-fitting yoke causes-suffering). Thai 'พอดี' (well-fitting, suits-perfectly) captures this. Some translators render 'ง่าย' (easy) — but 'easy' flattens the well-fitting sense. 'พอดี' preserves both — a yoke that fits well is easy to bear. Royal 'เรา' (Jesus's self-reference throughout vv.28-30). NEW GLOSSARY: χρηστός (yoke-context) → พอดี."
+          "thai": "เพราะว่าแอกของเรานั้นแบกง่าย",
+          "rationale": "The invitation to rest and the parallel light burden favor ease of bearing the yoke. Repeat the verb from verse 29."
         },
         {
           "greek": "καὶ τὸ φορτίον μου ἐλαφρόν ἐστιν",
