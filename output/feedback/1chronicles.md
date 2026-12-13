@@ -2495,7 +2495,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**13** โอ เชื้อสายของอิสราเอลผู้รับใช้ของพระองค์ โอ ลูกหลานของยาโคบผู้ที่ทรงเลือกสรร
+**13** โอ เชื้อสายของอิสราเอลผู้รับใช้ของพระองค์ โอ ลูกหลานของยาโคบ พวกท่านคือผู้ที่พระองค์ทรงเลือกสรร
 
 > ___
 
@@ -4135,7 +4135,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/1chronicles_13.json` | `e9e6c526f297b25f2435af72838cccc98488150e0c9bdc153b06eab59b7a68ef` |
 | `output/translations/1chronicles_14.json` | `2d29773b09974d727c8690a943e92684e8545da124ceefe8c86bb450b666ac51` |
 | `output/translations/1chronicles_15.json` | `8307a66b38d17028710f302f23c817e908a605be6f1129d677c6a6ed8c0bab1e` |
-| `output/translations/1chronicles_16.json` | `bac385c5a58874f96463a6cddbc30cd07272ee58eb656493bdd65476a33af7e0` |
+| `output/translations/1chronicles_16.json` | `e72956696c5ce6bf6185a197b85af0a7ce429c5a7316242eb5de95f52639780c` |
 | `output/translations/1chronicles_17.json` | `8f60cf0582180822668c995bf7717ca1e81452a555eabdfe3c7e95aa416dc8bf` |
 | `output/translations/1chronicles_18.json` | `152e29b745825fcf4932cc04e20adf9809ff30ab4c2c945dcb444a21ab4dd345` |
 | `output/translations/1chronicles_19.json` | `9ea745fd633647a6baa99f9662cc2f90a6a6d6accbf7e94595882cc558c1aa53` |
