@@ -3,7 +3,7 @@
 Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 - Hard fails: **0**
-- Warnings: 24
+- Warnings: 25
 
 ## ⚠ Warnings
 
@@ -13,6 +13,7 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **2 Chronicles 33:3** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงกราบไหว้บร` — `…่พระบาอัล สร้างเสาอาเชราห์ และทรงกราบไหว้บริวารแห่งฟ้าสวรรค์…`
 - **2 Chronicles 33:4** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างแท่นบ` — `…พระองค์ทรงสร้างแท่นบูชาในพระนิเวศของอ…`
 - **2 Chronicles 33:5** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างแท่นบ` — `…พระองค์ทรงสร้างแท่นบูชาแก่บริวารแห่งฟ…`
+- **2 Chronicles 33:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำบุตรชายข` — `…พระองค์ทรงนำบุตรชายของพระองค์ผ่านไฟใน…`
 - **2 Chronicles 33:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงปรึกษาคนทร` — `…นาย ดูฤกษ์ยาม และเวทมนตร์ ทั้งทรงปรึกษาคนทรงและหมอผี พระองค์…`
 - **2 Chronicles 33:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำสิ่งชั่ว` — `…ทรงปรึกษาคนทรงและหมอผี พระองค์ทรงทำสิ่งชั่วร้ายมากมายในสายพร…`
 - **2 Chronicles 33:7** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำรูปสลักท` — `…พระองค์ทรงนำรูปสลักที่ทรงสร้างขึ้นไปต…`
