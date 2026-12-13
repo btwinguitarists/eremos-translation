@@ -359,7 +359,7 @@
     "greek": "λέγει αὐτῇ Ἰησοῦς·Μή μου ἅπτου,οὔπω γὰρ ἀναβέβηκα πρὸς τὸν πατέρα·πορεύου δὲ πρὸς τοὺς ἀδελφούς μου καὶ εἰπὲ αὐτοῖς·Ἀναβαίνω πρὸς τὸν πατέρα μου καὶ πατέρα ὑμῶν καὶ θεόν μου καὶ θεὸν ὑμῶν.",
     "bsb_english": "“Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’”",
     "translation": {
-      "thai": "พระเยซูตรัสกับนางว่า “อย่ายึดเราไว้เลย เพราะเรายังไม่ได้ขึ้นไปหาพระบิดา จงไปบอกพี่น้องของเราว่า ‘เราจะขึ้นไปหาพระบิดาของเราและพระบิดาของพวกท่าน พระเจ้าของเราและพระเจ้าของพวกท่าน’",
+      "thai": "พระเยซูตรัสกับนางว่า “อย่ายึดเราไว้เลย เพราะเรายังไม่ได้ขึ้นไปหาพระบิดา จงไปบอกพี่น้องของเราว่า ‘เราจะขึ้นไปหาพระบิดาของเราและพระบิดาของพวกท่าน พระเจ้าของเราและพระเจ้าของพวกท่าน’”",
       "thai_literal": null,
       "thai_summary": "พระเยซูตรัสกับมารีย์ว่า “อย่ายึดเราไว้เลย” แล้วทรงให้นางไปบอกข่าวแก่พี่น้องของพระองค์ ยอห์นไม่ได้เล่าว่ามารีย์ได้สัมผัสพระองค์แล้วหรือไม่",
       "key_decisions": [
@@ -514,22 +514,22 @@
     "greek": "ἄν τινων ἀφῆτε τὰς ἁμαρτίας ἀφέωνται αὐτοῖς·ἄν τινων κρατῆτε κεκράτηνται.",
     "bsb_english": "If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.”",
     "translation": {
-      "thai": "ถ้าพวกท่านยกบาปของผู้ใด บาปนั้นก็จะได้รับการยก ถ้าพวกท่านไม่ยกของผู้ใด ก็จะไม่ได้รับการยก”",
+      "thai": "ถ้าพวกท่านยกบาปของผู้ใด บาปนั้นก็ได้รับการยกแล้ว ถ้าพวกท่านคงบาปของผู้ใดไว้ บาปนั้นก็ยังคงอยู่”",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "ἄν τινων ἀφῆτε τὰς ἁμαρτίας ἀφέωνται αὐτοῖς",
-          "thai": "ถ้าพวกท่านยกบาปของผู้ใด บาปนั้นก็จะได้รับการยก",
-          "rationale": "Per uW figs-explicit + figs-activepassive: aor.subj. ἀφῆτε ‘might-forgive’ + perf.passive ἀφέωνται ‘have-been-forgiven’ (some-MSS-read present-passive ‘are-forgiven’). PHRASE-LOCK: ἄφεσις/ἀφίημι ἁμαρτίας → ยกบาป / ได้รับการยก (RULES §4 contextual). The divine-passive: God-is-the-actual-forgiver; disciples-declare-the-forgiveness."
+          "thai": "ถ้าพวกท่านยกบาปของผู้ใด บาปนั้นก็ได้รับการยกแล้ว",
+          "rationale": "ได้รับการยกแล้ว expresses the resulting state of the perfect passive. The agent remains unstated."
         },
         {
           "greek": "ἄν τινων κρατῆτε κεκράτηνται",
-          "thai": "ถ้าพวกท่านไม่ยกของผู้ใด ก็จะไม่ได้รับการยก",
-          "rationale": "κρατέω here = ‘retain/hold-fast’ (i.e., not-release). Translation ‘ไม่ยก’ (not-release/forgive) preserves the binary-pair with-the-positive-clause. Per uW alt: alternative-rendering ‘bind/loose’ (cf. MAT 16:19, 18:18 binding-and-loosing-keys-of-kingdom)."
+          "thai": "ถ้าพวกท่านคงบาปของผู้ใดไว้ บาปนั้นก็ยังคงอยู่",
+          "rationale": "คงบาป ... ไว้ conveys retaining sins. ยังคงอยู่ expresses the continuing result, as in 9:41."
         }
       ],
-      "notes": "Per uW figs-explicit + figs-activepassive: PHRASE-LOCK with MAT 16:19, 18:18 (binding-and-loosing-authority of-the-church). Reformed-Lutheran-Catholic-Orthodox interpretations vary on what-this-grants — most-Protestant-readings: the-church-declares/announces what-God-has-done in-the-gospel-proclamation, not-grants-original-judicial-power. The divine-passives presuppose-God-as-the-actual-forgiver."
+      "notes": "The two conditions contrast forgiving with retaining sins. Both consequences use perfect passive forms. The grammar alone does not specify a sequence of divine and human actions."
     }
   },
   {
