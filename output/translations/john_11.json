@@ -8,7 +8,7 @@
     "translation": {
       "thai": "มีชายคนหนึ่งชื่อลาซารัสกำลังป่วย เขาอยู่ที่หมู่บ้านเบธานี ซึ่งเป็นหมู่บ้านของมารีย์และมารธาพี่สาวของนาง",
       "thai_literal": null,
-      "thai_summary": "ลาซารัสอาศัยอยู่ในหมู่บ้านเบธานีใกล้กรุงเยรูซาเล็ม ซึ่งข้อ 18 ระบุว่าอยู่ห่างประมาณสิบห้าสตาดิออนหรือราวสามกิโลเมตร เป็นคนละสถานที่กับเบธานีฟากแม่น้ำจอร์แดนใน 1:28",
+      "thai_summary": "ภาษากรีกระบุว่ามารธา มารีย์ และลาซารัสเป็นพี่น้องกัน โดยไม่ได้บอกว่าใครเกิดก่อน ฉบับนี้ใช้คำเรียกพี่น้องตามลำดับชื่อในข้อ 5 เพื่อให้บทสนทนาเป็นธรรมชาติในภาษาไทย ลาซารัสอาศัยอยู่ในหมู่บ้านเบธานีใกล้กรุงเยรูซาเล็ม ซึ่งข้อ 18 ระบุว่าอยู่ห่างประมาณสิบห้าสตาดิออนหรือราวสามกิโลเมตร เป็นคนละสถานที่กับเบธานีฟากแม่น้ำจอร์แดนใน 1:28",
       "key_decisions": [
         {
           "greek": "Λάζαρος",
@@ -23,10 +23,10 @@
         {
           "greek": "Μαρίας καὶ Μάρθας τῆς ἀδελφῆς",
           "thai": "มารีย์และมารธาพี่สาวของนาง",
-          "rationale": "KEY-TERM LOCKS: Μαρία/Μαριάμ → มารีย์ (LUK 1:27, 30, 10:39); Μάρθα → มารธา (LUK 10:38, 41). Per uW translate-kinship: Martha is older, Lazarus youngest (per the v.5 ordering). Thai 'พี่สาว' (older sister) reflects this birth-order cue, marking Martha's seniority over Mary."
+          "rationale": "Mary and Martha are sisters. See the note on Thai kinship terms here and in Luke 10:39."
         }
       ],
-      "notes": "Per uW writing-background: vv.1-2 supply background introducing Lazarus as new character. Per uW translate-kinship: the v.5 listing-order (Martha, sister, Lazarus) suggests Martha = oldest, Lazarus = youngest. Thai 'พี่สาว' (older sister) reflects this. Bethany is on the eastern slope of the Mount of Olives, opposite Jerusalem (~2.8 km away — see v.18)."
+      "notes": "The order of names changes between verses 1 and 5. The Thai sister and brother terms are a consistent narrative convention, not an inference required by the Greek."
     }
   },
   {
@@ -53,7 +53,7 @@
         {
           "greek": "ὁ ἀδελφὸς",
           "thai": "น้องชาย",
-          "rationale": "Per uW translate-kinship: per the v.5 listing-order, Lazarus is younger than Mary (and Martha). Thai 'น้องชาย' (younger brother) reflects this. Distinguishes from the generic 'พี่ชาย' (older brother) which would mis-order the family."
+          "rationale": "The family term follows the Thai dialogue convention explained in verse 1. The Greek relationship term itself conveys no age order."
         }
       ],
       "notes": "Per uW writing-background + figs-events: parenthetical proleptic reference to JHN 12:1-8. The mention here helps John's readers identify which Mary (this is one of multiple Marys in the gospels). Narrator-voice honorific 'พระเยซูเจ้า' for τὸν κύριον in distinction to direct-speech vocatives."
@@ -123,7 +123,7 @@
         {
           "greek": "τὴν ἀδελφὴν αὐτῆς",
           "thai": "น้องสาวของนาง",
-          "rationale": "Per uW translate-kinship: 'her sister' = Martha's younger sister (Mary). Thai 'น้องสาว' (younger sister) reflects the birth-order convention (Martha mentioned first as elder, Mary 2nd, Lazarus 3rd as youngest)."
+          "rationale": "The family term follows the Thai dialogue convention explained in verse 1. The Greek relationship term itself conveys no age order."
         },
         {
           "greek": "ἠγάπα",
@@ -448,7 +448,7 @@
         {
           "greek": "ἀδελφοῦ",
           "thai": "น้องชาย",
-          "rationale": "Per uW translate-kinship: younger brother (Lazarus is youngest)."
+          "rationale": "The family term follows the Thai dialogue convention explained in verse 1. The Greek relationship term itself conveys no age order."
         }
       ],
       "notes": "ชาวยิว refers to the Jewish visitors who came to comfort Martha and Mary. Verse 46 says that some of them went to the Pharisees. Verse 47 then names the chief priests and the Pharisees who convened the council. Those changes in referent follow from the wording of each verse."
@@ -896,7 +896,7 @@
         {
           "greek": "ἡ ἀδελφὴ τοῦ τετελευτηκότος",
           "thai": "ผู้เป็นพี่สาวของผู้ตาย",
-          "rationale": "Per uW translate-kinship: Martha = oldest sister of the deceased. Thai 'พี่สาว' (older sister) per the v.5 birth-order convention. τετελευτηκότος = perfect-active-participle 'having-died' = 'the deceased.'"
+          "rationale": "The family term follows the Thai dialogue convention explained in verse 1. The Greek relationship term itself conveys no age order."
         }
       ],
       "notes": "TWO HAPAXES in one verse: ὄζει + τεταρταῖος. Per uW figs-explicit + figs-pastforfuture. Martha's objection is poignantly earthy — her newly-confessed faith (v.27) does not yet extend to expecting the impossible. The stench-objection underscores how irreversibly dead Lazarus is — heightening the miracle to come."

@@ -1862,7 +1862,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/john_08.json` | `d1919777e42a28c002889e2530657123d4e91505d9bdd40906fec1cf9c52e7c4` |
 | `output/translations/john_09.json` | `e1b930161979919531cfe3c84d3f3bf295704a41242b3b7c00bbd153ffb695a2` |
 | `output/translations/john_10.json` | `9c2ff90c35fe3362a27e7ec07382366d72324f4eae39673650d5f7e2bcd1163c` |
-| `output/translations/john_11.json` | `e476b313e425c845f14b378821d3d01429351853cc2bdf23faaea0819796a466` |
+| `output/translations/john_11.json` | `54dc22317c3214caaa0fa64e3c03c57384b39d3675326e9215db2029d50aff5b` |
 | `output/translations/john_12.json` | `eecd2f2f935b177ecc906940f25823385bc5d45c4ed4b0ac2690ded104cffc5d` |
 | `output/translations/john_13.json` | `a743f1dbb6c924f4c26841851983e58d284cbb304b9fa1431f62a91329a39e8a` |
 | `output/translations/john_14.json` | `89ff25e7c1411959ff9527ca2a566a0cea3ff713dffcf8b198c91f7fcdf52f71` |

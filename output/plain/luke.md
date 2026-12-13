@@ -2415,7 +2415,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_07.json` | `539bfa3f56e8e50dc2c3875ebb8b605c0fa8906e09bad75040d6034aa004a960` |
 | `output/translations/luke_08.json` | `f080311c3cd9db0fb0e1f047de3176e41d86eb64020ca78a3030bd644ba7c616` |
 | `output/translations/luke_09.json` | `ba473e38b6467745d412d6bb0208c8e5f18b0fc5f77daa504a183e46f4912bc4` |
-| `output/translations/luke_10.json` | `742fcb5b6a95d43f5b3c17998bfe34b5f738add1b474eb41eb618149f003c3b3` |
+| `output/translations/luke_10.json` | `6d5e7b3a78db3d35a17daa51d231df9ca75c39694ba827dd25d68f16b0178ab6` |
 | `output/translations/luke_11.json` | `a5aabe6b984e2b16e3a12a1e6a2a044f4671587cde50ac9e3fb17a0d41652130` |
 | `output/translations/luke_12.json` | `0e40e04b91dbc9d2e27b586c64f37b79ff2936301c415c4502ed97e452d362da` |
 | `output/translations/luke_13.json` | `422dba52b7f16809de455486dfcc51a578b8ef6c7de86baa2df681ad71bcb0d8` |
