@@ -1145,7 +1145,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 ## บทที่ 18
 
-**1** และดาวิดตรวจดูประชาชนที่อยู่กับเขา และตั้งผู้บัญชาการพันคนและผู้บัญชาการร้อยคนเหนือพวกเขา
+**1** และดาวิดตรวจดูประชาชนที่อยู่กับเขา และตั้งผู้บัญชาการกองพันและผู้บัญชาการกองร้อยเหนือพวกเขา
 
 **2** และดาวิดส่งประชาชนออกไป หนึ่งในสามในมือของโยอาบ และหนึ่งในสามในมือของอาบีชัยบุตรของเซรุยาห์ พี่น้องของโยอาบ และหนึ่งในสามในมือของอิททัยชาวกัท และกษัตริย์พูดต่อประชาชนว่า “ข้าจะออกไปกับพวกเจ้าด้วยแน่นอน”
 
@@ -1751,7 +1751,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/2samuel_15.json` | `a1366818bc85b99b8c1bdcf22791babf11f8cbf71b6deab5328582a2890b5954` |
 | `output/translations/2samuel_16.json` | `0b5a6a058e8437b0002285e656968bfdaac58a80f0654059ba89a672e6aa607a` |
 | `output/translations/2samuel_17.json` | `3f2420b849a00dc8287925a800d120e789a4f6dc401f79db13e10c296d449930` |
-| `output/translations/2samuel_18.json` | `df760715e0f6db163426ad1c3240a9cce98e3153fbda35f6bca0a5563b234381` |
+| `output/translations/2samuel_18.json` | `45af780ce6f34310ce8a3cde31de1ea30f2ae30e91134be389385e9d7fcdd97d` |
 | `output/translations/2samuel_19.json` | `765fca86964dec77df8b0bfe8bff60a7dab530aa64644f44e950d6f3fe7aaa50` |
 | `output/translations/2samuel_20.json` | `edc23f5a38da96acd98e0893d64c0f57a3cbbcba0409f9d87d40a34520d0f2fa` |
 | `output/translations/2samuel_21.json` | `95106509f9608a7810c713c32f7b8e5d4a8ca16ff1c70f9ec847efbe0da0b5b6` |
