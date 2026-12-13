@@ -14,9 +14,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และที่นั่นได้มีชายเบลียัลคนหนึ่งบังเอิญอยู่ ชื่อของเขาคือเชบาบุตรของบิครี คนเบนยามิน และเขาเป่าแตรเขาแกะและพูดว่า “เราไม่มีส่วนในดาวิด และเราไม่มีมรดกในบุตรของเจสซี ทุกคนไปยังเต็นท์ของตน อิสราเอลเอ๋ย”
   - Back: And there happened to be there a man of Belial whose name was Sheba son of Bichri, a Benjamite. And he blew the ram's horn and said, 'We have no portion in David, and no inheritance in the son of Jesse. Every man to his tents, O Israel!'
   - BSB:  Now a worthless man named Sheba son of Bichri, a Benjamite, happened to be there, and he blew the ram’s horn and shouted: “We have no share in David, no inheritance in Jesse’s son. Every man to his tent, O Israel!”
-- **2SA 20:3** (sim=0.09)
-  - Thai: และดาวิดเสด็จมาที่บ้านของพระองค์ที่เยรูซาเล็ม และกษัตริย์ทรงเอานางสนมสิบคนที่พระองค์ทรงเหลือไว้เพื่อรักษาวัง และทรงวางพวกนางในบ้านที่มีการเฝ้า และทรงเลี้ยงพวกนาง แต่ไม่ได้เสด็จไปหาพวกนาง และพวกนางอยู่ในที่กักจนถึงวันที่ตาย เป็นแม่ม่ายที่ยังมีชีวิต
-  - Back: And David came to his house at Jerusalem, and the king took the ten women, the concubines, whom he had left to keep the house, and put them in a house of confinement and provided for them; but he did not come to them. So they were confined until the day of their death — widowhood of life.
+- **2SA 20:3** (sim=0.08)
+  - Thai: และดาวิดเสด็จมาที่บ้านของพระองค์ที่เยรูซาเล็ม และกษัตริย์ทรงเอานางสนมสิบคนที่พระองค์ทรงเหลือไว้เพื่อรักษาวัง และทรงวางพวกนางในบ้านที่มีการเฝ้า และทรงเลี้ยงพวกนาง แต่ไม่ได้ทรงหลับนอนกับพวกนาง และพวกนางอยู่ในที่กักจนถึงวันที่ตาย อยู่อย่างแม่ม่ายทั้งที่สามียังมีชีวิตอยู่
+  - Back: And David came to his house at Jerusalem, and the king took the ten women, the concubines, whom he had left to keep the house, and put them in a house of confinement and provided for them; but he did not sleep with them. So they were confined until the day of their death — living as widows while their husband was still alive.
   - BSB:  When David returned to his palace in Jerusalem, he took the ten concubines he had left to take care of the palace, and he placed them in a house under guard. He provided for them, but he no longer slept with them. They were confined until the day of their death, living as widows.
 - **2SA 20:8** (sim=0.21)
   - Thai: พวกเขาอยู่กับหินใหญ่ที่อยู่ในกิเบโอน และอามาสาก็มาที่หน้าพวกเขา และโยอาบสวมเครื่องแต่งกายของเขาเป็นเครื่องทหาร และเหนือเขามีเข็มขัดดาบที่ติดอยู่ที่เอวของเขาในฝัก และเขาก้าวออกไปและดาบก็หล่นออกมา

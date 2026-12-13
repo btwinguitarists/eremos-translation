@@ -23,8 +23,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And the king said, 'And where is your master's grandson?' And Ziba said to the king, 'Behold, he is staying in Jerusalem, for he said, Today the house of Israel will restore to me the kingdom of my grandfather.'
   - BSB:  “Where is your master’s grandson?” asked the king. And Ziba answered, “Indeed, he is staying in Jerusalem, for he has said, ‘Today, the house of Israel will restore to me the kingdom of my grandfather.’”
 - **2SA 16:21** (sim=0.27)
-  - Thai: และอาฮีโทเฟลพูดต่ออับซาโลมว่า “จงไปหานางสนมของบิดาของเจ้า ผู้ที่เขาเหลือไว้เพื่อรักษาวัง และอิสราเอลทั้งหมดจะได้ยินว่าเจ้ากลายเป็นที่เหม็นต่อบิดาของเจ้า และมือของทุกคนที่อยู่กับเจ้าจะเข้มแข็งขึ้น”
-  - Back: And Ahithophel said to Absalom, 'Go in to the concubines of your father whom he left to keep the house; and all Israel will hear that you have become a stench to your father, and the hands of all who are with you will be strengthened.'
+  - Thai: และอาฮีโทเฟลพูดต่ออับซาโลมว่า “จงไปหลับนอนกับนางสนมของบิดาของเจ้า ผู้ที่เขาเหลือไว้เพื่อรักษาวัง และอิสราเอลทั้งหมดจะได้ยินว่าเจ้ากลายเป็นที่เกลียดชังของบิดาของเจ้า และมือของทุกคนที่อยู่กับเจ้าจะเข้มแข็งขึ้น”
+  - Back: And Ahithophel said to Absalom, 'Sleep with the concubines of your father whom he left to keep the house; and all Israel will hear that you have become hateful to your father, and the hands of all who are with you will be strengthened.'
   - BSB:  Ahithophel replied, “Sleep with your father’s concubines, whom he has left to take care of the palace. When all Israel hears that you have become a stench to your father, then the hands of all who are with you will be strengthened.”
 
 ## Acceptable

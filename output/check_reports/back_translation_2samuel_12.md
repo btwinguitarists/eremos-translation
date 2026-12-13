@@ -18,9 +18,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และคนเดินทางคนหนึ่งมาที่บ้านของคนรวย และเขาเสียดายที่จะเอาจากฝูงแกะหรือฝูงวัวของตัวเองเพื่อเตรียมให้แขกที่มาหาเขา และเขาเอาแกะของคนจนมาและทำเป็นอาหารให้ชายที่มาหาเขา”
   - Back: And a traveler came to the rich man, and he spared to take from his own flock and from his own herd to prepare for the wayfarer who had come to him; and he took the ewe lamb of the poor man and prepared it for the man who had come to him.'
   - BSB:  Now a traveler came to the rich man, who refrained from taking one of his own sheep or cattle to prepare for the traveler who had come to him. Instead, he took the poor man’s lamb and prepared it for his guest.”
-- **2SA 12:11** (sim=0.05)
-  - Thai: องค์พระผู้เป็นเจ้าตรัสเช่นนี้ว่า ‘ดูเถิด เรากำลังจะยกความชั่วร้ายขึ้นต่อเจ้าจากครัวเรือนของเจ้าเอง และเราจะเอาภรรยาของเจ้าต่อหน้าตาของเจ้า และให้แก่ผู้ใกล้ของเจ้า และเขาจะนอนกับภรรยาของเจ้าในแสงแดดของวันนี้
-  - Back: Thus says the LORD: 'Behold, I raise up against you evil from your own house, and I will take your wives before your eyes and give them to your neighbor, and he shall lie with your wives in the sight of this sun.
+- **2SA 12:11** (sim=0.06)
+  - Thai: องค์พระผู้เป็นเจ้าตรัสเช่นนี้ว่า ‘ดูเถิด เรากำลังจะยกความชั่วร้ายขึ้นต่อเจ้าจากครัวเรือนของเจ้าเอง และเราจะเอาภรรยาของเจ้าต่อหน้าตาของเจ้า และให้แก่ผู้ใกล้ของเจ้า และเขาจะนอนกับภรรยาของเจ้ากลางแสงแดด
+  - Back: Thus says the LORD: 'Behold, I raise up against you evil from your own house, and I will take your wives before your eyes and give them to your neighbor, and he shall lie with your wives in broad daylight.
   - BSB:  This is what the LORD says: ‘I will raise up adversity against you from your own house. Before your very eyes I will take your wives and give them to another, and he will lie with them in broad daylight.
 - **2SA 12:18** (sim=0.01)
   - Thai: และในวันที่เจ็ด เด็กก็ตาย และข้ารับใช้ของดาวิดกลัวที่จะบอกเขาว่าเด็กตายแล้ว เพราะพวกเขาพูดว่า “ดูเถิด ในขณะที่เด็กยังมีชีวิตอยู่ พวกเราพูดต่อเขาและเขาไม่ฟังเสียงของพวกเรา และพวกเราจะพูดต่อเขาอย่างไรว่าเด็กตายแล้ว? เขาอาจทำอะไรชั่วร้าย”
