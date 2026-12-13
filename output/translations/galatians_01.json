@@ -68,10 +68,10 @@
     "reference": "Galatians 1:3",
     "chapter": 1,
     "verse": 3,
-    "greek": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ⸀ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ,",
+    "greek": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς καὶ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,",
     "bsb_english": "Grace and peace to you from God our Father and the Lord Jesus Christ,",
     "translation": {
-      "thai": "ขอพระคุณและสันติสุขจากพระเจ้าพระบิดาของเรา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้า จงดำรงอยู่กับท่านทั้งหลาย",
+      "thai": "ขอพระคุณและสันติสุขจากพระเจ้าพระบิดา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้าของเรา จงดำรงอยู่กับท่านทั้งหลาย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -81,17 +81,17 @@
           "rationale": "Standard Pauline opening blessing combining the Greek χαίρειν-greeting (transformed into χάρις, 'grace') with the Hebrew shalom-greeting (εἰρήνη, 'peace'). พระคุณ = standard Thai Christian for χάρις (divine favor); สันติสุข = peace (divine wholeness, not merely absence of conflict). Thai needs an explicit verb for the optative-blessing force — ขอ ... จงดำรงอยู่ supplies the implicit 'may [grace and peace] be [with you].'"
         },
         {
-          "greek": "ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ",
-          "thai": "จากพระเจ้าพระบิดาของเรา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้า",
-          "rationale": "Single ἀπό governs both nouns — God and Christ as joint source of grace and peace, a high-Christology marker. Thai repeats จาก for clarity. องค์พระผู้เป็นเจ้า = Lord (the standard Thai Christian rendering for Christ as κύριος, with full honorific weight). Word order in Thai placed after the name (พระเยซูคริสต์องค์พระผู้เป็นเจ้า) follows established Thai Christian convention for 'the Lord Jesus Christ.'"
+          "greek": "ἀπὸ θεοῦ πατρὸς καὶ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+          "thai": "จากพระเจ้าพระบิดา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้าของเรา",
+          "rationale": "One preposition governs both sources of grace and peace. Thai repeats จาก and places the title Lord after the name."
         },
         {
           "greek": "ἡμῶν",
           "thai": "ของเรา",
-          "rationale": "The stored Greek has ἡμῶν after πατρός. The Thai therefore reads พระเจ้าพระบิดาของเรา, as in the order printed by Westcott–Hort and NA28. Published SBLGNT, Tregelles and Robinson–Pierpont put the possessive after κυρίου, giving ‘our Lord.’"
+          "rationale": "SBLGNT places ἡμῶν after κυρίου, giving ‘our Lord.’ Westcott–Hort and NA28 have ‘our Father.’"
         }
       ],
-      "notes": "The local verse and its Thai translation attach ‘our’ to the Father. Published SBLGNT instead attaches it to the Lord. The agreement and difference between editions concern the placement of this one possessive. HIGH CHRISTOLOGY: A single preposition ἀπό governing both 'God the Father' and 'the Lord Jesus Christ' identifies them as joint-source of divine grace — characteristic Pauline binitarian formula in salutations (Rom 1:7; 1 Cor 1:3; etc.)."
+      "notes": "SBLGNT, Tregelles and Robinson–Pierpont attach ‘our’ to the Lord. Westcott–Hort and NA28 attach it to the Father. The agreement and difference between editions concern the placement of this one possessive. HIGH CHRISTOLOGY: A single preposition ἀπό governing both 'God the Father' and 'the Lord Jesus Christ' identifies them as joint-source of divine grace — characteristic Pauline binitarian formula in salutations (Rom 1:7; 1 Cor 1:3; etc.)."
     }
   },
   {
@@ -646,9 +646,9 @@
     "greek": "ἕτερον δὲ τῶν ἀποστόλων οὐκ εἶδον,εἰ μὴ Ἰάκωβον τὸν ἀδελφὸν τοῦ κυρίου.",
     "bsb_english": "But I saw none of the other apostles except James, the Lord’s brother.",
     "translation": {
-      "thai": "แต่ข้าพเจ้าไม่ได้พบกับอัครทูตคนอื่นเลย นอกจากยากอบ น้องชายขององค์พระผู้เป็นเจ้า",
+      "thai": "แต่ข้าพเจ้าไม่ได้พบกับอัครทูตคนอื่นเลย นอกจากยากอบผู้เป็นพี่น้องกับองค์พระผู้เป็นเจ้า",
       "thai_literal": null,
-      "thai_summary": "ในการเยี่ยมกรุงเยรูซาเล็มครั้งแรกของเปาโล ท่านพบเพียงสองคน—เคฟาส (เปโตร) และยากอบ น้องชายขององค์พระเยซูคริสต์ ยากอบคนนี้ไม่ใช่หนึ่งในสิบสองคน แต่เป็นน้องชายแท้ของพระเยซู ผู้ที่ภายหลังกลายเป็นผู้นำของคริสตจักรในกรุงเยรูซาเล็ม (กิจการ 12:17, 15:13, 21:18)",
+      "thai_summary": "ในการเยี่ยมกรุงเยรูซาเล็มครั้งแรกของเปาโล ท่านพบเพียงสองคน—เคฟาส (เปโตร) และยากอบผู้เป็นพี่น้องกับองค์พระเยซูคริสต์ ยากอบคนนี้ไม่ใช่หนึ่งในสิบสองคน แต่ภายหลังกลายเป็นผู้นำของคริสตจักรในกรุงเยรูซาเล็ม (กิจการ 12:17, 15:13, 21:18)",
       "key_decisions": [
         {
           "greek": "ἕτερον δὲ τῶν ἀποστόλων οὐκ εἶδον",
@@ -657,11 +657,11 @@
         },
         {
           "greek": "εἰ μὴ Ἰάκωβον τὸν ἀδελφὸν τοῦ κυρίου",
-          "thai": "นอกจากยากอบ น้องชายขององค์พระผู้เป็นเจ้า",
-          "rationale": "εἰ μή = except. Ἰάκωβος = standard Thai ยากอบ (with consistent transliteration across our corpus). τὸν ἀδελφὸν τοῦ κυρίου = 'the brother of the Lord' — the Jacobean James (NOT James son of Zebedee, who was already martyred or possibly still alive; NOT James son of Alphaeus). This is JAMES THE BROTHER OF JESUS, who became the leading elder of the Jerusalem church (Acts 12:17; 15:13; 21:18). น้องชาย = 'younger brother' (Thai default for אַחֲ siblings — unless older context overrides; here younger is the historical default since Mary's firstborn was Jesus). องค์พระผู้เป็นเจ้า = 'the Lord' (consistent rendering). PERPETUAL-VIRGINITY note: some traditions (Roman Catholic, Eastern Orthodox) interpret 'brothers' as cousins or stepbrothers (children of Joseph from a prior marriage) to preserve Mary's perpetual virginity; Protestant tradition reads as biological half-brothers. RULES §0 evangelical-Protestant alignment supports the half-brother reading. น้องชาย defaults to biological."
+          "thai": "นอกจากยากอบผู้เป็นพี่น้องกับองค์พระผู้เป็นเจ้า",
+          "rationale": "James is identified by his relationship to the Lord. Use the same age-neutral construction as Acts 12:2."
         }
       ],
-      "notes": "JAMES IDENTITY: 'James the brother of the Lord' = James the brother (or step-brother in some traditions) of Jesus. He was NOT one of the original Twelve (he is distinct from James son of Zebedee and James son of Alphaeus). Initially skeptical of Jesus during the earthly ministry (John 7:5), James was converted by a post-resurrection appearance (1 Cor 15:7) and rose to leadership in the Jerusalem church (Acts 12:17; 15:13; 21:18). PROTESTANT EVANGELICAL ALIGNMENT (RULES §0): Thai น้องชาย defaults to biological-brother reading consistent with the Protestant interpretive tradition. Roman Catholic / Eastern Orthodox traditions (perpetual virginity of Mary) interpret ἀδελφός as cousin or step-sibling. The Protestant reading does not deny Mary's virginity at conception of Jesus, only her perpetual virginity afterwards. CHRONOLOGY: this puts JAMES into the same first-Jerusalem-visit as Cephas — Paul met only these two leaders. The implication: Paul's gospel was already mature and independent before this first encounter."
+      "notes": "James is distinguished from the sons of Zebedee and Alphaeus. Compare John 7:5, 1 Corinthians 15:7 and Acts 15:13. The traditional reading as a younger brother is an inference from the family narrative, not a specification of Paul’s noun."
     }
   },
   {

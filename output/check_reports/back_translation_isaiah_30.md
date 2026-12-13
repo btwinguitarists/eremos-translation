@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **Isaiah 30:14** (sim=0.25)
-  - Thai: มันจะแตกดั่งภาชนะของช่างปั้นที่ถูกทุบแหลกละเอียดอย่างไม่ปรานี จนในบรรดาเศษที่แหลกนั้นหาเศษภาชนะสักชิ้นที่จะใช้ตักถ่านไฟจากเตา หรือตักน้ำจากบ่อก็ไม่ได้
+  - Thai: มันจะแตกดั่งภาชนะของช่างปั้นที่ถูกทุบแหลกละเอียดอย่างไม่ปรานี จนในบรรดาเศษที่แหลกนั้นหาเศษภาชนะสักชิ้นที่จะใช้ตักถ่านไฟจากเตา หรือตักน้ำจากบ่อก็ไม่ได้”
   - Back: It will break like a potter's vessel smashed to pieces without mercy, so that among its shattered fragments not a shard can be found to scoop coals from a hearth or to dip water from a cistern."
   - BSB:  It will break in pieces like a potter’s jar, shattered so that no fragment can be found. Not a shard will be found in the dust large enough to scoop the coals from a hearth or to skim the water from a cistern.”
 - **Isaiah 30:26** (sim=0.23)

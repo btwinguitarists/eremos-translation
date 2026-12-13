@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And David rose early in the morning and left the flock with a keeper, and lifted up and went as Jesse had commanded him. And he came to the camp as the army was going out to the battle line and shouting in battle.
   - BSB:  So David got up early in the morning, left the flock with a keeper, loaded up, and set out as Jesse had instructed him. He reached the camp as the army was marching out to its position and shouting the battle cry.
 - **1SA 17:25** (sim=0.06)
-  - Thai: และชายอิสราเอลพูดกันว่า “พวกท่านเห็นชายที่ขึ้นมานี้หรือไม่? เขาขึ้นมาเพื่อท้าทายอิสราเอล และคนที่ฆ่าเขา กษัตริย์จะทำให้เขามั่งคั่งด้วยความมั่งคั่งใหญ่หลวง และจะให้บุตรสาวของพระองค์แก่เขา และจะทำให้ครัวเรือนของบิดาของเขายกเว้นภาษีในอิสราเอล”
+  - Thai: และชายอิสราเอลพูดกันว่า “พวกท่านเห็นชายที่ขึ้นมานี้หรือไม่? เขาขึ้นมาเพื่อท้าทายอิสราเอล และคนที่ฆ่าเขา กษัตริย์จะทำให้เขามั่งคั่งด้วยความมั่งคั่งใหญ่หลวง และจะให้บุตรสาวของพระองค์แก่เขา และจะยกเว้นภาระที่ครัวเรือนของบิดาของเขาต้องรับในอิสราเอล”
   - Back: And the men of Israel said, 'Have you seen this man who comes up? For he comes up to defy Israel. And the man who strikes him — the king will enrich him with great wealth and will give to him his daughter, and will make his father's house free in Israel.'
   - BSB:  Now the men of Israel had been saying, “Do you see how this man keeps coming out to defy Israel? To the man who kills him the king will give great riches. And he will give him his daughter in marriage and exempt his father’s house from taxation in Israel.”
 - **1SA 17:26** (sim=0.08)
@@ -31,7 +31,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: This day the LORD will deliver you into my hand, and I will strike you and remove your head from upon you, and I will give the corpses of the Philistine camp this day to the birds of the heavens and to the beasts of the earth, and all the earth will know that there is a God for Israel.
   - BSB:  This day the LORD will deliver you into my hand. This day I will strike you down, cut off your head, and give the carcasses of the Philistine army to the birds of the air and the creatures of the earth. Then the whole world will know that there is a God in Israel.
 - **1SA 17:55** (sim=0.10)
-  - Thai: และเมื่อซาอูลเห็นดาวิดออกไปสู้กับชาวฟิลิสเตีย เขาพูดต่ออับเนอร์แม่ทัพของกองทัพว่า “อับเนอร์ เด็กหนุ่มคนนี้เป็นบุตรของใคร?” และอับเนอร์ตอบว่า “องค์กษัตริย์ทรงพระชนม์อยู่ ข้าพระบาทไม่ทราบ”
+  - Thai: และเมื่อซาอูลเห็นดาวิดออกไปสู้กับชาวฟิลิสเตีย เขาพูดต่ออับเนอร์แม่ทัพของกองทัพว่า “อับเนอร์ เด็กหนุ่มคนนี้เป็นบุตรของใคร?” และอับเนอร์ตอบว่า “ข้าพระบาทขอสาบานโดยอ้างพระชนม์ของพระองค์ว่า ข้าพระบาทไม่ทราบ”
   - Back: And when Saul saw David going out to meet the Philistine, he said to Abner the commander of the army, 'Whose son is this youth, Abner?' And Abner said, 'As your soul lives, O king, I do not know.'
   - BSB:  As Saul had watched David going out to confront the Philistine, he said to Abner the commander of the army, “Abner, whose son is this young man?” “As surely as you live, O king,” Abner replied, “I do not know.”
 

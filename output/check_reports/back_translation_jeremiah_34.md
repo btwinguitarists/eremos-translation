@@ -18,9 +18,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และเจ้าเองจะไม่รอดพ้นจากมือของเขา แต่จะถูกจับอย่างแน่นอนและถูกมอบไว้ในมือของเขา ตาของเจ้าจะเห็นตาของกษัตริย์บาบิโลน และเขาจะพูดกับเจ้าต่อหน้า และเจ้าจะต้องไปยังบาบิโลน
   - Back: And you yourself will not escape from his hand, but will surely be captured and given into his hand; your eyes will see the eyes of the king of Babylon, and he will speak with you face to face, and you will go to Babylon.
   - BSB:  And you yourself will not escape his grasp, but will surely be captured and delivered into his hand. You will see the king of Babylon eye to eye and speak with him face to face; and you will go to Babylon.
-- **Jeremiah 34:14** (sim=0.06)
-  - Thai: เมื่อครบเจ็ดปี เจ้าทั้งหลายแต่ละคนจงปล่อยพี่น้องชาวฮีบรูของตนที่ขายตัวให้แก่เจ้า เขาจะรับใช้เจ้าหกปี แล้วเจ้าจงปล่อยเขาให้เป็นไทไปจากเจ้า แต่บรรพบุรุษของเจ้าไม่ได้เชื่อฟังเรา และไม่ได้เงี่ยหูฟัง
-  - Back: At the end of seven years, each of you must set free his Hebrew brother who has sold himself to you; he may serve you six years, then you must let him go free from you. But your fathers did not listen to me or incline their ear.
+- **Jeremiah 34:14** (sim=0.04)
+  - Thai: เมื่อถึงปีที่เจ็ด เจ้าทั้งหลายแต่ละคนจงปล่อยพี่น้องชาวฮีบรูของตนที่ถูกขายให้แก่เจ้าและรับใช้เจ้ามาหกปีแล้ว เจ้าจงปล่อยเขาให้เป็นไทไปจากเจ้า แต่บรรพบุรุษของเจ้าไม่ได้เชื่อฟังเรา และไม่ได้เงี่ยหูฟัง
+  - Back: When the seventh year arrives, each of you must set free his Hebrew brother who was sold to you and has served you six years; you must let him go free from you. But your fathers did not listen to me or incline their ear.
   - BSB:  Every seventh year, each of you must free his Hebrew brother who has sold himself to you. He may serve you six years, but then you must let him go free. But your fathers did not listen or incline their ear.
 - **Jeremiah 34:16** (sim=0.04)
   - Thai: แต่เจ้าทั้งหลายกลับคำและทำให้นามของเราเป็นมลทิน โดยต่างก็เอาทาสชายและทาสหญิงที่ได้ปล่อยให้เป็นไทตามใจของเขานั้นกลับคืนมา และบังคับพวกเขาให้เป็นทาสชายและทาสหญิงของเจ้าอีก

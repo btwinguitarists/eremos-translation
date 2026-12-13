@@ -6,7 +6,7 @@
     "greek": "Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν;οὐκ ἐντεῦθεν,ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;",
     "bsb_english": "What causes conflicts and quarrels among you? Don’t they come from the passions at war within you?",
     "translation": {
-      "thai": "การวิวาทและการทะเลาะในหมู่พวกท่านมาจากที่ใด มิใช่มาจากความใคร่ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
+      "thai": "การวิวาทและการทะเลาะในหมู่พวกท่านมาจากที่ใด มิใช่มาจากความเพลิดเพลินต่าง ๆ ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -17,8 +17,8 @@
         },
         {
           "greek": "οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν",
-          "thai": "มิใช่มาจากความใคร่ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
-          "rationale": "Per uW figs-rquestion: rhetorical-question expects-affirmative-answer. Render ‘มิใช่มา ... หรือ.’ Per uW figs-personification + figs-metaphor: ἡδοναί στρατευόμεναι ‘pleasures-warring’ as if living-army. ἡδονή → ความใคร่ corpus parallels JAS 4:3, TIT 3:3 (James 1:14 uses the related noun ἐπιθυμία). στρατεύομαι → ทำสงคราม — preserves the war-imagery (transfers naturally to Thai)."
+          "thai": "มิใช่มาจากความเพลิดเพลินต่าง ๆ ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
+          "rationale": "The pleasures are pictured as waging war within the readers. Verse 3 repeats the same noun."
         }
       ],
       "notes": "Opens ch.4 with the diagnosis: conflicts-among-believers stem from internal-warring-desires. The πόλεμος-στρατεύομαι war-vocabulary creates a battlefield-of-the-soul image."
@@ -71,7 +71,7 @@
     "greek": "αἰτεῖτε καὶ οὐ λαμβάνετε,διότι κακῶς αἰτεῖσθε,ἵνα ἐν ταῖς ἡδοναῖς ὑμῶν δαπανήσητε.",
     "bsb_english": "And when you do ask, you do not receive, because you ask with wrong motives, that you may squander it on your pleasures.",
     "translation": {
-      "thai": "ท่านทูลขอแต่ไม่ได้รับ เพราะท่านทูลขอด้วยเจตนาที่ผิด เพื่อจะใช้ตามความใคร่ของท่านเอง",
+      "thai": "ท่านทูลขอแต่ไม่ได้รับ เพราะท่านทูลขอด้วยเจตนาที่ผิด เพื่อจะนำไปใช้จ่ายหาความเพลิดเพลินให้ตนเอง",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -87,8 +87,8 @@
         },
         {
           "greek": "ἵνα ἐν ταῖς ἡδοναῖς ὑμῶν δαπανήσητε",
-          "thai": "เพื่อจะใช้ตามความใคร่ของท่านเอง",
-          "rationale": "Per uW figs-metaphor: δαπανάω ‘spend / squander’ — render ‘ใช้’ preserves the using-up-resources sense; transfers naturally to Thai. The purpose-clause makes the wrong-motive explicit."
+          "thai": "เพื่อจะนำไปใช้จ่ายหาความเพลิดเพลินให้ตนเอง",
+          "rationale": "They intend to spend what they ask for on their own pleasures. Compare verse 1."
         }
       ],
       "notes": "Wrong-motive-prayer diagnosis. The progression (ask-with-wrong-motive → not-receive) mirrors v.2 (not-ask-at-all → not-have)."
@@ -296,19 +296,19 @@
     "greek": "Μὴ καταλαλεῖτε ἀλλήλων,ἀδελφοί·ὁ καταλαλῶν ἀδελφοῦ ἢ κρίνων τὸν ἀδελφὸν αὐτοῦ καταλαλεῖ νόμου καὶ κρίνει νόμον·εἰ δὲ νόμον κρίνεις,οὐκ εἶ ποιητὴς νόμου ἀλλὰ κριτής.",
     "bsb_english": "Brothers, do not slander one another. Anyone who speaks against his brother or judges him speaks against the law and judges it. And if you judge the law, you are not a practitioner of the law, but a judge of it.",
     "translation": {
-      "thai": "พี่น้องทั้งหลาย อย่าพูดใส่ร้ายซึ่งกันและกัน ผู้ที่พูดใส่ร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็พูดใส่ร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ ถ้าท่านพิพากษาธรรมบัญญัติ ท่านก็ไม่ใช่ผู้ปฏิบัติตามธรรมบัญญัติ แต่เป็นผู้พิพากษา",
+      "thai": "พี่น้องทั้งหลาย อย่ากล่าวร้ายซึ่งกันและกัน ผู้ที่กล่าวร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็กล่าวร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ ถ้าท่านพิพากษาธรรมบัญญัติ ท่านก็ไม่ใช่ผู้ปฏิบัติตามธรรมบัญญัติ แต่เป็นผู้พิพากษา",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "Μὴ καταλαλεῖτε ἀλλήλων, ἀδελφοί",
-          "thai": "พี่น้องทั้งหลาย อย่าพูดใส่ร้ายซึ่งกันและกัน",
-          "rationale": "καταλαλέω → พูดใส่ร้าย (speak-evil-of / slander) — preserves the speaking-against sense; Thai ‘ใส่ร้าย’ captures the false-accusation register."
+          "thai": "พี่น้องทั้งหลาย อย่ากล่าวร้ายซึ่งกันและกัน",
+          "rationale": "The prohibition concerns speaking against one another. The verb does not require a false allegation."
         },
         {
           "greek": "ὁ καταλαλῶν ἀδελφοῦ ἢ κρίνων τὸν ἀδελφὸν αὐτοῦ καταλαλεῖ νόμου καὶ κρίνει νόμον",
-          "thai": "ผู้ที่พูดใส่ร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็พูดใส่ร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ",
-          "rationale": "Per uW figs-explicit: ‘the law’ here = the love-your-neighbor royal-law of JAS 2:8 (cf. JAS 1:25 + 2:12). κρίνω → พิพากษา (judge-as-official-judgment). νόμος → ธรรมบัญญัติ corpus-locked. The chiastic-structure (slander-brother / judge-brother / slander-law / judge-law) preserved in Thai."
+          "thai": "ผู้ที่กล่าวร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็กล่าวร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ",
+          "rationale": "The repeated verb extends from speaking against a fellow believer to speaking against the law."
         },
         {
           "greek": "εἰ δὲ νόμον κρίνεις, οὐκ εἶ ποιητὴς νόμου ἀλλὰ κριτής",

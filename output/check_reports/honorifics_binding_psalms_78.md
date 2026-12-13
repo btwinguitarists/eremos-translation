@@ -53,7 +53,7 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **Psalms 78:66** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงตีศัตรูของ` — `…พระองค์ทรงตีศัตรูของพระองค์ให้ถอยร่นไ…`
 - **Psalms 78:66** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้พวกเข` — `…ศัตรูของพระองค์ให้ถอยร่นไป และทรงทำให้พวกเขาต้องอับอายเป็นนิ…`
 - **Psalms 78:67** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงปฏิเสธเต็น` — `…พระองค์ทรงปฏิเสธเต็นท์ของโยเซฟ และไม่…`
-- **Psalms 78:68** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงรัก` — `…ูดาห์ คือภูเขาศิโยนซึ่งพระองค์ทรงรัก…`
+- **Psalms 78:68** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงรัก` — `…ยูดาห์และภูเขาศิโยนซึ่งพระองค์ทรงรัก…`
 - **Psalms 78:69** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างสถานน` — `…พระองค์ทรงสร้างสถานนมัสการของพระองค์ใ…`
 - **Psalms 78:69** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสถาปนาไว้เ` — `…่าน เหมือนแผ่นดินโลกที่พระองค์ทรงสถาปนาไว้เป็นนิตย์…`
 - **Psalms 78:71** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำเขามาจาก` — `…พระองค์ทรงนำเขามาจากการเลี้ยงแม่แกะ เ…`

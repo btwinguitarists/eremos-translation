@@ -19,8 +19,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The result of the divination in his right hand points to Jerusalem: to set up battering rams, to give the command for slaughter, to raise a war cry, to set battering rams against the city gates, to throw up a siege ramp, and to build a siege wall.
   - BSB:  In his right hand appears the portent for Jerusalem, where he is to set up battering rams, to call for the slaughter, to lift a battle cry, to direct the battering rams against the gates, to build a ramp, and to erect a siege wall.
 - **Ezekiel 21:33** (sim=0.08)
-  - Thai: ส่วนเจ้า บุตรแห่งมนุษย์เอ๋ย จงเผยพระวจนะและกล่าวว่า องค์พระผู้เป็นเจ้าตรัสดังนี้ว่าเกี่ยวกับชนอัมโมนและคำเยาะเย้ยของพวกเขา จงกล่าวว่า ‘ดาบเล่มหนึ่ง ดาบเล่มหนึ่งถูกชักออกเพื่อการเข่นฆ่า ถูกขัดเงาเพื่อสังหารผลาญ ให้วาววับดุจฟ้าแลบ
-  - Back: As for you, son of man, prophesy and say, the Lord GOD says this concerning the Ammonites and their mockery: Say, ‘A sword, a sword is drawn for slaughter, polished to consume and destroy, to flash like lightning—
+  - Thai: “ส่วนเจ้า บุตรแห่งมนุษย์เอ๋ย จงเผยพระวจนะและกล่าวว่า องค์พระผู้เป็นเจ้าตรัสดังนี้ว่าเกี่ยวกับชนอัมโมนและคำเยาะเย้ยของพวกเขา จงกล่าวว่า ‘ดาบเล่มหนึ่ง ดาบเล่มหนึ่งถูกชักออกเพื่อการเข่นฆ่า ถูกขัดเงาเพื่อสังหารผลาญ ให้วาววับดุจฟ้าแลบ
+  - Back: “As for you, son of man, prophesy and say, the Lord GOD says this concerning the Ammonites and their mockery: Say, ‘A sword, a sword is drawn for slaughter, polished to consume and destroy, to flash like lightning—
   - BSB:  Now prophesy, son of man, and declare that this is what the Lord GOD says concerning the Ammonites and their contempt: ‘A sword! A sword is drawn for slaughter, polished to consume, to flash like lightning—
 
 ## Acceptable

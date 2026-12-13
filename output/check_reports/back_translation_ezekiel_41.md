@@ -19,8 +19,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The side rooms were in three stories, thirty rooms to each story. On the temple wall all around there were ledges projecting out to support the side rooms, so that the beams would not be fastened into the temple wall itself.
   - BSB:  The side rooms were arranged one above another in three levels of thirty rooms each. There were ledges all around the wall of the temple to serve as supports for the side rooms, so that the supports would not be fastened into the wall of the temple itself.
 - **Ezekiel 41:7** (sim=0.07)
-  - Thai: ห้องด้านข้างยิ่งสูงขึ้นก็ยิ่งกว้างขึ้น เพราะโครงสร้างที่ล้อมรอบพระวิหารสูงขึ้นเป็นชั้น ๆ รอบพระวิหาร ห้องจึงกว้างขึ้นเมื่อสูงขึ้น และมีบันไดเวียนขึ้นจากชั้นล่างสุดผ่านชั้นกลางไปยังชั้นบนสุด
-  - Back: The side rooms grew wider as they rose higher, because the structure surrounding the temple ascended in stages all around the temple; so the rooms widened as they rose, and a winding stairway went up from the lowest story through the middle to the highest.
+  - Thai: ห้องด้านข้างยิ่งสูงขึ้นก็ยิ่งกว้างขึ้น เพราะโครงสร้างที่ล้อมรอบพระวิหารสูงขึ้นเป็นชั้น ๆ รอบพระวิหาร ห้องจึงกว้างขึ้นเมื่อสูงขึ้น และมีบันไดขึ้นจากชั้นล่างสุดผ่านชั้นกลางไปยังชั้นบนสุด
+  - Back: The side rooms grew wider as they rose higher, because the structure surrounding the temple ascended in stages all around the temple; so the rooms widened as they rose, and a stairway went up from the lowest story through the middle to the highest.
   - BSB:  The side rooms surrounding the temple widened at each successive level, because the structure surrounding the temple ascended by stages corresponding to the narrowing of the temple wall as it rose upward. And so a stairway went up from the lowest story to the highest, through the middle one.
 - **Ezekiel 41:17** (sim=0.27)
   - Thai: เหนือทางเข้า ทั้งภายในและภายนอกพระวิหารชั้นใน และตลอดผนังทุกด้านโดยรอบ ทั้งด้านในและด้านนอก ล้วนมีลวดลายตามระยะที่วัดไว้

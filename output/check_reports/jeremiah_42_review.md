@@ -9,6 +9,7 @@
 | Back-translation | ✅ clean | [back_translation_jeremiah_42.md](back_translation_jeremiah_42.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_jeremiah_42.md](summary_coverage_jeremiah_42.md) |
 | Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_jeremiah_42.md](claim_consistency_jeremiah_42.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_jeremiah_42.md](uw_wording_jeremiah_42.md) |
 
 ## Ship criterion
 

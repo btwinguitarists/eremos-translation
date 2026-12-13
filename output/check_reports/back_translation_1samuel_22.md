@@ -11,8 +11,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **1SA 22:6** (sim=0.16)
-  - Thai: และซาอูลได้ยินว่าดาวิดและชายที่อยู่กับเขาถูกพบแล้ว และซาอูลนั่งที่กิเบอาห์ ใต้ต้นทามาริสก์ที่รามาห์ และหอกของเขาในมือของเขา และข้าราชการทั้งหมดของเขายืนเหนือเขา
-  - Back: And Saul heard that David was discovered, and the men who were with him; and Saul was sitting at Gibeah, under the tamarisk tree at Ramah, with his spear in his hand, and all his servants standing around him.
+  - Thai: และซาอูลได้ยินว่าดาวิดและชายที่อยู่กับเขาถูกพบแล้ว และซาอูลนั่งที่กิเบอาห์ ใต้ต้นทามาริสก์บนที่สูง และหอกของเขาในมือของเขา และข้าราชการทั้งหมดของเขายืนอยู่รอบตัวเขา
+  - Back: And Saul heard that David was discovered, and the men who were with him; and Saul was sitting at Gibeah, under the tamarisk tree on the height, with his spear in his hand, and all his servants standing around him.
   - BSB:  Soon Saul learned that David and his men had been discovered. At that time Saul was sitting under the tamarisk tree on the hill at Gibeah, with his spear in hand and all his servants standing around him.
 - **1SA 22:8** (sim=0.14)
   - Thai: ที่ทำให้พวกเจ้าทั้งหมดสมรู้ร่วมคิดต่อข้า และไม่มีใครเปิดเผยให้ข้ารู้เมื่อบุตรของข้าทำพันธสัญญากับบุตรของเจสซี และไม่มีใครในพวกเจ้าที่เป็นห่วงข้าหรือเปิดเผยให้ข้ารู้ว่าบุตรของข้าได้ปลุกข้ารับใช้ของข้าให้ลุกขึ้นต่อต้านข้า เพื่อจะดักซุ่มข้า อย่างที่เป็นในวันนี้?”

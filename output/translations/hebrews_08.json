@@ -151,7 +151,7 @@
     "greek": "νυνὶ δὲ διαφορωτέρας τέτυχεν λειτουργίας,ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης,ἥτις ἐπὶ κρείττοσιν ἐπαγγελίαις νενομοθέτηται.",
     "bsb_english": "Now, however, Jesus has received a much more excellent ministry, just as the covenant He mediates is better and is founded on better promises.",
     "translation": {
-      "thai": "แต่บัดนี้ในความเป็นจริง พระเยซูได้ทรงรับการปรนนิบัติที่ดียิ่งกว่ามาก เท่าที่ทรงเป็นคนกลางแห่งพันธสัญญาที่ดียิ่งกว่า ซึ่งพันธสัญญานั้นได้ถูกสถาปนาขึ้นบนพื้นฐานของพระสัญญาที่ดียิ่งกว่า",
+      "thai": "แต่บัดนี้ในความเป็นจริง พระเยซูได้ทรงรับหน้าที่ปรนนิบัติที่ดียิ่งกว่ามาก เท่าที่ทรงเป็นคนกลางแห่งพันธสัญญาที่ดียิ่งกว่า ซึ่งพันธสัญญานั้นได้ถูกสถาปนาขึ้นบนพื้นฐานของพระสัญญาที่ดียิ่งกว่า",
       "thai_literal": null,
       "thai_summary": "ข้อนี้รวบยอดความเหนือกว่าของพระเยซูเป็นสามชั้น — “การปรนนิบัติ” ที่ดียิ่งกว่า (เพราะปรนนิบัติในพลับพลาแห่งสวรรค์ ไม่ใช่บนแผ่นดินโลก) “พันธสัญญา” ที่ดียิ่งกว่า (พันธสัญญาใหม่แทนพันธสัญญาเก่า) และ “พระสัญญา” ที่ดียิ่งกว่า (ตามที่จะเปิดเผยในข้อ 10-12) คำว่า “คนกลาง” มีความหมายทางกฎหมาย — ผู้ทำหน้าที่เป็นคนกลางระหว่างสองฝ่ายในพันธสัญญา",
       "key_decisions": [
@@ -162,8 +162,8 @@
         },
         {
           "greek": "διαφορωτέρας τέτυχεν λειτουργίας",
-          "thai": "พระเยซูได้ทรงรับการปรนนิบัติที่ดียิ่งกว่ามาก",
-          "rationale": "uW writing-pronouns: subject elided in Greek = Jesus; Thai ‘พระเยซู’ supplies for clarity. διαφορώτερος comparative-of-διάφορος (rare-double-comparative ‘even-more-excellent / far-superior’) → ที่ดียิ่งกว่ามาก (the doubled-comparative force). τυγχάνω perfect 3sg ‘has-obtained’ → ทรงรับ. λειτουργία → การปรนนิบัติ (corpus glossary-lock from PHP 2:17 ‘การปรนนิบัติ’). uW figs-explicit: superior-than the Levitical-ministry."
+          "thai": "พระเยซูได้ทรงรับหน้าที่ปรนนิบัติที่ดียิ่งกว่ามาก",
+          "rationale": "The ministry obtained by Jesus is his own work of service, in keeping with verse 2."
         },
         {
           "greek": "ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης",
@@ -186,13 +186,13 @@
     "greek": "Εἰ γὰρ ἡ πρώτη ἐκείνη ἦν ἄμεμπτος,οὐκ ἂν δευτέρας ἐζητεῖτο τόπος·",
     "bsb_english": "For if that first covenant had been without fault, no place would have been sought for a second.",
     "translation": {
-      "thai": "เพราะหากพันธสัญญาแรกนั้นเป็นที่ไร้ที่ติแล้ว ก็จะไม่มีการแสวงหาที่สำหรับพันธสัญญาที่สองเลย",
+      "thai": "เพราะหากพันธสัญญาแรกนั้นไร้ที่ติแล้ว ก็จะไม่มีการแสวงหาที่สำหรับพันธสัญญาที่สองเลย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "Εἰ γὰρ ἡ πρώτη ἐκείνη ἦν ἄμεμπτος",
-          "thai": "เพราะหากพันธสัญญาแรกนั้นเป็นที่ไร้ที่ติแล้ว",
+          "thai": "เพราะหากพันธสัญญาแรกนั้นไร้ที่ติแล้ว",
           "rationale": "uW grammar-connect-condition-contrary: same counter-factual structure as v.4 — εἰ + imperfect = condition-known-false. uW figs-explicit + translate-ordinal: ‘the first’ refers to the Mosaic-covenant; Thai supplies ‘พันธสัญญา’ explicitly for clarity. ἄμεμπτος → ไร้ที่ติ (corpus glossary-lock from PHP 2:15, 3:6 ‘ไร้ที่ติ’). uW chapter-intro on the ‘fault’: the fault was not in the covenant qua-document but in the people's inability to keep it (v.8 makes this explicit)."
         },
         {
@@ -311,14 +311,14 @@
     "greek": "καὶ οὐ μὴ διδάξωσιν ἕκαστος τὸν πολίτην αὐτοῦ καὶ ἕκαστος τὸν ἀδελφὸν αὐτοῦ,λέγων·Γνῶθι τὸν κύριον,ὅτι πάντες εἰδήσουσίν με ἀπὸ μικροῦ ἕως μεγάλου αὐτῶν.",
     "bsb_english": "No longer will each one teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest.",
     "translation": {
-      "thai": "และจะไม่มีอีกแล้วที่ทุกคนจะสอนเพื่อนบ้านของตน หรือทุกคนจะสอนพี่น้องของตน โดยกล่าวว่า ‘จงรู้จักองค์พระผู้เป็นเจ้า’ เพราะทุกคนจะรู้จักเรา ตั้งแต่คนต่ำต้อยที่สุดจนถึงคนยิ่งใหญ่ที่สุดของพวกเขา",
+      "thai": "และจะไม่มีใครสอนเพื่อนบ้านของตนหรือพี่น้องของตนอีกต่อไป โดยกล่าวว่า ‘จงรู้จักองค์พระผู้เป็นเจ้า’ เพราะทุกคนจะรู้จักเรา ตั้งแต่คนต่ำต้อยที่สุดจนถึงคนยิ่งใหญ่ที่สุดของพวกเขา",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "καὶ οὐ μὴ διδάξωσιν ἕκαστος τὸν πολίτην αὐτοῦ καὶ ἕκαστος τὸν ἀδελφὸν αὐτοῦ",
-          "thai": "และจะไม่มีอีกแล้วที่ทุกคนจะสอนเพื่อนบ้านของตน หรือทุกคนจะสอนพี่น้องของตน",
-          "rationale": "uW figs-doublenegatives: οὐ μή = strong-negation ‘by-no-means / certainly-not.’ Thai ‘จะไม่ ... อีกแล้ว’ supplies the emphatic-negation force. διδάσκω aorist-active-subjunctive 3pl → จะสอน. ἕκαστος-ἕκαστος doublet ‘each-one ... each-one’ → ทุกคน ... ทุกคน. uW figs-parallelism: πολίτης + ἀδελφός parallel → เพื่อนบ้าน + พี่น้อง (Thai pair preserves the parallelism). uW figs-gendernotations: ‘brother’ here = relative/co-religionist, gender-inclusive → พี่น้อง."
+          "thai": "และจะไม่มีใครสอนเพื่อนบ้านของตนหรือพี่น้องของตนอีกต่อไป",
+          "rationale": "The repeated reference to each person falls under a strong negative. Neither neighbors nor siblings need this instruction any longer."
         },
         {
           "greek": "λέγων· Γνῶθι τὸν κύριον",

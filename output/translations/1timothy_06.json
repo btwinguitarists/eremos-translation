@@ -96,7 +96,7 @@
     "greek": "τετύφωται,μηδὲν ἐπιστάμενος,ἀλλὰ νοσῶν περὶ ζητήσεις καὶ λογομαχίας,ἐξ ὧν γίνεται φθόνος,ἔρις,βλασφημίαι,ὑπόνοιαι πονηραί,",
     "bsb_english": "he is conceited and understands nothing. Instead, he has an unhealthy interest in controversies and disputes about words, out of which come envy, strife, abusive talk, evil suspicions,",
     "translation": {
-      "thai": "ผู้นั้นเป็นคนหยิ่งผยอง ไม่เข้าใจอะไรเลย แต่ป่วยด้วยการถกเถียงและการทะเลาะเรื่องคำพูด อันเป็นที่มาของความริษยา การวิวาท การหมิ่นประมาท ความสงสัยอย่างชั่วร้าย",
+      "thai": "ผู้นั้นเป็นคนหยิ่งผยอง ไม่เข้าใจอะไรเลย แต่หมกมุ่นอย่างผิดปกติกับการถกเถียงและการทะเลาะเรื่องคำพูด อันเป็นที่มาของความริษยา การวิวาท การหมิ่นประมาท ความสงสัยอย่างชั่วร้าย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -107,8 +107,8 @@
         },
         {
           "greek": "νοσῶν περὶ ζητήσεις καὶ λογομαχίας",
-          "thai": "ป่วยด้วยการถกเถียงและการทะเลาะเรื่องคำพูด",
-          "rationale": "HAPAX in NT (νοσέω, only here): be-sick (metaphorical, with-an-unhealthy-interest-in). HAPAX in NT (λογομαχία, only here): word-fighting / verbal-disputation. Per uW figs-metaphor: sickness-with-disputation. Adding both to glossary."
+          "thai": "หมกมุ่นอย่างผิดปกติกับการถกเถียงและการทะเลาะเรื่องคำพูด",
+          "rationale": "The disease metaphor describes an unhealthy obsession with disputes and word battles."
         },
         {
           "greek": "φθόνος, ἔρις, βλασφημίαι, ὑπόνοιαι πονηραί",
@@ -326,7 +326,7 @@
     "greek": "παραγγέλλω σοι ἐνώπιον τοῦ θεοῦ τοῦ ζῳογονοῦντος τὰ πάντα καὶ Χριστοῦ Ἰησοῦ τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν,",
     "bsb_english": "I charge you in the presence of God, who gives life to all things, and of Christ Jesus, who made the good confession in His testimony before Pontius Pilate,",
     "translation": {
-      "thai": "ข้าพเจ้ากำชับท่านเฉพาะพระพักตร์ของพระเจ้าผู้ทรงประทานชีวิตให้แก่ทุกสิ่ง และเฉพาะพระพักตร์ของพระเยซูคริสต์ผู้ทรงเป็นพยานอย่างดีต่อหน้าปอนทิอัสปีลาต",
+      "thai": "ข้าพเจ้ากำชับท่านเฉพาะพระพักตร์ของพระเจ้าผู้ทรงประทานชีวิตให้แก่ทุกสิ่ง และเฉพาะพระพักตร์ของพระเยซูคริสต์ผู้ทรงเป็นพยานถึงคำสารภาพอันดีต่อหน้าปอนทิอัสปีลาต",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -337,8 +337,8 @@
         },
         {
           "greek": "Χριστοῦ Ἰησοῦ τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν",
-          "thai": "พระเยซูคริสต์ผู้ทรงเป็นพยานอย่างดีต่อหน้าปอนทิอัสปีลาต",
-          "rationale": "Direct-historical-reference to Christ's-trial-before-Pilate. Ποντίος Πιλᾶτος → ปอนทิอัสปีลาต (corpus-locked transliteration, matches Luke 3:1, 23:1 etc.). Christ as divine-subject → ทรง prefix throughout. καλὴ ὁμολογία parallels v.12 Timothy's-confession — Christ-as-pattern."
+          "thai": "พระเยซูคริสต์ผู้ทรงเป็นพยานถึงคำสารภาพอันดีต่อหน้าปอนทิอัสปีลาต",
+          "rationale": "The good confession repeats the phrase used of Timothy in verse 12. Christ bore witness to it before Pilate."
         }
       ],
       "notes": "Trial-before-Pilate reference is Pauline-rare specificity — historical-anchor for Christ's-testimony. Pauline-Christology grounded in historical-event."
@@ -366,7 +366,7 @@
           "rationale": "ἐπιφάνεια → การทรงปรากฏ (CORPUS-LOCKED per epiphaneia_christou_2026-05.md — uniform rendering across both first-coming sense at 2 Tim 1:10 and second-coming sense at 1 Tim 6:14, 2 Tim 4:1, 4:8, TIT 2:13). Conformed 2026-05-03 from prior heavier ‘การเสด็จมาปรากฏ’ per audit + external AI review (ChatGPT + Gemini both CONCERN on the drift). Royal prefix ทรงปรากฏ preserved; context disambiguates which appearing."
         }
       ],
-      "notes": "Pauline-eschatological horizon-of-instruction: faithfulness-until-Christ's-return. ἐπิφάνεια here = second-coming (parallel to 2 Tim 4:1, 4:8); same Thai rendering ‘การทรงปรากฏ’ corpus-locked across all five Pastoral occurrences per epiphaneia_christou_2026-05.md. Conformed from earlier heavier rendering 2026-05-03."
+      "notes": "Pauline-eschatological horizon-of-instruction: faithfulness-until-Christ's-return. ἐπιφάνεια here = second-coming (parallel to 2 Tim 4:1, 4:8); same Thai rendering ‘การทรงปรากฏ’ corpus-locked across all five Pastoral occurrences per epiphaneia_christou_2026-05.md. Conformed from earlier heavier rendering 2026-05-03."
     }
   },
   {
@@ -376,7 +376,7 @@
     "greek": "ἣν καιροῖς ἰδίοις δείξει ὁ μακάριος καὶ μόνος δυνάστης,ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων,",
     "bsb_english": "which the blessed and only Sovereign One—the King of kings and Lord of lords—will bring about in His own time.",
     "translation": {
-      "thai": "ซึ่งพระเจ้าจะทรงแสดงในเวลาอันสมควรของพระองค์ — พระองค์ผู้ทรงเป็นที่สรรเสริญและผู้ทรงครองอำนาจอย่างเดียว พระมหากษัตริย์เหนือกษัตริย์ทั้งหลาย และองค์พระผู้เป็นเจ้าเหนือเจ้านายทั้งหลาย",
+      "thai": "ซึ่งพระเจ้าจะทรงแสดงในเวลาอันสมควรของพระองค์ — พระองค์ผู้ทรงเป็นที่สรรเสริญและทรงเป็นผู้ครองอำนาจแต่เพียงผู้เดียว พระมหากษัตริย์เหนือกษัตริย์ทั้งหลาย และองค์พระผู้เป็นเจ้าเหนือเจ้านายทั้งหลาย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -387,8 +387,8 @@
         },
         {
           "greek": "ὁ μακάριος καὶ μόνος δυνάστης",
-          "thai": "พระองค์ผู้ทรงเป็นที่สรรเสริญและผู้ทรงครองอำนาจอย่างเดียว",
-          "rationale": "μακάριος applied-to-God = corpus-locked from 1Tim 1:11 ‘ผู้ทรงเป็นที่สรรเสริญ.’ δυνάστης → ผู้ทรงครองอำนาจ (Sovereign-one — NT only here + Luke 1:52 + Acts 8:27). Royal-prefix ทรง."
+          "thai": "พระองค์ผู้ทรงเป็นที่สรรเสริญและทรงเป็นผู้ครองอำนาจแต่เพียงผู้เดียว",
+          "rationale": "The epithet follows 1:11. The next title identifies the sole Sovereign. The exclusivity applies to the person as in verse 16."
         },
         {
           "greek": "ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων",
@@ -441,7 +441,7 @@
     "greek": "Τοῖς πλουσίοις ἐν τῷ νῦν αἰῶνι παράγγελλε μὴ ὑψηλοφρονεῖν μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι,ἀλλ’ἐπὶ θεῷ τῷ παρέχοντι ἡμῖν πάντα πλουσίως εἰς ἀπόλαυσιν,",
     "bsb_english": "Instruct those who are rich in the present age not to be conceited and not to put their hope in the uncertainty of wealth, but in God, who richly provides all things for us to enjoy.",
     "translation": {
-      "thai": "จงกำชับคนรวยในยุคปัจจุบันนี้ไม่ให้หยิ่ง และไม่ให้วางใจในความมั่งคั่งที่ไม่แน่นอน แต่ให้วางใจในพระเจ้าผู้ทรงประทานทุกสิ่งให้เราอย่างมากมายเพื่อใช้สอย",
+      "thai": "จงกำชับคนรวยในยุคปัจจุบันนี้ไม่ให้หยิ่ง และไม่ให้วางใจในความมั่งคั่งที่ไม่แน่นอน แต่ให้วางใจในพระเจ้าผู้ทรงประทานทุกสิ่งให้เราอย่างมากมายเพื่อให้เราได้ชื่นชมยินดีในสิ่งเหล่านั้น",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -457,8 +457,8 @@
         },
         {
           "greek": "θεῷ τῷ παρέχοντι ἡμῖν πάντα πλουσίως εἰς ἀπόλαυσιν",
-          "thai": "พระเจ้าผู้ทรงประทานทุกสิ่งให้เราอย่างมากมายเพื่อใช้สอย",
-          "rationale": "Per uW: NOT a condemnation of enjoyment-of-wealth (contrast with the false-asceticism critique in 1Tim 4:3) but a redirection-of-trust. ἀπόλαυσις → ใช้สอย (enjoyment, use; NT only here + Heb 11:25). παρέχω → ทรงประทาน (provide; royal-prefix)."
+          "thai": "พระเจ้าผู้ทรงประทานทุกสิ่งให้เราอย่างมากมายเพื่อให้เราได้ชื่นชมยินดีในสิ่งเหล่านั้น",
+          "rationale": "The purpose phrase expresses enjoyment of the gifts. This goes with trusting the giver and sharing generously in verse 18."
         }
       ],
       "notes": "TWO HAPAX: ὑψηλοφρονέω + ἀδηλότης. Pauline-pastoral-counsel for-the-rich: NOT forbidden-to-be-wealthy, but-must-trust-God-not-wealth. Counter-balances vv.6-10's-warning-against-greed."

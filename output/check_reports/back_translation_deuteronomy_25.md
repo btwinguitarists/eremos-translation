@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: But if the man does not desire to take his sister-in-law, then his sister-in-law shall go up to the gate to the elders and she shall say: My brother-in-law refuses to raise up for his brother a name in Israel; he is not willing to act as brother-in-law for me.
   - BSB:  But if the man does not want to marry his brother's widow, she is to go to the elders at the city gate and say, "My husband's brother refuses to preserve his brother's name in Israel. He is not willing to perform the duty of a brother-in-law for me."
 - **DEU 25:16** (sim=0.29)
-  - Thai: เพราะใครก็ตามที่ประพฤติทุจริตในเรื่องเหล่านี้เป็นที่น่าสะอิดสะเอียนต่อองค์พระผู้เป็นเจ้าพระเจ้าของเจ้า
+  - Thai: เพราะทุกคนที่ทำสิ่งเหล่านี้ ทุกคนที่ทำการอยุติธรรมเป็นที่น่าสะอิดสะเอียนต่อองค์พระผู้เป็นเจ้าพระเจ้าของเจ้า
   - Back: For an abomination of the Lord your God is everyone who does these things, everyone who does injustice.
   - BSB:  For everyone who behaves dishonestly in regard to these things is detestable to the LORD your God.
 - **DEU 25:19** (sim=0.02)

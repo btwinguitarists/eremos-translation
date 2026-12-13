@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **LEV 26:16** (sim=0.15)
-  - Thai: เราจะทำสิ่งนี้แก่พวกเจ้า เราจะนำความหวาดกลัวที่กะทันหัน โรคที่ทำให้ทรุดโทรม และไข้ที่ทำลายสายตาและทำให้ชีวิตหมดเรี่ยวแรงมายังพวกเจ้า พวกเจ้าจะหว่านเมล็ดเปล่า เพราะศัตรูของพวกเจ้าจะกินมัน
+  - Thai: เราจะทำสิ่งนี้แก่พวกเจ้า เราจะนำความหวาดกลัวที่กะทันหัน โรคที่ทำให้ทรุดโทรม และไข้ที่ทำลายสายตาและทำให้ชีวิตหมดเรี่ยวแรงมายังพวกเจ้า พวกเจ้าจะหว่านเมล็ดไปโดยเปล่าประโยชน์ เพราะศัตรูของพวกเจ้าจะกินมัน
   - Back: then I will do this to you: I will appoint over you sudden terror—wasting disease and fever that destroy the eyes and drain the soul. And you shall sow your seed in vain, for your enemies shall eat it.
   - BSB:  then this is what I will do to you: I will bring upon you sudden terror, wasting disease, and fever that will destroy your sight and drain your life. You will sow your seed in vain, because your enemies will eat it.
 - **LEV 26:25** (sim=0.14)

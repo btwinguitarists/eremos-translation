@@ -147,7 +147,7 @@ _**การแบ่งข้อ:** ฉบับเอเรโมสยึด�
 
 > ___
 
-**8** บรรดาผู้ที่ยึดถือรูปเคารพอันไร้ค่า ก็ทอดทิ้งความรักมั่นคงที่พวกเขาควรได้รับ
+**8** บรรดาผู้ที่ยึดถือรูปเคารพอันไร้ค่า ก็ทอดทิ้งความรักมั่นคงที่พวกเขาอาจได้รับ
 
 > ___
 
@@ -228,7 +228,7 @@ _**ทรงเปลี่ยนพระทัย** (וַיִּנָּחֶם �
 
 > ___
 
-**3** “บัดนี้ ข้าแต่องค์พระผู้เป็นเจ้า ขอทรงโปรดเอาชีวิตของข้าพระองค์ไปจากข้าพระองค์เถิด เพราะการตายดีกว่าการอยู่”
+**3** บัดนี้ ข้าแต่องค์พระผู้เป็นเจ้า ขอทรงโปรดเอาชีวิตของข้าพระองค์ไปจากข้าพระองค์เถิด เพราะการตายดีกว่าการอยู่”
 
 > ___
 
@@ -294,7 +294,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/jonah_01.json` | `1cebbb98feec7e31c0de195b03ffdcf5e6f9afe57898e30e30f5b5944e458b6f` |
-| `output/translations/jonah_02.json` | `54854ada6436de053c7764a61c608c46a97a106373d94e066b16628bb18c8386` |
+| `output/translations/jonah_02.json` | `005e7eeb8a128f0e2d87d62c61a2634d8b8bf9da153497e01b61beff3286d19c` |
 | `output/translations/jonah_03.json` | `95d716ed4ea46c591ee1a276c7eea7008cc6b9249cfea18ad92e25daa2c6143d` |
-| `output/translations/jonah_04.json` | `333ff9e7c8c0d36f40b042c1721a61ccf230c8fa34d953b8c7b15d4720b3bf6a` |
+| `output/translations/jonah_04.json` | `60b9876f4cb2d257403fbf13adefe29609b6cc0c0f3705031a1780cb9777e183` |
 

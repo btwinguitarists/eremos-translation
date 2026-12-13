@@ -22,9 +22,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: ดูเถิด เชิงเทินถูกสร้างขึ้นประชิดเมืองเพื่อยึดเมืองแล้ว และด้วยดาบ การกันดารอาหาร และโรคระบาด เมืองนี้ก็ถูกมอบไว้ในมือของชาวเคลเดียที่สู้รบกับเมือง สิ่งที่พระองค์ตรัสไว้ก็เกิดขึ้นแล้ว และดูเถิด พระองค์ทอดพระเนตรเห็นอยู่
   - Back: Behold, the siege ramps have come up to the city to capture it, and the city has been given into the hand of the Chaldeans who are fighting against it, because of the sword, famine, and plague; what you have spoken has happened, and behold, you see it.
   - BSB:  See how the siege ramps are mounted against the city to capture it. And by sword and famine and plague, the city has been given into the hands of the Chaldeans who are fighting against it. What You have spoken has happened, as You now see!
-- **Jeremiah 32:35** (sim=0.33)
-  - Thai: พวกเขาสร้างสถานสูงของพระบาอัลในหุบเขาเบนฮินโนม เพื่อให้บุตรชายบุตรสาวของตนลุยไฟถวายแก่พระโมเลค ซึ่งเราไม่ได้บัญชา และไม่เคยผุดขึ้นในใจของเราเลยที่จะให้กระทำสิ่งน่าสะอิดสะเอียนเช่นนี้ จนทำให้ยูดาห์ทำบาป
-  - Back: They built the high places of Baal in the Valley of Ben-hinnom, to make their sons and daughters pass through the fire to Molech—which I did not command, and which never entered my mind—to do this abomination, causing Judah to sin.
+- **Jeremiah 32:35** (sim=0.34)
+  - Thai: พวกเขาสร้างสถานสูงของพระบาอัลในหุบเขาเบนฮินโนม เพื่อมอบบุตรชายบุตรสาวของตนถวายแก่พระโมเลค ซึ่งเราไม่ได้บัญชา และไม่เคยผุดขึ้นในใจของเราเลยที่จะให้กระทำสิ่งน่าสะอิดสะเอียนเช่นนี้ จนทำให้ยูดาห์ทำบาป
+  - Back: They built the high places of Baal in the Valley of Ben-hinnom, to offer their sons and daughters to Molech—which I did not command, and which never entered my mind—to do this abomination, causing Judah to sin.
   - BSB:  They have built the high places of Baal in the Valley of Ben-hinnom to make their sons and daughters pass through the fire to Molech—something I never commanded them, nor had it ever entered My mind, that they should commit such an abomination and cause Judah to sin.
 - **Jeremiah 32:36** (sim=0.33)
   - Thai: บัดนี้ เพราะฉะนั้น องค์พระผู้เป็นเจ้าพระเจ้าแห่งอิสราเอลตรัสดังนี้เกี่ยวกับเมืองนี้ ที่เจ้าทั้งหลายกล่าวว่า เมืองนี้ถูกมอบไว้ในมือของกษัตริย์บาบิโลนด้วยดาบ การกันดารอาหาร และโรคระบาด

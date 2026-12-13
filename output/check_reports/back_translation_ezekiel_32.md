@@ -5,8 +5,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 - Verses checked: 32
 - Missing back-translations: **0**
 - Flagged (low similarity AND no rationale): **0**
-- Low similarity but with rationale: 3
-- Acceptable similarity: 29
+- Low similarity but with rationale: 4
+- Acceptable similarity: 28
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
@@ -22,7 +22,11 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: เขาจัดที่นอนให้เอลามท่ามกลางบรรดาผู้ถูกฆ่า พร้อมกับฝูงชนทั้งสิ้นของมันรอบหลุมศพของมัน ทุกคนเป็นคนที่ไม่ได้เข้าสุหนัต ถูกฆ่าด้วยดาบ เพราะความหวาดกลัวที่พวกเขาเคยก่อในแผ่นดินของคนเป็น พวกเขาแบกรับความอับอายของตนพร้อมกับบรรดาผู้ที่ลงสู่หลุมลึก ถูกวางไว้ท่ามกลางบรรดาผู้ถูกฆ่า
   - Back: They have made a bed for Elam among the slain, with all her hordes around her graves. All of them are uncircumcised, slain by the sword, because they spread their terror in the land of the living. They bear their shame with those who go down to the Pit; they are laid among the slain.
   - BSB:  Among the slain they prepare a resting place for Elam with all her hordes, with her graves all around her. All of them are uncircumcised, slain by the sword, although their terror was once spread in the land of the living. They bear their disgrace with those who descend to the Pit. They are placed among the slain.
+- **Ezekiel 32:27** (sim=0.27)
+  - Thai: พวกเขาไม่ได้นอนอยู่กับบรรดานักรบผู้มีกำลังที่ไม่ได้เข้าสุหนัตและได้ล้มตายไป ผู้ซึ่งลงไปสู่แดนมรณาพร้อมกับอาวุธสงครามของตน ดาบของพวกเขาวางอยู่ใต้ศีรษะ และความผิดบาปของพวกเขาตกอยู่บนกระดูกของพวกเขา เพราะความน่าสะพรึงกลัวของนักรบเหล่านี้เคยแผ่ไปทั่วแผ่นดินของคนเป็น
+  - Back: They do not lie with the fallen uncircumcised warriors, who went down to Sheol with their weapons of war, whose swords were placed under their heads and whose guilt rested on their bones—for the terror of these mighty ones had spread through the land of the living.
+  - BSB:  They do not lie down with the fallen warriors of old, who went down to Sheol with their weapons of war, whose swords were placed under their heads, whose shields rested on their bones, although the terror of the mighty was once in the land of the living.
 
 ## Acceptable
 
-29 verses passed the similarity threshold without issue.
+28 verses passed the similarity threshold without issue.

@@ -51,8 +51,8 @@
     "greek": "τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα·πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ,Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάννης ὁ ἀδελφὸς αὐτοῦ,",
     "bsb_english": "These are the names of the twelve apostles: first Simon, called Peter, and his brother Andrew; James son of Zebedee, and his brother John;",
     "translation": {
-      "thai": "ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์น้องชายของเขา ยากอบบุตรเศเบดีและยอห์นน้องชายของเขา",
-      "thai_literal": "ของ แต่ สิบสอง อัครทูต ชื่อทั้งหลาย เป็น เหล่านี้ คนแรก ซีโมน ผู้ที่ถูกเรียกว่า เปโตร และ อันดรูว์ น้องชาย ของเขา ยากอบ บุตรของเศเบดี และ ยอห์น น้องชาย ของเขา",
+      "thai": "ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์ซึ่งเป็นพี่น้องกับซีโมน ยากอบบุตรเศเบดีและยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+      "thai_literal": "ของ แต่ สิบสอง อัครทูต ชื่อทั้งหลาย เป็น เหล่านี้ คนแรก ซีโมน ผู้ที่ถูกเรียกว่า เปโตร และ อันดรูว์ พี่น้องชาย ของเขา ยากอบ บุตรของเศเบดี และ ยอห์น พี่น้องชาย ของเขา",
       "thai_summary": "นี่เป็นครั้งแรกที่มัทธิวใช้คำว่า “อัครทูต” (ἀπόστολοι — ผู้ถูกส่งไป) ก่อนหน้านี้คนทั้งสิบสองเรียกว่า “สาวก” สี่คนแรกนี้เป็นชาวประมงคู่พี่น้องที่พระเยซูทรงเรียกก่อนที่ทะเลกาลิลี (มธ 4:18-22) ลำดับของรายชื่ออัครทูตในมัทธิว มาระโก และลูกาแตกต่างกันเล็กน้อย แต่ทั้งสามข่าวประเสริฐเริ่มด้วยเปโตรเสมอ",
       "key_decisions": [
         {
@@ -67,8 +67,8 @@
         },
         {
           "greek": "Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ",
-          "thai": "อันดรูว์น้องชายของเขา",
-          "rationale": "Ἀνδρέας → อันดรูว์ (Thai Christian standard). ὁ ἀδελφὸς αὐτοῦ → น้องชายของเขา. Per uW translate-kinship: Greek/Matthew doesn't specify older/younger; Simon's first-listing could imply elder. Thai 'น้องชาย' (younger brother) is the standard Christian rendering here, matching Matt 4:18 where Simon is named first. Thai distinguishes น้อง (younger) vs พี่ (older); in kinship ambiguity Thai Bible convention defaults to น้อง for the second-named brother."
+          "thai": "อันดรูว์ซึ่งเป็นพี่น้องกับซีโมน",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         },
         {
           "greek": "Ἰάκωβος ὁ τοῦ Ζεβεδαίου",
@@ -77,8 +77,8 @@
         },
         {
           "greek": "Ἰωάννης ὁ ἀδελφὸς αὐτοῦ",
-          "thai": "ยอห์นน้องชายของเขา",
-          "rationale": "Ἰωάννης → ยอห์น (Thai Christian standard, glossary-established Matt 3:1 where = John the Baptist; here = John son of Zebedee, the apostle and gospel-writer). 'น้องชาย' per kinship-convention same as Andrew. This is the only occurrence of John the apostle in Matthew — he is never named again except as paired with James."
+          "thai": "ยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         }
       ],
       "notes": "First Matthean use of ἀπόστολος (occurs only here in Matthew). Synoptic-parallel: Mark 3:16-17 and Luke 6:14 preserve the four fishermen at the head of the list but order them differently — Mark has Peter, James, John, Andrew (putting the inner-three first); Matthew has Peter, Andrew, James, John (preserving the two pairs by blood-kinship). Matthew's arrangement emphasizes the family-pairs; Mark's emphasizes the Jesus-inner-circle of Peter+James+John. See uW book-intro §'The 12 disciples' — these are three different orderings preserved by three evangelists from a common tradition, and harmonization should NOT collapse them."
@@ -136,14 +136,14 @@
     "greek": "Σίμων ὁ Καναναῖος καὶ Ἰούδας ὁ Ἰσκαριώτης ὁ καὶ παραδοὺς αὐτόν.",
     "bsb_english": "Simon the Zealot, and Judas Iscariot, who betrayed Jesus.",
     "translation": {
-      "thai": "ซีโมนชาวคานาอัน และยูดาสอิสคาริโอทผู้ที่ได้ทรยศพระองค์ในภายหลัง",
-      "thai_literal": "ซีโมน ชาวคานาอัน และ ยูดาส อิสคาริโอท ผู้ที่ และ ได้ทรยศ พระองค์",
-      "thai_summary": "“ชาวคานาอัน” แปลจากคำอาราเมค (qanʾāna‘) หมายถึง “ผู้กระตือรือร้น” อาจเป็นชื่อของกลุ่มกบฏชาวยิวต่อต้านการปกครองของโรม (cf. ลก 6:15 ใช้คำกรีก Ζηλωτής) หรืออาจหมายถึงความกระตือรือร้นเพื่อพระเจ้า ยูดาสเป็นอัครทูตคนเดียวที่ไม่ใช่ชาวกาลิลี (อิสคาริโอท = “ชายแห่งเคริโอท” เมืองหนึ่งในยูเดียตอนใต้) มัทธิวเพิ่มคำว่า “ผู้ที่ได้ทรยศพระองค์ในภายหลัง” เพื่อไม่ให้ผู้อ่านสะดุดกับชื่อของยูดาสในรายชื่ออัครทูต",
+      "thai": "ซีโมนเศโลเท และยูดาสอิสคาริโอทผู้ที่ได้ทรยศพระองค์ในภายหลัง",
+      "thai_literal": "ซีโมน เศโลเท และ ยูดาส อิสคาริโอท ผู้ที่ และ ได้ทรยศ พระองค์",
+      "thai_summary": "“เศโลเท” ตรงกับฉายาที่มัทธิวถอดเสียงจากภาษาอาราเมค (qanʾāna‘) หมายถึง “ผู้กระตือรือร้น” อาจเป็นชื่อของกลุ่มกบฏชาวยิวต่อต้านการปกครองของโรม (cf. ลก 6:15 ใช้คำกรีก Ζηλωτής) หรืออาจหมายถึงความกระตือรือร้นเพื่อพระเจ้า ยูดาสเป็นอัครทูตคนเดียวที่ไม่ใช่ชาวกาลิลี (อิสคาริโอท = “ชายแห่งเคริโอท” เมืองหนึ่งในยูเดียตอนใต้) มัทธิวเพิ่มคำว่า “ผู้ที่ได้ทรยศพระองค์ในภายหลัง” เพื่อไม่ให้ผู้อ่านสะดุดกับชื่อของยูดาสในรายชื่ออัครทูต",
       "key_decisions": [
         {
           "greek": "Σίμων ὁ Καναναῖος",
-          "thai": "ซีโมนชาวคานาอัน",
-          "rationale": "Per uW translate-transliterate: Καναναῖος is Aramaic qanʾāna' 'zealot/zealous-one' transliterated into Greek, NOT the Greek word for 'Canaanite' (which would be Χαναναῖος). Matthew preserves the Aramaic form; Luke 6:15 translates it as ὁ Ζηλωτής. Per Mark 3:18 glossary: Σίμωνα τὸν Καναναῖον → 'ชาวคานาอัน' (transliterated, not translated 'Zealot') — preserves Markan Aramaic feel. SYNOPTIC-PARALLEL CONSISTENCY: same rendering as Mark 3:18 maintained here. Thai reader may associate with 'Canaanite' (Old Testament context), but the rendering is a transliteration-of-Aramaic, which uW notes is a legitimate translation option."
+          "thai": "ซีโมนเศโลเท",
+          "rationale": "Καναναῖος represents the Aramaic epithet for a zealous person. Use the established equivalent เศโลเท from Acts 1:13, distinct from the ethnic designation in Matthew 15:22."
         },
         {
           "greek": "Ἰούδας ὁ Ἰσκαριώτης",
@@ -156,7 +156,7 @@
           "rationale": "Per uW grammar-connect-time-background: ὁ καί + aorist-participle = 'the very one who also (later) handed him over' — proleptic narrative-anticipation. παραδίδωμι glossary-established for the Judas-betrayal context → ทรยศ (betray) in betrayal-of-trust-by-a-friend contexts, distinct from the Passion-narrative use where it becomes 'hand over' (มอบ). Per uW writing-pronouns: αὐτόν = Jesus (pronoun resolved by context). Thai 'ได้ทรยศพระองค์ในภายหลัง' preserves the Matthean narrative-wink: Matthew presupposes readers already know the end of the story. Royal 'พระองค์' (divine honorific-object for Jesus). ราชาศัพท์ object pronoun reflects that the betrayed-one is divine."
         }
       ],
-      "notes": "Third and final pair closes the apostle-list. Matthew alone among the Synoptics positions the Judas-reference with a finite participle (ὁ καί ... παραδούς) rather than just a relative clause — creating a stronger proleptic narrative-sting: the reader knows what Judas will do before any plot-action begins. Σίμων-Καναναῖος distinguishes this Simon from Simon-Peter (v.2). PROPER-NOUN glossary adds: Ἰούδας (this specific Iscariot) → ยูดาส; Ἰσκαριώτης → อิสคาริโอท; Καναναῖος (Simon's epithet) → ชาวคานาอัน. The twelve-list now complete: 12 = new-Israel-foundation (cf. 12 tribes, Matt 19:28)."
+      "notes": "Third and final pair closes the apostle-list. Matthew alone among the Synoptics positions the Judas-reference with a finite participle (ὁ καί ... παραδούς) rather than just a relative clause — creating a stronger proleptic narrative-sting: the reader knows what Judas will do before any plot-action begins. Σίμων-Καναναῖος distinguishes this Simon from Simon-Peter (v.2). PROPER-NOUN glossary adds: Ἰούδας (this specific Iscariot) → ยูดาส; Ἰσκαριώτης → อิสคาริโอท; Καναναῖος (Simon's epithet) → เศโลเท. The twelve-list now complete: 12 = new-Israel-foundation (cf. 12 tribes, Matt 19:28)."
     }
   },
   {
@@ -321,14 +321,14 @@
     "greek": "μὴ πήραν εἰς ὁδὸν μηδὲ δύο χιτῶνας μηδὲ ὑποδήματα μηδὲ ῥάβδον·ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς αὐτοῦ.",
     "bsb_english": "Take no bag for the road, or second tunic, or sandals, or staff; for the worker is worthy of his provisions.",
     "translation": {
-      "thai": "อย่านำย่ามในการเดินทาง หรือเสื้อสองตัว หรือรองเท้า หรือไม้เท้า เพราะคนงานย่อมคู่ควรที่จะได้รับอาหารของเขา",
+      "thai": "อย่าจัดหาย่ามสำหรับเดินทาง หรือเสื้อสองตัว หรือรองเท้า หรือไม้เท้า เพราะคนงานย่อมคู่ควรที่จะได้รับอาหารของเขา",
       "thai_literal": "อย่า ย่าม สู่ ทาง และไม่ สอง เสื้อทั้งหลาย และไม่ รองเท้าทั้งหลาย และไม่ ไม้เท้า คู่ควร เพราะ คนงาน แห่งอาหาร ของเขา",
-      "thai_summary": "พระเยซูห้ามอัครทูตนำสิ่งสำรองใดๆ ในการเดินทาง — ไม่มีย่าม ไม่มีเสื้อสำรอง ไม่มีรองเท้าคู่สำรอง ไม่มีไม้เท้า (ในลำดับเดียวกันนี้มาระโก 6:8-9 ยอมให้มีไม้เท้าได้ ข้อแตกต่างที่น่าสังเกต) หลักการสุดท้าย “คนงานย่อมคู่ควรจะได้รับอาหาร” เป็นสุภาษิตที่เปาโลนำไปใช้ในการสอนเรื่องการเลี้ยงดูผู้รับใช้ในศาสนจักร (1 ทธ 5:18) การที่ผู้สั่งสอนจะได้รับการดูแลเป็นสิทธิ์ของคนงานในพันธกิจ",
+      "thai_summary": "พระเยซูห้ามอัครทูตจัดหาสิ่งของเหล่านี้ ในการเดินทาง — ไม่มีย่าม ไม่มีเสื้อสำรอง ไม่มีรองเท้าคู่สำรอง ไม่มีไม้เท้า (ในลำดับเดียวกันนี้มาระโก 6:8-9 ยอมให้มีไม้เท้าได้ ข้อแตกต่างที่น่าสังเกต) หลักการสุดท้าย “คนงานย่อมคู่ควรจะได้รับอาหาร” เป็นสุภาษิตที่เปาโลนำไปใช้ในการสอนเรื่องการเลี้ยงดูผู้รับใช้ในศาสนจักร (1 ทธ 5:18) การที่ผู้สั่งสอนจะได้รับการดูแลเป็นสิทธิ์ของคนงานในพันธกิจ",
       "key_decisions": [
         {
           "greek": "μὴ πήραν εἰς ὁδὸν",
-          "thai": "อย่านำย่ามในการเดินทาง",
-          "rationale": "Per uW translate-unknown: πήρα = traveler's provision-bag. πήρα → ย่าม (Thai Christian standard, glossary-established Mark 6:8). ὁδόν 'road' here figurative-metonymy for 'journey' per uW figs-metonymy → การเดินทาง. The implicit verb κτήσησθε from v.9 is carried forward; Thai supplies 'นำ' (carry/take) naturally."
+          "thai": "อย่าจัดหาย่ามสำหรับเดินทาง",
+          "rationale": "The prohibition continues μὴ κτήσησθε in v9. Repeat อย่าจัดหา for the provisions, beginning with a travel bag."
         },
         {
           "greek": "δύο χιτῶνας",
@@ -796,9 +796,9 @@
     "greek": "ἀρκετὸν τῷ μαθητῇ ἵνα γένηται ὡς ὁ διδάσκαλος αὐτοῦ,καὶ ὁ δοῦλος ὡς ὁ κύριος αὐτοῦ.εἰ τὸν οἰκοδεσπότην Βεελζεβοὺλ ἐπεκάλεσαν,πόσῳ μᾶλλον τοὺς οἰκιακοὺς αὐτοῦ.",
     "bsb_english": "It is enough for a disciple to be like his teacher, and a servant like his master. If the head of the house has been called Beelzebul, how much more the members of his household!",
     "translation": {
-      "thai": "ก็เพียงพอแล้วสำหรับสาวกที่จะเป็นเหมือนอาจารย์ของตน และทาสก็เพียงพอที่จะเป็นเหมือนนายของตน ถ้าเขาเรียกเจ้าของบ้านว่าเบเอลเซบูล เขาจะเรียกคนในบ้านของเขาด้วยชื่อที่แย่กว่านั้นสักเพียงไร",
+      "thai": "ก็เพียงพอแล้วสำหรับสาวกที่จะเป็นเหมือนอาจารย์ของตน และทาสก็เพียงพอที่จะเป็นเหมือนนายของตน ถ้าเขาเรียกเจ้าของบ้านว่าเบเอลเซบูล คนในบ้านของเขาจะยิ่งถูกด่าว่าสักเพียงไร",
       "thai_literal": "เพียงพอ แก่สาวก เพื่อ จะเป็น เหมือน อาจารย์ ของเขา และ ทาส เหมือน นาย ของเขา ถ้า เจ้าของบ้าน เบเอลเซบูล พวกเขาเรียก อย่างไร มากกว่า คนในบ้านทั้งหลาย ของเขา",
-      "thai_summary": "“เบเอลเซบูล” เป็นชื่อเรียกเจ้าของอำนาจชั่ว (เทียบ มธ 12:24-27 บรรดาฟาริสีกล่าวหาพระเยซูว่าขับผีด้วยอำนาจเบเอลเซบูล) ถ้าศัตรูของพระเยซูเรียกพระองค์เองซึ่งเป็น “เจ้าของบ้าน” ว่าเป็นปีศาจ พวกเขาจะเรียกสาวกของพระองค์ด้วยข้อกล่าวหารุนแรงกว่านั้นเพียงไร นี่เป็นเหตุผลให้สาวกไม่ต้องกลัว (ข้อ 26)",
+      "thai_summary": "“เบเอลเซบูล” เป็นชื่อเรียกเจ้าของอำนาจชั่ว (เทียบ มธ 12:24-27 บรรดาฟาริสีกล่าวหาพระเยซูว่าขับผีด้วยอำนาจเบเอลเซบูล) ถ้าศัตรูของพระเยซูเรียกพระองค์เองซึ่งเป็น “เจ้าของบ้าน” ว่าเป็นปีศาจ สาวกของพระองค์ก็ยิ่งจะถูกกล่าวหาเช่นกัน นี่เป็นเหตุผลให้สาวกไม่ต้องกลัว (ข้อ 26)",
       "key_decisions": [
         {
           "greek": "ἀρκετὸν τῷ μαθητῇ ἵνα γένηται ὡς ὁ διδάσκαλος αὐτοῦ",
@@ -817,8 +817,8 @@
         },
         {
           "greek": "πόσῳ μᾶλλον τοὺς οἰκιακοὺς αὐτοῦ",
-          "thai": "เขาจะเรียกคนในบ้านของเขาด้วยชื่อที่แย่กว่านั้นสักเพียงไร",
-          "rationale": "Per uW figs-ellipsis: a-fortiori rhetorical expansion; verb 'will call (names)' implicit. Thai 'จะเรียก...ด้วยชื่อที่แย่กว่านั้น' makes the expansion explicit for readability — πόσῳ μᾶλλον is not a question in Greek but a rhetorical-exclamation. οἰκιακός → คนในบ้าน (household-member — Thai natural). 'สักเพียงไร' preserves the rhetorical-exclamation. αὐτοῦ refers to the οἰκοδεσπότης (i.e., Jesus's household = his disciples)."
+          "thai": "คนในบ้านของเขาจะยิ่งถูกด่าว่าสักเพียงไร",
+          "rationale": "The master has already been insulted. The elliptical comparison implies all the more for his household without specifying the exact insults."
         }
       ],
       "notes": "A-FORTIORI (qal vahomer) logic: if master-of-house is slandered, household-members will be too. Βεελζεβούλ etymology: Aramaic/Hebrew Ba'al-Zebul 'Lord of the Dwelling' (Ugaritic background) or polemical-distortion Ba'al-Zebub 'Lord of Flies' (cf. 2 Kgs 1:2-3) — Matthew's Βεελζεβούλ preserves the 'Zebul' form, possibly meaning 'Lord of the Heavenly Dwelling' (claimed by demons to appropriate-divine-titles) or a wordplay on οἰκοδεσπότης 'lord of the house' (with zebul = house/dwelling). Matthew 9:34 and 12:24 show the Pharisees making this charge explicitly. PROPER-NOUN glossary: Βεελζεβούλ → เบเอลเซบูล (already established Mark 3:22). Cultural-background: naming-as-Beelzebul was the accusation-that-named the problem the persecuted-apostles would face: being called demonic for doing Jesus's work."
@@ -938,7 +938,7 @@
         {
           "greek": "οὐχὶ δύο στρουθία ἀσσαρίου πωλεῖται",
           "thai": "นกกระจอกสองตัวเขาขายราคาหนึ่งอัสสาริออนมิใช่หรือ",
-          "rationale": "Per uW figs-rquestion + figs-activepassive + translate-unknown + translate-bmoney: rhetorical-question expecting affirmative. οὐχί emphatic-negation-in-question = 'is it not the case that...?' στρουθίον → นกกระจอก (sparrow — Thai Christian standard, glossary-established). ἀσσάριον → อัสสารιออน (Roman copper-coin, ~1/16 denarius, ~30 minutes of a day-laborer's wage; transliterated per Thai Christian convention). πωλεῖται pres-pass 'is-being-sold'; Thai active-construction 'เขาขาย' (they sell) natural. 'มิใช่หรือ' preserves the rhetorical-interrogative expecting yes. NEW GLOSSARY: στρουθίον → นกกระจอก; ἀσσάριον → อัสสาริออน."
+          "rationale": "Per uW figs-rquestion + figs-activepassive + translate-unknown + translate-bmoney: rhetorical-question expecting affirmative. οὐχί emphatic-negation-in-question = 'is it not the case that...?' στρουθίον → นกกระจอก (sparrow — Thai Christian standard, glossary-established). ἀσσάριον → อัสสาริออน (Roman copper-coin, ~1/16 denarius, ~30 minutes of a day-laborer's wage; transliterated per Thai Christian convention). πωλεῖται pres-pass 'is-being-sold'; Thai active-construction 'เขาขาย' (they sell) natural. 'มิใช่หรือ' preserves the rhetorical-interrogative expecting yes. NEW GLOSSARY: στρουθίον → นกกระจอก; ἀσσάριον → อัสสาริออน."
         },
         {
           "greek": "ἓν ἐξ αὐτῶν οὐ πεσεῖται ἐπὶ τὴν γῆν",
@@ -948,7 +948,7 @@
         {
           "greek": "ἄνευ τοῦ πατρὸς ὑμῶν",
           "thai": "โดยปราศจากพระบิดาของพวกท่านทรงทราบ",
-          "rationale": "Per uW figs-explicit + figs-metaphor: ambiguous 'apart from your Father' — (1) without his knowledge, (2) without his will, (3) without his care. Thai 'โดยปราศจากพระบิดา...ทรงทราบ' makes the 'knowledge' reading explicit as a readable rendering, but the surrounding context of v.30 'even hairs are numbered' favors 'knowledge.' BSB renders 'apart from the will of your Father' which is interpretation (2). We choose (1) 'knows' for Thai as most conservative and aligns with v.30's hair-counting. πατήρ → พระบิδา (Matthean signature)."
+          "rationale": "Per uW figs-explicit + figs-metaphor: ambiguous 'apart from your Father' — (1) without his knowledge, (2) without his will, (3) without his care. Thai 'โดยปราศจากพระบิดา...ทรงทราบ' makes the 'knowledge' reading explicit as a readable rendering, but the surrounding context of v.30 'even hairs are numbered' favors 'knowledge.' BSB renders 'apart from the will of your Father' which is interpretation (2). We choose (1) 'knows' for Thai as most conservative and aligns with v.30's hair-counting. πατήρ → พระบิดา (Matthean signature)."
         }
       ],
       "notes": "Sparrow-market pricing as wisdom-image. The rhetorical question invokes what every ancient reader knew: sparrows were among the cheapest sold-birds. Even so, God's providence extends to them. The a-fortiori argument (vv.29-31) establishes divine-care-scope. ἀσσάριον (Latin assarius) = Roman copper coin; 16 ἀσσάρια = 1 δηνάριον (a day's wage). So 2 sparrows for 1/16th of a day's wage — very cheap. Note Luke 12:6 has 5 sparrows for 2 assaria (bulk-discount: one thrown in free) — 'not one of them is forgotten before God.' Matthew's version is the 2-for-1 formula; Luke has the 5-for-2. Minor tradition-variation preserved between synoptics."

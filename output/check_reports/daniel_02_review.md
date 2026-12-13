@@ -6,8 +6,10 @@
 | Divine names (locked Tetragrammaton) | ✅ clean | [divine_names_daniel_02.md](divine_names_daniel_02.md) |
 | Versification anchor | ✅ clean | [versification_daniel_02.md](versification_daniel_02.md) |
 | Honorifics binding (Rachasap) | ✅ clean | [honorifics_binding_daniel_02.md](honorifics_binding_daniel_02.md) |
-| Back-translation | ✅ clean | [(skipped)]((skipped)) |
+| Back-translation | ✅ clean | [back_translation_daniel_02.md](back_translation_daniel_02.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_daniel_02.md](summary_coverage_daniel_02.md) |
+| Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_daniel_02.md](claim_consistency_daniel_02.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_daniel_02.md](uw_wording_daniel_02.md) |
 
 ## Ship criterion
 

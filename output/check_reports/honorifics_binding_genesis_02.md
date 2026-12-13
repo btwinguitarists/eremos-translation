@@ -3,11 +3,10 @@
 Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 - Hard fails: **0**
-- Warnings: 9
+- Warnings: 8
 
 ## ⚠ Warnings
 
-- **Genesis 2:1** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสำเร็จแล้ว` — `…บรรดาสรรพสิ่งของทั้งสองนั้น ก็ทรงสำเร็จแล้ว…`
 - **Genesis 2:2** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงพักจากบรรด` — `…้สำเร็จ และในวันที่เจ็ดพระองค์ทรงพักจากบรรดางานที่ทรงกระทำ…`
 - **Genesis 2:2** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงกระทำ` — `…จ็ดพระองค์ทรงพักจากบรรดางานที่ทรงกระทำ…`
 - **Genesis 2:3** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงพักจากบรรด` — `…ริสุทธิ์ เพราะในวันนั้นพระองค์ทรงพักจากบรรดางานทรงสร้างที่ทร…`

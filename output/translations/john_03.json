@@ -321,7 +321,7 @@
     "greek": "ἀμὴν ἀμὴν λέγω σοι ὅτι ὃ οἴδαμεν λαλοῦμεν καὶ ὃ ἑωράκαμεν μαρτυροῦμεν,καὶ τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε.",
     "bsb_english": "Truly, truly, I tell you, we speak of what we know, and we testify to what we have seen, and yet you people do not accept our testimony.",
     "translation": {
-      "thai": "อาเมน อาเมน เราบอกท่านว่า เรากล่าวสิ่งที่เราทราบ และเราเป็นพยานถึงสิ่งที่เราได้เห็น แต่พวกท่านไม่ยอมรับคำพยานของเรา",
+      "thai": "อาเมน อาเมน เราบอกท่านว่า พวกเรากล่าวสิ่งที่เราทราบ และเป็นพยานถึงสิ่งที่เราได้เห็น แต่พวกท่านไม่ยอมรับคำพยานของพวกเรา",
       "thai_literal": "อาเมน อาเมน เราบอกท่านว่า สิ่งที่พวกเรารู้พวกเราพูด และสิ่งที่พวกเราได้เห็นพวกเราเป็นพยาน และคำพยานของพวกเราพวกท่านไม่ได้รับ",
       "thai_summary": null,
       "key_decisions": [
@@ -332,12 +332,12 @@
         },
         {
           "greek": "ὃ οἴδαμεν λαλοῦμεν καὶ ὃ ἑωράκαμεν μαρτυροῦμεν",
-          "thai": "เรากล่าวสิ่งที่เราทราบ และเราเป็นพยานถึงสิ่งที่เราได้เห็น",
-          "rationale": "Per uW figs-exclusive on 'we': Jesus uses 1pl exclusive (NOT including Nicodemus) — contrasting with Nicodemus' 'we' in v.2 (which referred to the Sanhedrin). Per uW: 'we' could mean (1) Jesus and his disciples, (2) Jesus and the other members of the Godhead. We render simply 'เรา' (royal-1sg/1pl, Thai doesn't distinguish), letting context disambiguate; the two possible referents are explained in the verse-note. The thai_literal uses 'พวกเรา' to mark the plurality more explicitly. λαλοῦμεν = 'we speak'; μαρτυροῦμεν = 'we testify' (KEY-TERM LOCK: μαρτυρέω → เป็นพยาน, established JHN 1:7 etc.). The doubled-construction (parallelism: speak-what-know / testify-what-seen) is preserved."
+          "thai": "พวกเรากล่าวสิ่งที่เราทราบ และเป็นพยานถึงสิ่งที่เราได้เห็น",
+          "rationale": "พวกเรา marks plural speech and testimony after singular เราบอกท่าน. Those included with Jesus remain unspecified."
         },
         {
           "greek": "τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε",
-          "thai": "พวกท่านไม่ยอมรับคำพยานของเรา",
+          "thai": "พวกท่านไม่ยอมรับคำพยานของพวกเรา",
           "rationale": "Jesus opens with λέγω σοι, singular “I tell you.” The middle of the sentence uses plural verbs and ἡμῶν, “our.” λαμβάνετε is second-person plural, rendered พวกท่าน, with the number carried by the verb ending. The people included with the speaker and the wider group addressed remain unnamed."
         }
       ],
@@ -691,7 +691,7 @@
     "greek": "ἦν δὲ καὶ ὁ Ἰωάννης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ,ὅτι ὕδατα πολλὰ ἦν ἐκεῖ,καὶ παρεγίνοντο καὶ ἐβαπτίζοντο·",
     "bsb_english": "Now John was also baptizing at Aenon near Salim, because the water was plentiful there, and people kept coming to be baptized.",
     "translation": {
-      "thai": "ส่วนยอห์นก็กำลังให้บัพติศมาที่หมู่บ้านอายโนนใกล้เมืองสาเลม เพราะที่นั่นมีน้ำมาก และผู้คนพากันมาให้รับบัพติศมา",
+      "thai": "ส่วนยอห์นก็กำลังให้บัพติศมาที่หมู่บ้านอายโนนใกล้เมืองสาเลม เพราะที่นั่นมีน้ำมาก และผู้คนพากันมารับบัพติศมา",
       "thai_literal": "และยอห์นก็เป็นผู้ให้บัพติศมาอยู่ในอายโนนใกล้สาเลม เพราะที่นั่นมีน้ำมาก และผู้คนได้มาและได้รับบัพติศมา",
       "thai_summary": null,
       "key_decisions": [
@@ -712,8 +712,8 @@
         },
         {
           "greek": "παρεγίνοντο καὶ ἐβαπτίζοντο",
-          "thai": "ผู้คนพากันมาให้รับบัพติศมา",
-          "rationale": "Per uW figs-activepassive: imperfect passive ἐβαπτίζοντο = 'were-being-baptized' — an active paraphrase can name the baptizer ('he/John was baptizing them'). Thai 'พากันมาให้รับบัพติศมา' (came-and-were-baptized) preserves the iterative-imperfect ('kept coming to be baptized'). 'พากัน' (in-groups/together) reflects the παρεγίνοντο durative-arrival sense."
+          "thai": "ผู้คนพากันมารับบัพติศมา",
+          "rationale": "Per uW figs-activepassive: imperfect passive ἐβαπτίζοντο = 'were-being-baptized' — an active paraphrase can name the baptizer ('he/John was baptizing them'). Thai 'พากันมารับบัพติศมา' (came-and-were-baptized) preserves the iterative-imperfect ('kept coming to be baptized'). 'พากัน' (in-groups/together) reflects the παρεγίνοντο durative-arrival sense."
         }
       ],
       "notes": "TWO HAPAX PROPER NOUNS: Αἰνών (Aramaic 'springs') and Σαλείμ. The exact location is debated; most likely candidates: (1) about 8 miles south of Beth-Shean in the Beth-Shean / Wadi Fara region (per Eusebius's Onomasticon); (2) somewhere in northern Samaria. Both candidates have abundant springs. ABUNDANT WATER: explains the practical baptism-logistics — full-immersion required deep enough water; the desert-near-Jordan was well-suited. Note the natural-historical detail — characteristic of John's eyewitness-style testimony (cf. 19:35). PROPER-NOUN LOCKS: Αἰνών → อายโนน; Σαλείμ → สาเลม (first occurrence in our corpus)."
@@ -776,8 +776,8 @@
     "greek": "καὶ ἦλθον πρὸς τὸν Ἰωάννην καὶ εἶπαν αὐτῷ·Ῥαββί,ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου,ᾧ σὺ μεμαρτύρηκας,ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν.",
     "bsb_english": "So John’s disciples came to him and said, “Look, Rabbi, the One who was with you beyond the Jordan, the One you testified about—He is baptizing, and everyone is going to Him.”",
     "translation": {
-      "thai": "ศิษย์ของยอห์นมาหาท่านและกล่าวกับท่านว่า “รับบี ผู้ที่อยู่กับท่านที่ฟากตะวันออกของแม่น้ำจอร์แดน ผู้ที่ท่านได้เป็นพยานถึง ดูเถิด ท่านนั้นกำลังให้บัพติศมา และทุกคนกำลังไปหาท่าน”",
-      "thai_literal": "และพวกเขาได้มาหายอห์นและกล่าวกับท่านว่า “รับบี ผู้ที่อยู่กับท่านฝั่งโพ้นแม่น้ำจอร์แดน ผู้ที่ท่านได้เป็นพยานถึงนั้น ดูเถิด ท่านผู้นี้กำลังให้บัพติศมา และคนทั้งหมดกำลังมายังท่าน”",
+      "thai": "ศิษย์ของยอห์นมาหาท่านและกล่าวกับท่านว่า “รับบี ผู้ที่อยู่กับท่านที่ฟากตะวันออกของแม่น้ำจอร์แดน ผู้ที่ท่านได้เป็นพยานถึง ดูเถิด ท่านนั้นกำลังให้บัพติศมา และทุกคนกำลังไปหาท่านผู้นั้น”",
+      "thai_literal": "และพวกเขาได้มาหายอห์นและกล่าวกับท่านว่า “รับบี ผู้ที่อยู่กับท่านฝั่งโพ้นแม่น้ำจอร์แดน ผู้ที่ท่านได้เป็นพยานถึงนั้น ดูเถิด ท่านผู้นี้กำลังให้บัพติศมา และคนทั้งหมดกำลังมายังท่านผู้นั้น”",
       "thai_summary": null,
       "key_decisions": [
         {
@@ -802,7 +802,7 @@
         },
         {
           "greek": "ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν",
-          "thai": "ดูเถิด ท่านนั้นกำลังให้บัพติศมา และทุกคนกำลังไปหาท่าน",
+          "thai": "ดูเถิด ท่านนั้นกำลังให้บัพติศมา และทุกคนกำลังไปหาท่านผู้นั้น",
           "rationale": "Per uW figs-metaphor on ἴδε: 'behold' = call attention. Thai 'ดูเถิด' is the standard biblical-register Thai for ἰδού/ἴδε attention-call. Per uW figs-hyperbole on πάντες ('all'): generalizing-exaggeration for emphasis ('it seems like everyone'). We render plain 'ทุกคน' (everyone) — Thai readers register the rhetorical-flourish from context. The disciples' tone is competitive-anxious — implicitly they fear John's ministry is being eclipsed."
         }
       ],

@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: When the woman saw that the tree was suitable for food, pleasing to the eyes, and desirable for becoming wise, she took its fruit and ate. She also gave some to her husband who was with her, and he ate.
   - BSB:  When the woman saw that the tree was good for food and pleasing to the eyes, and that it was desirable for obtaining wisdom, she took the fruit and ate it. She also gave some to her husband who was with her, and he ate it.
 - **Genesis 3:14** (sim=0.27)
-  - Thai: องค์พระผู้เป็นเจ้าพระเจ้าตรัสกับงูว่า “เพราะเจ้าทำสิ่งนี้ เจ้าจะถูกสาปแช่งมากกว่าสัตว์ใช้งานและสัตว์ป่าทั้งหลาย เจ้าจะเลื้อยไปด้วยท้องของเจ้าและกินผงคลีตลอดชีวิตของเจ้า
+  - Thai: องค์พระผู้เป็นเจ้าพระเจ้าตรัสกับงูว่า “เพราะเจ้าทำสิ่งนี้ เจ้าจะถูกสาปแช่งมากกว่าสัตว์เลี้ยงและสัตว์ป่าทั้งหลาย เจ้าจะเลื้อยไปด้วยท้องของเจ้าและกินผงคลีตลอดชีวิตของเจ้า
   - Back: The LORD God said to the serpent, "Because you have done this, you are cursed more than all the livestock and wild animals. You will crawl on your belly and eat dust all the days of your life.
   - BSB:  So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life.
 - **Genesis 3:17** (sim=0.06)

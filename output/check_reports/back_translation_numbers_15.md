@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **NUM 15:21** (sim=0.30)
-  - Thai: ในเชื้อสายของพวกเจ้า พวกเจ้าจะให้ของถวายแก่องค์พระผู้เป็นเจ้าจากผลแรกของแป้งของพวกเจ้า
+  - Thai: ตลอดทุกชั่วรุ่นของพวกเจ้า พวกเจ้าจะให้ของถวายแก่องค์พระผู้เป็นเจ้าจากผลแรกของแป้งของพวกเจ้า
   - Back: From the first of your dough you shall give to the LORD a contribution throughout your generations.
   - BSB:  Throughout your generations, you are to give the LORD an offering from the first of your dough.
 - **NUM 15:24** (sim=0.13)
@@ -23,7 +23,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The native among the sons of Israel and the foreigner who dwells in their midst — one law shall be for you, for the one who acts unintentionally.
   - BSB:  You shall have the same law for the one who acts in error, whether he is a native-born Israelite or a foreigner residing among you.
 - **NUM 15:39** (sim=0.04)
-  - Thai: พู่ห้อยนี้จะเป็นพู่สำหรับพวกเจ้าให้มองและระลึกถึงพระบัญชาทั้งหมดขององค์พระผู้เป็นเจ้า เพื่อพวกเจ้าจะปฏิบัติตาม และจะไม่ทำตนเป็นหญิงชั่วโดยการตามใจตนเองและตามตาของตน ซึ่งพวกเจ้ามักเลื่อนตามไป
+  - Thai: พู่ห้อยนี้จะเป็นพู่สำหรับพวกเจ้าให้มองและระลึกถึงพระบัญชาทั้งหมดขององค์พระผู้เป็นเจ้า เพื่อพวกเจ้าจะปฏิบัติตาม และไม่หลงไปตามใจและสายตาของตนอย่างที่พวกเจ้าเคยทำด้วยความไม่สัตย์ซื่อ
   - Back: And it shall be to you as tassels; and you shall look at it and remember all the commandments of the LORD, and you shall do them, and you shall not follow after your heart and after your eyes, after which you go astray (prostitute yourselves).
   - BSB:  These will serve as tassels for you to look at, so that you may remember all the commandments of the LORD, that you may obey them and not prostitute yourselves by following your own heart and your own eyes.
 

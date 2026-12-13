@@ -41,14 +41,14 @@
     "greek": "ὁ δὲ ἀρχιερεὺς Ἁνανίας ἐπέταξεν τοῖς παρεστῶσιν αὐτῷ τύπτειν αὐτοῦ τὸ στόμα.",
     "bsb_english": "At this, the high priest Ananias ordered those standing near Paul to strike him on the mouth.",
     "translation": {
-      "thai": "หัวหน้าปุโรหิตอานาเนียจึงสั่งคนที่ยืนอยู่ใกล้เปาโลให้ตบปากท่าน",
-      "thai_literal": "แต่หัวหน้าปุโรหิตอานาเนียได้สั่งคนเหล่านั้นที่ยืนอยู่กับเขาให้ตีปากของเขา",
+      "thai": "มหาปุโรหิตอานาเนียจึงสั่งคนที่ยืนอยู่ใกล้เปาโลให้ตบปากท่าน",
+      "thai_literal": "แต่มหาปุโรหิตอานาเนียได้สั่งคนเหล่านั้นที่ยืนอยู่กับเขาให้ตีปากของเขา",
       "thai_summary": "อานาเนียสั่งให้คนใกล้เปาโลตบปากท่าน โยเซฟุสบันทึกว่าคนรับใช้ของอานาเนียใช้กำลังยึดส่วนสิบที่เป็นของพวกปุโรหิต และเล่าไว้ในอีกตอนหนึ่งว่าอานาเนียถูกฆ่าระหว่างการกบฏ",
       "key_decisions": [
         {
           "greek": "ὁ ἀρχιερεὺς Ἁνανίας",
-          "thai": "หัวหน้าปุโรหิตอานาเนีย",
-          "rationale": "ἀρχιερεύς → หัวหน้าปุโรหิต established corpus-lock (ACT 4:6, 5:17, 5:24, 5:27, 7:1, 9:1, 14, 21, 22:30 etc.). Ἁνανίας → อานาเนีย — same Thai transliteration as ACT 5:1 (Ananias-of-Sapphira) and ACT 9:10 (Ananias-of-Damascus); three different men, single Thai form per established convention. Per uW translate-names. Historical: Ananias-ben-Nedebaeus, NT-only here + 24:1 (also high-priest scene)."
+          "thai": "มหาปุโรหิตอานาเนีย",
+          "rationale": "Ananias is the high priest here and in 24:1. He is distinct from Ananias in chapters 5 and 9."
         },
         {
           "greek": "τύπτειν αὐτοῦ τὸ στόμα",
@@ -96,13 +96,13 @@
     "greek": "οἱ δὲ παρεστῶτες εἶπαν·Τὸν ἀρχιερέα τοῦ θεοῦ λοιδορεῖς;",
     "bsb_english": "But those standing nearby said, “How dare you insult the high priest of God!”",
     "translation": {
-      "thai": "คนที่ยืนอยู่ใกล้กล่าวว่า “เจ้ากล้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?”",
-      "thai_literal": "และคนเหล่านั้นที่ยืนอยู่กล่าวว่า เจ้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?",
+      "thai": "คนที่ยืนอยู่ใกล้กล่าวว่า “เจ้ากล้าด่ามหาปุโรหิตของพระเจ้าหรือ?”",
+      "thai_literal": "และคนเหล่านั้นที่ยืนอยู่กล่าวว่า เจ้าด่ามหาปุโรหิตของพระเจ้าหรือ?",
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "Τὸν ἀρχιερέα τοῦ θεοῦ λοιδορεῖς",
-          "thai": "เจ้ากล้าด่าหัวหน้าปุโรหิตของพระเจ้าหรือ?",
+          "thai": "เจ้ากล้าด่ามหาปุโรหิตของพระเจ้าหรือ?",
           "rationale": "Per uW figs-rquestion: question-form-as-rebuke. λοιδορέω 'revile / insult / abuse-with-words' (NT 4x: JHN 9:28, ACT 23:4, 1 COR 4:12, 1 PE 2:23). Thai 'ด่า' (insult / verbally-abuse) naturalizes the strong reproach. Adding 'กล้า' (dare) intensifies the rebuke-form per uW recommendation. Pronoun shift: bystanders use 'เจ้า' (lower-register) for Paul — he is the accused-prisoner, addressed-down by free-citizens defending the high-priest."
         }
       ],
@@ -116,13 +116,13 @@
     "greek": "ἔφη τε ὁ Παῦλος·Οὐκ ᾔδειν,ἀδελφοί,ὅτι ἐστὶν ἀρχιερεύς·γέγραπται γὰρ ὅτι Ἄρχοντα τοῦ λαοῦ σου οὐκ ἐρεῖς κακῶς.",
     "bsb_english": "“Brothers,” Paul replied, “I was not aware that he was the high priest, for it is written: ‘Do not speak evil about the ruler of your people.’”",
     "translation": {
-      "thai": "เปาโลจึงกล่าวว่า “พี่น้องทั้งหลาย ข้าพเจ้าไม่ทราบว่าท่านเป็นหัวหน้าปุโรหิต เพราะมีคำเขียนไว้ว่า ‘เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า’”",
-      "thai_literal": "และเปาโลกล่าวว่า ข้าพเจ้าไม่รู้ พี่น้องทั้งหลาย ว่าเขาเป็นหัวหน้าปุโรหิต เพราะถูกเขียนไว้ว่า ผู้ปกครองของชนชาติของเจ้า เจ้าจะไม่กล่าวร้ายต่อ",
-      "thai_summary": "คำตอบของเปาโลถูกตีความได้หลายวิธี — (1) เปาโลไม่รู้จริงๆ ว่าเป็นหัวหน้าปุโรหิต อาจเพราะอานาเนียไม่ได้สวมเสื้อคลุมที่บ่งบอกตำแหน่ง หรือเพราะสายตาของเปาโลไม่ดี (กท. 4:15; 6:11) หรือเพราะการประชุมไม่ใช่การประชุมเป็นทางการของสภา (2) เปาโลพูดเหน็บแนม คือ “ข้าพเจ้าไม่ทราบว่าผู้กระทำเช่นนี้จะเป็นหัวหน้าปุโรหิตจริงๆ” (3) เปาโลพูดในความหมายว่าอานาเนียที่เคยถูกถอดถอน (เพราะมีปัญหากับโรม) ไม่ใช่หัวหน้าปุโรหิตที่ชอบธรรมในสายตาของเปาโล แต่เปาโลก็ยังอ้างพระคัมภีร์ — อพยพ 22:27 “เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า” — และยอมรับว่าตนผิดต่อพระบัญญัติ คำว่า “พี่น้อง” (ἀδελφοί) แสดงว่าเปาโลถอยจากคำหยาบ ใช้ภาษาที่ปรองดองกับสภาอีกครั้ง",
+      "thai": "เปาโลจึงกล่าวว่า “พี่น้องทั้งหลาย ข้าพเจ้าไม่ทราบว่าท่านเป็นมหาปุโรหิต เพราะมีคำเขียนไว้ว่า ‘เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า’”",
+      "thai_literal": "และเปาโลกล่าวว่า ข้าพเจ้าไม่รู้ พี่น้องทั้งหลาย ว่าเขาเป็นมหาปุโรหิต เพราะถูกเขียนไว้ว่า ผู้ปกครองของชนชาติของเจ้า เจ้าจะไม่กล่าวร้ายต่อ",
+      "thai_summary": "คำตอบของเปาโลถูกตีความได้หลายวิธี — (1) เปาโลไม่รู้จริงๆ ว่าเป็นมหาปุโรหิต อาจเพราะอานาเนียไม่ได้สวมเสื้อคลุมที่บ่งบอกตำแหน่ง หรือเพราะสายตาของเปาโลไม่ดี (กท. 4:15; 6:11) หรือเพราะการประชุมไม่ใช่การประชุมเป็นทางการของสภา (2) เปาโลพูดเหน็บแนม คือ “ข้าพเจ้าไม่ทราบว่าผู้กระทำเช่นนี้จะเป็นมหาปุโรหิตจริงๆ” (3) เปาโลพูดในความหมายว่าอานาเนียที่เคยถูกถอดถอน (เพราะมีปัญหากับโรม) ไม่ใช่มหาปุโรหิตที่ชอบธรรมในสายตาของเปาโล แต่เปาโลก็ยังอ้างพระคัมภีร์ — อพยพ 22:27 “เจ้าอย่ากล่าวร้ายต่อผู้ปกครองของชนชาติของเจ้า” — และยอมรับว่าตนผิดต่อพระบัญญัติ คำว่า “พี่น้อง” (ἀδελφοί) แสดงว่าเปาโลถอยจากคำหยาบ ใช้ภาษาที่ปรองดองกับสภาอีกครั้ง",
       "key_decisions": [
         {
           "greek": "Οὐκ ᾔδειν, ἀδελφοί, ὅτι ἐστὶν ἀρχιερεύς",
-          "thai": "ข้าพเจ้าไม่ทราบว่าท่านเป็นหัวหน้าปุโรหิต",
+          "thai": "ข้าพเจ้าไม่ทราบว่าท่านเป็นมหาปุโรหิต",
           "rationale": "Plpf. ᾔδειν 'I-had-not-known/realized' (used as imperfect of οἶδα). The aspect is past-state: 'I-was-not-aware-at-the-moment-I-spoke.' Thai 'ไม่ทราบ' (didn't-know) preserves the unknowing-state. Multiple-interpretations possible (literal-ignorance vs. sarcasm vs. legal-recognition denial); the Thai-rendering preserves all of them by remaining literal. Per uW figs-metaphor: ἀδελφοί here = 'fellow-Israelites/Jews' — Paul softens the address to 'พี่น้อง' (brothers, no ท่าน-honorific) acknowledging his outburst-error and rejoining the discourse-community."
         },
         {
@@ -147,8 +147,8 @@
       "key_decisions": [
         {
           "greek": "τὸ ἓν μέρος ἐστὶν Σαδδουκαίων τὸ δὲ ἕτερον Φαρισαίων",
-          "thai": "ฝ่ายหนึ่งในสภาเป็นพวกสะดูสีและอีกฝ่ายเป็นพวกฟารισี",
-          "rationale": "Per uW figs-ellipsis: τὸ ἓν μέρος 'the-one-part' — Luke leaves implicit 'of the council.' Thai 'ฝ่ายหนึ่งในสภา' (one-side-in-the-council) supplies the implicit reference. μέρος 'part/section/faction' here = sectarian-grouping. Σαδδουκαῖοι → พวกสะดูσี corpus-locked (MAT 3:7, 16:1-12, 22:23-34; MRK 12:18; LUK 20:27; ACT 4:1, 5:17 etc.). Φαρισαῖοι → พวกฟาริσี corpus-locked (gospels passim; ACT 5:34 Gamaliel, 15:5)."
+          "thai": "ฝ่ายหนึ่งในสภาเป็นพวกสะดูสีและอีกฝ่ายเป็นพวกฟาริสี",
+          "rationale": "Per uW figs-ellipsis: τὸ ἓν μέρος 'the-one-part' — Luke leaves implicit 'of the council.' Thai 'ฝ่ายหนึ่งในสภา' (one-side-in-the-council) supplies the implicit reference. μέρος 'part/section/faction' here = sectarian-grouping. Σαδδουκαῖοι → พวกสะดูสี corpus-locked (MAT 3:7, 16:1-12, 22:23-34; MRK 12:18; LUK 20:27; ACT 4:1, 5:17 etc.). Φαρισαῖοι → พวกฟาริสี corpus-locked (gospels passim; ACT 5:34 Gamaliel, 15:5)."
         },
         {
           "greek": "ἔκραζεν ἐν τῷ συνεδρίῳ",
@@ -157,8 +157,8 @@
         },
         {
           "greek": "ἐγὼ Φαρισαῖός εἰμι, υἱὸς Φαρισαίων",
-          "thai": "ข้าพเจ้าเป็นพวกฟาริσี เป็นบุตรของพวกฟาริσี",
-          "rationale": "Per uW figs-metaphor: υἱὸς Φαρισαίων 'son-of-Pharisees' — both literal (his father was Pharisee) AND metaphorical 'descended-from-line-of-Pharisees / disciple-in-Pharisaic-tradition.' Thai 'บุตรของพวกฟาริσี' preserves both readings. Repetition of Φαρισαῖος-stem (3x in two clauses) — Paul claims-the-identity-emphatically. Pres.-tense εἰμι 'I-am' — Paul present-tense Pharisee, not 'was-once'; theological coherence: a believer-in-Christ can-still-be-Pharisee (cf. ACT 15:5, PHP 3:5)."
+          "thai": "ข้าพเจ้าเป็นพวกฟาริสี เป็นบุตรของพวกฟาริสี",
+          "rationale": "Per uW figs-metaphor: υἱὸς Φαρισαίων 'son-of-Pharisees' — both literal (his father was Pharisee) AND metaphorical 'descended-from-line-of-Pharisees / disciple-in-Pharisaic-tradition.' Thai 'บุตรของพวกฟาริสี' preserves both readings. Repetition of Φαρισαῖος-stem (3x in two clauses) — Paul claims-the-identity-emphatically. Pres.-tense εἰμι 'I-am' — Paul present-tense Pharisee, not 'was-once'; theological coherence: a believer-in-Christ can-still-be-Pharisee (cf. ACT 15:5, PHP 3:5)."
         },
         {
           "greek": "περὶ ἐλπίδος καὶ ἀναστάσεως νεκρῶν ἐγὼ κρίνομαι",
@@ -187,7 +187,7 @@
         },
         {
           "greek": "ἐγένετο στάσις τῶν Φαρισαίων καὶ Σαδδουκαίων",
-          "thai": "ก็เกิดการโต้แย้งกันระหว่างพวกฟารισีและพวกสะดูσี",
+          "thai": "ก็เกิดการโต้แย้งกันระหว่างพวกฟาริสีและพวกสะดูสี",
           "rationale": "στάσις 'dispute / dissension / standing-against' (NT 9x; ACT 5x) — here factional-dispute. Thai 'การโต้แย้งกัน' (mutual-arguing/disputing) preserves the sectarian-clash sense. Note: στάσις at ACT 23:10 (next verse) intensifies to 'violent-quarrel' — same lemma, slightly-different intensity in immediate context."
         },
         {
@@ -206,8 +206,8 @@
     "greek": "Σαδδουκαῖοι μὲν γὰρ λέγουσιν μὴ εἶναι ἀνάστασιν μήτε ἄγγελον μήτε πνεῦμα,Φαρισαῖοι δὲ ὁμολογοῦσιν τὰ ἀμφότερα.",
     "bsb_english": "For the Sadducees say that there is neither a resurrection nor angels nor spirits, but the Pharisees acknowledge them all.",
     "translation": {
-      "thai": "เพราะพวกสะดูสีกล่าวว่าไม่มีการเป็นขึ้นจากความตาย ไม่มีทูตสวรรค์ และไม่มีวิญญาณ แต่พวกฟาริสียอมรับทั้งสองอย่างนี้",
-      "thai_literal": "เพราะพวกสะดูสีกล่าวว่าไม่มีการเป็นขึ้น ไม่มีทูตสวรรค์ และไม่มีวิญญาณ แต่พวกฟาริสียอมรับทั้งสองอย่าง",
+      "thai": "เพราะพวกสะดูสีกล่าวว่าไม่มีการเป็นขึ้นจากความตาย และไม่มีทั้งทูตสวรรค์และวิญญาณ แต่พวกฟาริสียอมรับทั้งสองอย่างนี้",
+      "thai_literal": "เพราะพวกสะดูสีกล่าวว่าไม่มีการเป็นขึ้น และไม่มีทั้งทูตสวรรค์และวิญญาณ แต่พวกฟาริสียอมรับทั้งสองอย่าง",
       "thai_summary": "ลูกาแทรกข้อมูลเบื้องหลังเพื่อให้ผู้อ่านเข้าใจว่าทำไมการประกาศของเปาโลในข้อ 6 จึงทำให้สภาแตกแยกทันที พวกสะดูสีปฏิเสธสามสิ่งคือ (1) การเป็นขึ้นจากความตาย (2) ทูตสวรรค์ (3) วิญญาณ — เพราะพวกเขายอมรับเฉพาะคัมภีร์โทราห์ของโมเสสเป็นอำนาจสูงสุด และไม่เห็นว่าโทราห์สอนเรื่องเหล่านี้อย่างชัดเจน คำว่า “ทั้งสองอย่าง” (τὰ ἀμφότερα — ตามตัวอักษร “ทั้งสอง”) เป็นปริศนาทางการตีความ — มีสามสิ่งที่ปฏิเสธ แต่ลูกาใช้คำว่า “ทั้งสอง” ทางหนึ่งคือลูกาจัดกลุ่ม “ทูตสวรรค์ + วิญญาณ” เป็นกลุ่มเดียว (สิ่งเหนือธรรมชาติที่ไม่ใช่พระเจ้า) แล้ว “การเป็นขึ้น” เป็นอีกกลุ่ม อีกทางหนึ่งคือ ἀμφότερα ในกรีกพันธสัญญาใหม่อาจหมายถึง “ทั้งหมด” (ทั้งสามสิ่ง) ไม่จำกัดที่สอง",
       "key_decisions": [
         {
@@ -217,13 +217,13 @@
         },
         {
           "greek": "μὴ εἶναι ἀνάστασιν μήτε ἄγγελον μήτε πνεῦμα",
-          "thai": "ไม่มีการเป็นขึ้นจากความตาย ไม่มีทูตสวรรค์ และไม่มีวิญญาณ",
-          "rationale": "Per uW figs-ellipsis: μή ... μήτε ... μήτε threefold-negation. Thai 'ไม่มี ... ไม่มี ... ไม่มี' (no ... no ... no) supplies the ellipsis-completion per uW recommendation. ἀνάστασις → การเป็นขึ้นจากความตาย corpus-locked (cf. v.6 note + RULES locked formula). ἄγγελος → ทูตสวรรค์ corpus-locked. πνεῦμα → วิญญาณ here = 'disembodied-spirit' (vs. πνεῦμα ἅγιον = พระวิญญาณบริสุทธิ์). Thai 'วิญญาณ' standard for non-divine/general-spirit reference."
+          "thai": "ไม่มีการเป็นขึ้นจากความตาย และไม่มีทั้งทูตสวรรค์และวิญญาณ",
+          "rationale": "The coordinated negative groups angel and spirit together as in v.9, alongside denial of resurrection."
         },
         {
           "greek": "Φαρισαῖοι δὲ ὁμολογοῦσιν τὰ ἀμφότερα",
-          "thai": "แต่พวกฟารισียอมรับทั้งสองอย่างนี้",
-          "rationale": "Per uW figs-explicit: τὰ ἀμφότερα 'the-both-things' — two-classical-readings: (a) Luke groups 'angels + spirits' as one supernatural-being-category and pairs it with 'resurrection' as the second category (most-common scholarly-reading per BDAG ἀμφότεροι §2 + Bruce + Witherington); (b) ἀμφότερα in Koine = 'all' (Hellenistic-extension of the dual-form to plurals; cf. ACT 19:16 ἀμφοτέρων = 'all-seven-sons'). Thai 'ทั้งสองอย่างนี้' (these-two-things) follows reading (a) which is mainstream-critical-text consensus. Reviewer-question for pending-decisions: should the Thai resolve the ambiguity? — preserved here as 'ทั้งสองอย่าง' which Thai readers may parse as 'all-the-things-mentioned' naturally. ὁμολογέω 'confess / acknowledge' → ยอมรับ standard Thai (acknowledge-as-true)."
+          "thai": "แต่พวกฟาริสียอมรับทั้งสองอย่างนี้",
+          "rationale": "ทั้งสองอย่างนี้ preserves both. The second topic includes angels and spirits. Compare the alternative possibilities raised in v.9."
         }
       ],
       "notes": "**Background note** (Lukan writing-background convention): Luke pauses narrative to explain Sadducee/Pharisee theological-distinction so non-Jewish readers (Theophilus) follow the dynamic. Sadducees' 3-fold-denial: (a) bodily resurrection, (b) angels, (c) human-spirits-surviving-death. Pharisees affirmed all three. **Interpretive crux**: τὰ ἀμφότερα (lit. 'the-two-things') vs. three-things-mentioned. Standard scholarly resolution: Luke groups 'angel + spirit' as one supernatural-being-category. Per uW figs-explicit recommendation. **Reviewer question** (added to ~/Desktop/eremos-translation-pending-decisions.md as Tier B-theological): preserve grouping-ambiguity vs. explicate? The SBL collation records differences in the connecting particles μέν and μήτε."
@@ -247,8 +247,8 @@
         },
         {
           "greek": "ἀναστάντες τινὲς τῶν γραμματέων τοῦ μέρους τῶν Φαρισαίων",
-          "thai": "พวกธรรมาจารย์บางคนจากฝ่ายฟาริσี ... ลุกขึ้น",
-          "rationale": "Per uW translate-symaction: ἀναστάντες aor. ptcp. 'having-stood-up' — symbolic-action signaling 'have-something-important-to-say' (Jewish-rabbinic-convention). Thai 'ลุกขึ้น' preserves the physical-and-symbolic standing. γραμματεύς → ธรรมาจารย์ corpus-locked (MAT 2:4, 7:29; MRK 1:22; LUK 5:21; ACT 4:5 etc.). μέρος here = 'party / faction' (different sense from v.6 'side-of-the-council'); 'ฝ่าย' (faction/side) standard. Φαρισαῖοι → ฟาริσี."
+          "thai": "พวกธรรมาจารย์บางคนจากฝ่ายฟาริสี ... ลุกขึ้น",
+          "rationale": "Per uW translate-symaction: ἀναστάντες aor. ptcp. 'having-stood-up' — symbolic-action signaling 'have-something-important-to-say' (Jewish-rabbinic-convention). Thai 'ลุกขึ้น' preserves the physical-and-symbolic standing. γραμματεύς → ธรรมาจารย์ corpus-locked (MAT 2:4, 7:29; MRK 1:22; LUK 5:21; ACT 4:5 etc.). μέρος here = 'party / faction' (different sense from v.6 'side-of-the-council'); 'ฝ่าย' (faction/side) standard. Φαρισαῖοι → ฟาริสี."
         },
         {
           "greek": "διεμάχοντο",
@@ -311,14 +311,14 @@
     "greek": "Τῇ δὲ ἐπιούσῃ νυκτὶ ἐπιστὰς αὐτῷ ὁ κύριος εἶπεν·Θάρσει,ὡς γὰρ διεμαρτύρω τὰ περὶ ἐμοῦ εἰς Ἰερουσαλὴμ οὕτω σε δεῖ καὶ εἰς Ῥώμην μαρτυρῆσαι.",
     "bsb_english": "The following night the Lord stood near Paul and said, “Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome.”",
     "translation": {
-      "thai": "ในคืนวันรุ่งขึ้น องค์พระผู้เป็นเจ้าทรงประทับอยู่ใกล้เปาโลและตรัสว่า “จงกล้าหาญเถิด เพราะเจ้าได้เป็นพยานเรื่องราวของเราในกรุงเยรูซาเล็มอย่างไร เจ้าก็จะต้องเป็นพยานในกรุงโรมอย่างนั้น”",
+      "thai": "ในคืนถัดมา องค์พระผู้เป็นเจ้าทรงประทับอยู่ใกล้เปาโลและตรัสว่า “จงกล้าหาญเถิด เพราะเจ้าได้เป็นพยานเรื่องราวของเราในกรุงเยรูซาเล็มอย่างไร เจ้าก็จะต้องเป็นพยานในกรุงโรมอย่างนั้น”",
       "thai_literal": "และในคืนที่ตามมา องค์พระผู้เป็นเจ้าทรงยืนอยู่ใกล้เขาและตรัสว่า จงกล้าหาญ เพราะเจ้าได้เป็นพยานเกี่ยวกับเราในกรุงเยรูซาเล็มฉันใด ก็จำเป็นที่เจ้าต้องเป็นพยานในกรุงโรมฉันนั้น",
       "thai_summary": "องค์พระผู้เป็นเจ้าทรงให้กำลังใจเปาโลว่า ท่านจะต้องเป็นพยานที่กรุงโรมเช่นเดียวกับที่ได้เป็นพยานในกรุงเยรูซาเล็ม ก่อนหน้านี้เปาโลเล่าว่าองค์พระผู้เป็นเจ้าตรัสกับท่านในพระวิหาร (22:17–21) ส่วนผู้ที่มากล่าวกับเปาโลบนเรือในภายหลังคือทูตสวรรค์ของพระเจ้า (27:23–24)",
       "key_decisions": [
         {
           "greek": "Τῇ δὲ ἐπιούσῃ νυκτὶ",
-          "thai": "ในคืนวันรุ่งขึ้น",
-          "rationale": "ἐπιοῦσα νύξ = 'the-following-night', i.e. the night that followed Paul's hearing before the Sanhedrin. Thai 'ในคืนวันรุ่งขึ้น' (in-the-night-of-the-following-day) preserves the time-frame. ἐπιούσῃ pres. ptcp. of ἔπειμι 'come-upon/follow' — Lukan-favorite for 'the-next-day/night.'"
+          "thai": "ในคืนถัดมา",
+          "rationale": "ในคืนถัดมา places the appearance on the night following the hearing."
         },
         {
           "greek": "ἐπιστὰς αὐτῷ ὁ κύριος εἶπεν",
@@ -478,7 +478,7 @@
     "translation": {
       "thai": "แต่หลานชายของเปาโลซึ่งเป็นบุตรของพี่สาวหรือน้องสาวของท่านได้ยินเรื่องการซุ่มโจมตี ก็มาเข้าไปในค่ายทหารและบอกเปาโล",
       "thai_literal": "และบุตรของน้องสาวเปาโลได้ยินเรื่องการซุ่มโจมตี เข้ามาและเข้าไปในค่ายทหาร และรายงานแก่เปาโล",
-      "thai_summary": "นี่เป็นเพียงครั้งเดียวที่กิจการกล่าวถึงครอบครัวของเปาโล — ท่านมีน้องสาว (หรือพี่สาว) อยู่ในกรุงเยรูซาเล็ม และมีหลานชายเพียงพอที่จะเข้าไปในป้อมโรมัน วิธีที่หลานชายได้ยินเรื่องการสมคบคิดนั้นไม่ระบุ — อาจเป็นเพราะครอบครัวของเปาโลมีความสัมพันธ์กับชนชั้นนำของชาวยิว (เปาโลเองศึกษากับกามาลีเอลและเป็นฟาริสี) ทำให้หลานชายอาจได้ยินจากแหล่งข่าวภายในวงการของพวกฟาริσี การที่หลานชายเข้าไปในป้อมโดยไม่ถูกขัดขวางแสดงว่าเปาโลไม่ได้ถูกขัง “อย่างเข้มงวด” (in arcta custodia ตามกฎหมายโรมัน) แต่อยู่ใน “การคุ้มกัน” (libera custodia) ที่อนุญาตให้รับแขก ลูกาแสดงอย่างเงียบๆ ว่าพระเจ้าทรงรักษาเปาโลผ่านวิธีที่ไม่คาดคิด — เครือข่ายครอบครัวที่ไม่เคยถูกกล่าวถึง",
+      "thai_summary": "นี่เป็นเพียงครั้งเดียวที่กิจการกล่าวถึงครอบครัวของเปาโล — ท่านมีน้องสาว (หรือพี่สาว) อยู่ในกรุงเยรูซาเล็ม และมีหลานชายเพียงพอที่จะเข้าไปในป้อมโรมัน วิธีที่หลานชายได้ยินเรื่องการสมคบคิดนั้นไม่ระบุ — อาจเป็นเพราะครอบครัวของเปาโลมีความสัมพันธ์กับชนชั้นนำของชาวยิว (เปาโลเองศึกษากับกามาลีเอลและเป็นฟาริสี) ทำให้หลานชายอาจได้ยินจากแหล่งข่าวภายในวงการของพวกฟาริสี การที่หลานชายเข้าไปในป้อมโดยไม่ถูกขัดขวางแสดงว่าเปาโลไม่ได้ถูกขัง “อย่างเข้มงวด” (in arcta custodia ตามกฎหมายโรมัน) แต่อยู่ใน “การคุ้มกัน” (libera custodia) ที่อนุญาตให้รับแขก ลูกาแสดงอย่างเงียบๆ ว่าพระเจ้าทรงรักษาเปาโลผ่านวิธีที่ไม่คาดคิด — เครือข่ายครอบครัวที่ไม่เคยถูกกล่าวถึง",
       "key_decisions": [
         {
           "greek": "ὁ υἱὸς τῆς ἀδελφῆς Παύλου",
@@ -601,7 +601,7 @@
     "greek": "εἶπεν δὲ ὅτι Οἱ Ἰουδαῖοι συνέθεντο τοῦ ἐρωτῆσαί σε ὅπως αὔριον τὸν Παῦλον καταγάγῃς εἰς τὸ συνέδριον ὡς μέλλον τι ἀκριβέστερον πυνθάνεσθαι περὶ αὐτοῦ·",
     "bsb_english": "He answered, “The Jews have agreed to ask you to bring Paul to the Sanhedrin tomorrow on the pretext of acquiring more information about him.",
     "translation": {
-      "thai": "ชายหนุ่มกล่าวว่า “ชาวยิวบางคนได้ตกลงกันจะขอท่านนำเปาโลลงไปยังสภาแซนเฮดรินในวันพรุ่งนี้ โดยอ้างว่าจะสอบสวนเรื่องของท่านให้ละเอียดยิ่งขึ้น",
+      "thai": "ชายหนุ่มกล่าวว่า “ชาวยิวบางคนได้ตกลงกันจะขอท่านนำเปาโลลงไปยังสภาแซนเฮดรินในวันพรุ่งนี้ โดยอ้างว่าจะสอบสวนเรื่องของเปาโลให้ละเอียดยิ่งขึ้น",
       "thai_literal": "เขากล่าวว่า ชาวยิวได้ตกลงกันที่จะขอท่านให้พรุ่งนี้นำเปาโลลงไปยังสภา เสมือนกำลังจะสอบถามอะไรเกี่ยวกับเขาอย่างละเอียดยิ่งขึ้น",
       "thai_summary": null,
       "key_decisions": [
@@ -618,11 +618,11 @@
         {
           "greek": "ὅπως αὔριον τὸν Παῦλον καταγάγῃς εἰς τὸ συνέδριον",
           "thai": "นำเปาโลลงไปยังสภาแซนเฮดรินในวันพรุ่งนี้",
-          "rationale": "ὅπως + aor. subj. = purpose-clause continuing the request. αὔριον 'tomorrow' — Thai 'ในวันพรุ่งนี้' (on-the-following-day) standard. καταγάγῃς 2sg. aor. subj. of κατάγω 'bring-down' — the same down-from-the-fortress motion as v.15. συνέδριον → สภาแซนเฮดรιน."
+          "rationale": "ὅπως + aor. subj. = purpose-clause continuing the request. αὔριον 'tomorrow' — Thai 'ในวันพรุ่งนี้' (on-the-following-day) standard. καταγάγῃς 2sg. aor. subj. of κατάγω 'bring-down' — the same down-from-the-fortress motion as v.15. συνέδριον → สภาแซนเฮดริน."
         },
         {
           "greek": "ὡς μέλλον τι ἀκριβέστερον πυνθάνεσθαι περὶ αὐτοῦ",
-          "thai": "โดยอ้างว่าจะสอบสวนเรื่องของท่านให้ละเอียดยิ่งขึ้น",
+          "thai": "โดยอ้างว่าจะสอบสวนเรื่องของเปาโลให้ละเอียดยิ่งขึ้น",
           "rationale": "The Thai โดยอ้างว่า introduces the stated pretext. SBLGNT and NA28 read neuter μέλλον with the council. Westcott–Hort and Tregelles have nominative masculine μέλλων, Robinson–Pierpont accusative masculine μέλλοντα."
         }
       ],
@@ -636,7 +636,7 @@
     "greek": "σὺ οὖν μὴ πεισθῇς αὐτοῖς,ἐνεδρεύουσιν γὰρ αὐτὸν ἐξ αὐτῶν ἄνδρες πλείους τεσσεράκοντα,οἵτινες ἀνεθεμάτισαν ἑαυτοὺς μήτε φαγεῖν μήτε πιεῖν ἕως οὗ ἀνέλωσιν αὐτόν,καὶ νῦν εἰσιν ἕτοιμοι προσδεχόμενοι τὴν ἀπὸ σοῦ ἐπαγγελίαν.",
     "bsb_english": "Do not let them persuade you, because more than forty men are waiting to ambush him. They have bound themselves with an oath not to eat or drink until they have killed him; they are ready now, awaiting your consent.”",
     "translation": {
-      "thai": "ฉะนั้นอย่าให้พวกเขาชักชวนท่านได้ เพราะมีผู้ชายจากพวกเขามากกว่าสี่สิบคนกำลังซุ่มโจมตีเปาโลอยู่ พวกเขาได้สาบานเป็นคำสาปแก่ตนเองว่าจะไม่กินไม่ดื่มจนกว่าจะได้ฆ่าท่าน บัดนี้พวกเขาพร้อมแล้ว รอเพียงคำตอบรับจากท่าน”",
+      "thai": "ฉะนั้นอย่าให้พวกเขาชักชวนท่านได้ เพราะมีผู้ชายจากพวกเขามากกว่าสี่สิบคนกำลังซุ่มโจมตีเปาโลอยู่ พวกเขาได้สาบานเป็นคำสาปแก่ตนเองว่าจะไม่กินไม่ดื่มจนกว่าจะได้ฆ่าเปาโล บัดนี้พวกเขาพร้อมแล้ว รอเพียงคำตอบรับจากท่าน”",
       "thai_literal": "ฉะนั้นเจ้าจงอย่าถูกชักชวนโดยพวกเขา เพราะมีชายจากพวกเขามากกว่าสี่สิบคนกำลังซุ่มดักเขาอยู่ ผู้ที่ได้สาปตนเองว่าจะไม่กินและจะไม่ดื่มจนกว่าจะได้กำจัดเขา และบัดนี้พวกเขาพร้อมรอคำสัญญาจากท่าน",
       "thai_summary": null,
       "key_decisions": [
@@ -652,7 +652,7 @@
         },
         {
           "greek": "οἵτινες ἀνεθεμάτισαν ἑαυτοὺς μήτε φαγεῖν μήτε πιεῖν ἕως οὗ ἀνέλωσιν αὐτόν",
-          "thai": "พวกเขาได้สาบานเป็นคำสาปแก่ตนเองว่าจะไม่กินไม่ดื่มจนกว่าจะได้ฆ่าท่าน",
+          "thai": "พวกเขาได้สาบานเป็นคำสาปแก่ตนเองว่าจะไม่กินไม่ดื่มจนกว่าจะได้ฆ่าเปาโล",
           "rationale": "Same lemma-lock for ἀναθεματίζω as vv.12, 14 → 'สาบานเป็นคำสาปแก่ตนเอง.' Same μήτε φαγεῖν μήτε πιεῖν formula as v.12. ἀναιρέω → ฆ่า (here = murder of Paul, parallel to v.15 ἀνελεῖν)."
         },
         {
@@ -998,7 +998,7 @@
     "translation": {
       "thai": "ผู้ว่าราชการกล่าวว่า “ข้าพเจ้าจะรับฟังคดีของท่านเมื่อผู้กล่าวหาของท่านมาถึง” แล้วสั่งให้คุมตัวเปาโลไว้ในวังของเฮโรด คือที่ปรีทอเรียม",
       "thai_literal": "ข้าพเจ้าจะฟังเจ้าเต็มที่ เขากล่าว เมื่อผู้กล่าวหาของเจ้ามาถึง สั่งให้รักษาเขาไว้ในปรีทอเรียมของเฮโรด",
-      "thai_summary": "ปรีทοเรียมของเฮโรด (πραιτώριον τοῦ Ἡρῴδου) เป็นวังที่เฮโรดมหาราชสร้างขึ้นที่เมืองซีซารียา ต่อมาเป็นที่อยู่ของผู้ว่าราชการโรมัน — เปาโลถูกขังที่นี่เป็นเวลาประมาณสองปี (กจ. 24:27) ก่อนที่จะถูกส่งไปยังกรุงโรม คำว่า “รับฟังคดี” (διακούω HAPAX) เน้นการรับฟัง “อย่างเต็มที่จากทั้งสองฝ่าย” (διά- ‘ทั่วถึง’) — เป็นภาษาทางกฎหมายของศาลโรมันที่ผู้พิพากษาต้องฟังทั้งโจทก์และจำเลยก่อนตัดสิน วลีนี้สำเร็จในกจ. 24:1-23 ที่อานาเนียและเทอตูลลัสเดินทางมาเป็นโจทก์ บทนี้ปิดด้วยภาพของเปาโลที่ปลอดภัยภายใต้การคุ้มกันโรมัน — ตามนิมิตของพระเยซูในข้อ 11 ที่ว่าเปาโลจะ “ไปเป็นพยานในกรุงโรม” แผนของพระเจ้ากำลังดำเนินไปแม้ผ่านการสมคบคิดและกระบวนการศาล",
+      "thai_summary": "ปรีทอเรียมของเฮโรด (πραιτώριον τοῦ Ἡρῴδου) เป็นวังที่เฮโรดมหาราชสร้างขึ้นที่เมืองซีซารียา ต่อมาเป็นที่อยู่ของผู้ว่าราชการโรมัน — เปาโลถูกขังที่นี่เป็นเวลาประมาณสองปี (กจ. 24:27) ก่อนที่จะถูกส่งไปยังกรุงโรม คำว่า “รับฟังคดี” (διακούω HAPAX) เน้นการรับฟัง “อย่างเต็มที่จากทั้งสองฝ่าย” (διά- ‘ทั่วถึง’) — เป็นภาษาทางกฎหมายของศาลโรมันที่ผู้พิพากษาต้องฟังทั้งโจทก์และจำเลยก่อนตัดสิน วลีนี้สำเร็จในกจ. 24:1-23 ที่อานาเนียและเทอตูลลัสเดินทางมาเป็นโจทก์ บทนี้ปิดด้วยภาพของเปาโลที่ปลอดภัยภายใต้การคุ้มกันโรมัน — ตามนิมิตของพระเยซูในข้อ 11 ที่ว่าเปาโลจะ “ไปเป็นพยานในกรุงโรม” แผนของพระเจ้ากำลังดำเนินไปแม้ผ่านการสมคบคิดและกระบวนการศาล",
       "key_decisions": [
         {
           "greek": "Διακούσομαί σου, ἔφη, ὅταν καὶ οἱ κατήγοροί σου παραγένωνται",

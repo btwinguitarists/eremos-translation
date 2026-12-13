@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: knowing you shall know that the LORD your God will no longer drive these nations out from before you. And they shall be to you for a snare and a trap and a scourge in your sides and thorns in your eyes, until you perish from upon this good ground which the LORD your God has given you.
   - BSB:  know for sure that the LORD your God will no longer drive out these nations before you. Instead, they will become for you a snare and a trap, a scourge in your sides and thorns in your eyes, until you perish from this good land that the LORD your God has given you.
 - **JOS 23:14** (sim=0.32)
-  - Thai: บัดนี้ดูเถิด ข้ากำลังจะไปตามทางของทุกคนในแผ่นดินในวันนี้ และพวกเจ้ารู้ด้วยสุดใจและด้วยสุดวิญญาณว่าไม่มีคำสัญญาอันดีขององค์พระผู้เป็นเจ้าพระเจ้าของพวกเจ้าแม้แต่ข้อเดียวที่ตกหายไป ทุกอย่างได้สำเร็จเป็นจริงสำหรับพวกเจ้า ไม่มีแม้แต่คำเดียวที่ตกหายไป
+  - Thai: บัดนี้ดูเถิด ข้ากำลังจะไปตามทางที่มนุษย์ทั้งโลกต้องไปในวันนี้ และพวกเจ้ารู้ด้วยสุดใจและด้วยสุดวิญญาณว่าไม่มีคำสัญญาอันดีขององค์พระผู้เป็นเจ้าพระเจ้าของพวกเจ้าแม้แต่ข้อเดียวที่ตกหายไป ทุกอย่างได้สำเร็จเป็นจริงสำหรับพวกเจ้า ไม่มีแม้แต่คำเดียวที่ตกหายไป
   - Back: And behold, I am going today the way of all the earth, and you know with all your heart and with all your soul that not one word has fallen from all the good words which the LORD your God spoke concerning you; everything came to you, not one word has fallen from it.
   - BSB:  Now behold, today I am going the way of all the earth, and you know with all your heart and soul that not one of the good promises the LORD your God made to you has failed. Everything was fulfilled for you; not one promise has failed.
 - **JOS 23:15** (sim=0.17)

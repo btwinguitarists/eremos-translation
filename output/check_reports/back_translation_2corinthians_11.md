@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: For if a person comes and proclaims another Jesus whom we did not proclaim, or if you receive another spirit which you did not receive, or another gospel which you did not accept, you endure it well.
   - BSB:  For if someone comes and proclaims a Jesus other than the One we proclaimed, or if you receive a different spirit than the One you received, or a different gospel than the one you accepted, you put up with it very easily.
 - **2 Corinthians 11:9** (sim=0.34)
-  - Thai: และเมื่อข้าพเจ้าอยู่กับพวกท่านและขัดสน ข้าพเจ้าก็ไม่ได้เป็นภาระแก่ผู้ใดเลย เพราะพี่น้องที่มาจากแคว้นมาซิโดเนียได้เพิ่มเติมความขัดสนของข้าพเจ้าให้เต็ม ข้าพเจ้าได้รักษาตัวเองไม่ให้เป็นภาระแก่พวกท่านในทุกเรื่อง และจะรักษาตัวเช่นนั้นต่อไป
+  - Thai: และเมื่อข้าพเจ้าอยู่กับพวกท่านและขัดสน ข้าพเจ้าก็ไม่ได้เป็นภาระแก่ผู้ใดเลย เพราะพี่น้องที่มาจากแคว้นมาซิโดเนียได้ชดเชยส่วนที่ข้าพเจ้าขาดไป ข้าพเจ้าได้รักษาตัวเองไม่ให้เป็นภาระแก่พวกท่านในทุกเรื่อง และจะรักษาตัวเช่นนั้นต่อไป
   - Back: And when I was with you and in need, I was not a burden to anyone, for the brothers who came from Macedonia filled up my lack. I have kept myself from being a burden to you in every matter, and I will keep doing so.
   - BSB:  And when I was with you and in need, I was not a burden to anyone; for the brothers who came from Macedonia supplied my needs. I have refrained from being a burden to you in any way, and I will continue to do so.
 - **2 Corinthians 11:17** (sim=0.19)

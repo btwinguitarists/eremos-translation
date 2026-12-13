@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **2SA 7:10** (sim=0.28)
-  - Thai: และเราจะตั้งสถานที่สำหรับประชากรของเรา อิสราเอล และจะปลูกพวกเขา เพื่อพวกเขาจะอาศัยอยู่ใต้สถานที่ของตน และจะไม่ถูกรบกวนอีก และบุตรของความชั่วจะไม่ข่มเหงพวกเขาอีกเหมือนแต่ก่อน
-  - Back: And I will appoint a place for my people, for Israel, and I will plant him, and he shall dwell under it, and shall not be disturbed again; and the sons of wickedness shall not continue to oppress him as at the first,
+- **2SA 7:10** (sim=0.22)
+  - Thai: และเราจะตั้งสถานที่สำหรับประชากรของเรา อิสราเอล และจะปลูกพวกเขา เพื่อพวกเขาจะอาศัยอยู่ในที่ของตน และจะไม่ถูกรบกวนอีก และบุตรของความชั่วจะไม่ข่มเหงพวกเขาอีกเหมือนแต่ก่อน
+  - Back: I will appoint a place for my people Israel and plant them so they can dwell in their own place without further disturbance, and wicked people will no longer oppress them as before.
   - BSB:  And I will provide a place for My people Israel and will plant them so that they may dwell in a place of their own and be disturbed no more. No longer will the sons of wickedness oppress them as they did at the beginning
 - **2SA 7:17** (sim=0.27)
   - Thai: ตามทุกถ้อยคำเหล่านี้และตามนิมิตทั้งหมดนี้ นาธานพูดต่อดาวิด
@@ -23,8 +23,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And who is like your people, like Israel — a single nation in the earth — that God went to redeem for himself for a people, and to make for himself a name, and to do for you the great thing and awesome things for your land, from before your people, whom you redeemed for yourself from Egypt, nations and their gods?
   - BSB:  And who is like Your people Israel—the one nation on earth whom God went out to redeem as a people for Himself and to make a name for Himself? You performed great and awesome wonders by driving out nations and their gods from before Your people, whom You redeemed for Yourself from Egypt.
 - **2SA 7:27** (sim=0.28)
-  - Thai: เพราะพระองค์ องค์พระผู้เป็นเจ้าจอมโยธา พระเจ้าของอิสราเอล ทรงเปิดเผยต่อหูของข้ารับใช้ของพระองค์ว่า “เราจะสร้างบ้านให้แก่เจ้า” เพราะเหตุนี้ ข้ารับใช้ของพระองค์ได้พบใจของเขาที่จะอธิษฐานต่อพระองค์ ด้วยคำอธิษฐานนี้
-  - Back: For you, O LORD of hosts, God of Israel, have uncovered the ear of your servant, saying, A house I will build for you. Therefore your servant has found his heart to pray to you this prayer.
+  - Thai: เพราะพระองค์ องค์พระผู้เป็นเจ้าจอมโยธา พระเจ้าของอิสราเอล ทรงเปิดเผยต่อหูของข้ารับใช้ของพระองค์ว่า ‘เราจะสร้างบ้านให้แก่เจ้า’ เพราะเหตุนี้ ข้ารับใช้ของพระองค์จึงกล้าอธิษฐานต่อพระองค์ ด้วยคำอธิษฐานนี้
+  - Back: For you, O LORD of hosts, God of Israel, have uncovered the ear of your servant, saying, A house I will build for you. Therefore your servant has found courage to pray to you this prayer.
   - BSB:  For You, O LORD of Hosts, the God of Israel, have revealed this to Your servant when You said, ‘I will build a house for you.’ Therefore Your servant has found the courage to offer this prayer to You.
 - **2SA 7:29** (sim=0.19)
   - Thai: และบัดนี้ ขอพระองค์ทรงยินดีและทรงอวยพรครัวเรือนของข้ารับใช้ของพระองค์ ให้คงอยู่ตลอดไปต่อหน้าพระองค์ เพราะพระองค์ องค์พระผู้เป็นเจ้า ตรัส และครัวเรือนของข้ารับใช้ของพระองค์จะถูกอวยพรด้วยพรของพระองค์ตลอดไป”

@@ -582,12 +582,12 @@
     "greek": "καὶ Ἰάκωβον τὸν τοῦ Ζεβεδαίου καὶ Ἰωάννην τὸν ἀδελφὸν τοῦ Ἰακώβου καὶ ἐπέθηκεν αὐτοῖς ὀνόματα Βοανηργές, ὅ ἐστιν Υἱοὶ Βροντῆς,",
     "bsb_english": "James son of Zebedee and his brother John (whom He named Boanerges, meaning \"Sons of Thunder\"),",
     "translation": {
-      "thai": "ยากอบบุตรเศเบดี และยอห์นน้องชายของยากอบ (พระองค์ทรงประทานชื่อให้ทั้งสองว่า “โบอาเนอเกส” ซึ่งแปลว่า “บุตรแห่งฟ้าร้อง”)",
+      "thai": "ยากอบบุตรเศเบดี และยอห์นซึ่งเป็นพี่น้องกับยากอบ (พระองค์ทรงประทานชื่อให้ทั้งสองว่า “โบอาเนอเกส” ซึ่งแปลว่า “บุตรแห่งฟ้าร้อง”)",
       "key_decisions": [
         {
           "greek": "Ἰάκωβον τὸν τοῦ Ζεβεδαίου / Ἰωάννην τὸν ἀδελφὸν τοῦ Ἰακώβου",
-          "thai": "ยากอบบุตรเศเบดี / ยอห์นน้องชายของยากอบ",
-          "rationale": "Standard Thai biblical transliterations (ยากอบ, ยอห์น, เศเบดี). Per uW: James mentioned first suggests he is older; hence John is called 'น้องชาย' (younger brother) rather than 'พี่ชาย' (older brother), which is the standard inference in the Thai tradition."
+          "thai": "ยากอบบุตรเศเบดี / ยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         },
         {
           "greek": "Βοανηργές (HAPAX)",
@@ -601,7 +601,7 @@
         }
       ],
       "notes": "HAPAX: Βοανηργές (3:17). Mark himself provides the Greek translation, indicating the Aramaic word was unfamiliar to his Greek-speaking audience. Mark gives such translations for his readers (cf. 5:41 'Talitha koum'; 7:11 'Korban'; 7:34 'Ephphatha'; 15:22 'Golgotha'; 15:34 'Eloi eloi lama sabachthani'). The 'thunder' nickname likely refers to the brothers' stormy temperament (cf. Luke 9:54).",
-      "thai_summary": "‘โบอาเนอเยส’ เป็นคำภาษาอารามาอิกที่มาระโกแปลให้ผู้อ่านภาษากรีก ชื่อใหม่นี้อาจสะท้อนลักษณะของยากอบและยอห์น — กล้าพูดกล้าทำ เหมือนในลูกา 9:54 ที่ต้องการเรียกไฟจากฟ้าลงมาทำลายหมู่บ้านสะมาเรีย",
+      "thai_summary": "‘โบอาเนอเกส’ เป็นคำภาษาอารามาอิกที่มาระโกแปลให้ผู้อ่านภาษากรีก ชื่อใหม่นี้อาจสะท้อนลักษณะของยากอบและยอห์น — กล้าพูดกล้าทำ เหมือนในลูกา 9:54 ที่ต้องการเรียกไฟจากฟ้าลงมาทำลายหมู่บ้านสะมาเรีย",
       "thai_literal": null
     },
     "model": "claude-opus-4-6 (manual)"
@@ -613,7 +613,7 @@
     "greek": "καὶ Ἀνδρέαν καὶ Φίλιππον καὶ Βαρθολομαῖον καὶ Μαθθαῖον καὶ Θωμᾶν καὶ Ἰάκωβον τὸν τοῦ Ἁλφαίου καὶ Θαδδαῖον καὶ Σίμωνα τὸν Καναναῖον",
     "bsb_english": "Andrew, Philip, Bartholomew, Matthew, Thomas, James son of Alphaeus, Thaddaeus, Simon the Zealot,",
     "translation": {
-      "thai": "อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนชาวคานาอัน",
+      "thai": "อันดรูว์ ฟีลิป บารโธโลมิว มัทธิว โธมัส ยากอบบุตรอัลเฟอัส ธัดเดอัส และซีโมนเศโลเท",
       "key_decisions": [
         {
           "greek": "Ἀνδρέαν / Φίλιππον / Βαρθολομαῖον / Μαθθαῖον / Θωμᾶν",
@@ -632,12 +632,12 @@
         },
         {
           "greek": "τὸν Καναναῖον",
-          "thai": "ชาวคานาอัน",
-          "rationale": "Καναναῖος — transliterated Aramaic qanʾana (zealot). Mark preserves the Aramaic form (unlike Luke 6:15's Greek ζηλωτής). Translation decision: transliterate 'ชาวคานาอัน' (the Cananaean) rather than translate as 'ผู้คลั่งศาสนา' (the Zealot). Rationale: (1) Mark deliberately kept the Aramaic — losing this flavor in Thai would erase Markan style; (2) BSB translates but our project's optimal-equivalence principle preserves the author's distinctive choice. Note: this is NOT 'Canaanite' (ethnic); it is 'Zealot' (political faction, supporters of Jewish independence from Rome). Must be flagged in notes to prevent misreading."
+          "thai": "เศโลเท",
+          "rationale": "Mark preserves the Aramaic epithet in Greek letters. เศโลเท conveys the equivalent title used in Acts 1:13 without implying ethnicity."
         }
       ],
-      "notes": "'Simon the Cananaean' (ὁ Καναναῖος) is Mark's preferred form; Luke writes 'Simon the Zealot' (ὁ ζηλωτής). Both refer to the political-religious movement of Jewish nationalist fervor against Rome (eventually leading to the 66–70 AD revolt). The Thai rendering 'ชาวคานาอัน' is transliteration, not the ethnic 'Canaanite' of the Old Testament. Thai readers may need a footnote clarifying that 'คานาอัน' here = 'Zealot (Aramaic qanʾana),' not 'Canaan' the ancient territory.",
-      "thai_summary": "‘ซีโมนชาวคานาอัน’ ในมาระโก = ‘ซีโมนคนที่นิยมความเคร่งศาสนา’ (Zealot) ในลูกา 6:15 ชาวเศโลทเป็นกลุ่มชาวยิวที่ต่อต้านโรมอย่างรุนแรง การที่พระเยซูเรียกทั้งคนเก็บภาษี (รับใช้โรม) และคนเศโลท (ต่อต้านโรม) มาเป็นสาวกร่วมกันเป็นการประกาศถึงการเปลี่ยนแปลงที่อาณาจักรของพระเจ้าสร้าง",
+      "notes": "Compare Καναναῖος in Matthew 10:4 and ζηλωτής in Luke 6:15 and Acts 1:13. The epithet alone does not establish political membership.",
+      "thai_summary": "มาระโกถอดเสียงฉายาของซีโมนจากภาษาอาราเมค ส่วนลูกา 6:15 และกิจการ 1:13 ใช้คำกรีกว่า “เศโลเท” หมายถึงผู้กระตือรือร้น ฉายานี้เพียงอย่างเดียวยังบอกไม่ได้ว่าซีโมนเป็นสมาชิกกลุ่มต่อต้านโรมหรือไม่",
       "thai_literal": null
     },
     "model": "claude-opus-4-6 (manual)"
@@ -793,7 +793,7 @@
     "greek": "καὶ προσκαλεσάμενος αὐτοὺς ἐν παραβολαῖς ἔλεγεν αὐτοῖς· Πῶς δύναται Σατανᾶς Σατανᾶν ἐκβάλλειν;",
     "bsb_english": "So Jesus called them together and began to speak to them in parables: \"How can Satan drive out Satan?\"",
     "translation": {
-      "thai": "พระองค์จึงทรงเรียกพวกเขาเข้ามา และตรัสกับพวกเขาเป็นคำอุปมาว่า “ซาตานจะขับซาตานออกได้อย่างไร?”",
+      "thai": "พระองค์จึงทรงเรียกพวกเขาเข้ามา และตรัสกับพวกเขาเป็นคำอุปมาว่า “ซาตานจะขับซาตานออกได้อย่างไร?",
       "key_decisions": [
         {
           "greek": "προσκαλεσάμενος (aor. mid. ptcp.)",
@@ -1014,7 +1014,7 @@
     "greek": "ὃς δ' ἂν βλασφημήσῃ εἰς τὸ πνεῦμα τὸ ἅγιον, οὐκ ἔχει ἄφεσιν εἰς τὸν αἰῶνα, ἀλλὰ ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος.",
     "bsb_english": "But whoever blasphemes against the Holy Spirit will never be forgiven; he is guilty of eternal sin.\"",
     "translation": {
-      "thai": "แต่ผู้ใดก็ตามที่หมิ่นประมาทพระวิญญาณบริสุทธิ์ จะไม่ได้รับการยกโทษเลยตลอดกาล แต่มีความผิดต่อบาปอันเป็นนิรันดร์",
+      "thai": "แต่ผู้ใดก็ตามที่หมิ่นประมาทพระวิญญาณบริสุทธิ์ จะไม่ได้รับการยกโทษเลยตลอดกาล แต่มีความผิดต่อบาปอันเป็นนิรันดร์”",
       "key_decisions": [
         {
           "greek": "πνεῦμα τὸ ἅγιον",
@@ -1081,7 +1081,7 @@
     "greek": "Καὶ ἔρχονται ἡ μήτηρ αὐτοῦ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ ἔξω στήκοντες ἀπέστειλαν πρὸς αὐτὸν καλοῦντες αὐτόν.",
     "bsb_english": "Then Jesus' mother and brothers came and stood outside. They sent someone in to summon Him,",
     "translation": {
-      "thai": "แล้วมารดาและบรรดาน้องชายของพระองค์ก็มาถึง ยืนอยู่ด้านนอก และส่งคนเข้าไปเรียกพระองค์",
+      "thai": "แล้วมารดาและบรรดาพี่น้องของพระองค์ก็มาถึง ยืนอยู่ด้านนอก และส่งคนเข้าไปเรียกพระองค์",
       "key_decisions": [
         {
           "greek": "ἔρχονται (hist. pres.)",
@@ -1095,8 +1095,8 @@
         },
         {
           "greek": "οἱ ἀδελφοὶ αὐτοῦ",
-          "thai": "บรรดาน้องชายของพระองค์",
-          "rationale": "ἀδελφοί means brothers. Thai น้องชาย reads them as younger. Readers have understood them as children later born to Mary and Joseph, children of Joseph from an earlier marriage, or other close relatives. Mark does not specify their ages or parentage."
+          "thai": "บรรดาพี่น้องของพระองค์",
+          "rationale": "ἀδελφοί means brothers. Thai พี่น้อง preserves the family link of vv33–35. Readers have understood them as children later born to Mary and Joseph, children of Joseph from an earlier marriage, or other close relatives. Mark does not specify their ages or parentage."
         },
         {
           "greek": "ἔξω στήκοντες",
@@ -1122,7 +1122,7 @@
     "greek": "καὶ ἐκάθητο περὶ αὐτὸν ὄχλος, καὶ λέγουσιν αὐτῷ· Ἰδοὺ ἡ μήτηρ σου καὶ οἱ ἀδελφοί σου ἔξω ζητοῦσίν σε.",
     "bsb_english": "and a crowd was sitting around Him. \"Look,\" He was told, \"Your mother and brothers are outside, asking for You.\"",
     "translation": {
-      "thai": "มีฝูงชนนั่งล้อมพระองค์อยู่ พวกเขาจึงทูลพระองค์ว่า “ดูเถิด มารดาและบรรดาน้องชายของท่านอยู่ด้านนอก กำลังตามหาท่านอยู่”",
+      "thai": "มีฝูงชนนั่งล้อมพระองค์อยู่ พวกเขาจึงทูลพระองค์ว่า “ดูเถิด มารดาและบรรดาพี่น้องของท่านอยู่ด้านนอก กำลังตามหาท่านอยู่”",
       "key_decisions": [
         {
           "greek": "ἐκάθητο περὶ αὐτόν (imperf.)",
@@ -1146,7 +1146,7 @@
         },
         {
           "greek": "ἡ μήτηρ σου καὶ οἱ ἀδελφοί σου",
-          "thai": "มารดาและบรรดาน้องชายของท่าน",
+          "thai": "มารดาและบรรดาพี่น้องของท่าน",
           "rationale": "Parallel to v.31. Registered address-form: the crowd speaks of Mary/brothers using Jesus' relationship to them — 'ของท่าน' (yours, respectful)."
         },
         {
@@ -1204,7 +1204,7 @@
     "greek": "καὶ περιβλεψάμενος τοὺς περὶ αὐτὸν κύκλῳ καθημένους λέγει· Ἴδε ἡ μήτηρ μου καὶ οἱ ἀδελφοί μου·",
     "bsb_english": "Looking at those seated in a circle around Him, He said, \"Here are My mother and My brothers!\"",
     "translation": {
-      "thai": "พระองค์ทอดพระเนตรดูคนที่นั่งล้อมรอบพระองค์ แล้วตรัสว่า “ดูเถิด นี่คือมารดาของเราและพี่น้องของเรา”",
+      "thai": "พระองค์ทอดพระเนตรดูคนที่นั่งล้อมรอบพระองค์ แล้วตรัสว่า “ดูเถิด นี่คือมารดาของเราและพี่น้องของเรา",
       "key_decisions": [
         {
           "greek": "περιβλεψάμενος",
@@ -1240,7 +1240,7 @@
     "greek": "ὃς γὰρ ἂν ποιήσῃ τὸ θέλημα τοῦ θεοῦ, οὗτος ἀδελφός μου καὶ ἀδελφὴ καὶ μήτηρ ἐστίν.",
     "bsb_english": "For whoever does the will of God is My brother and sister and mother.\"",
     "translation": {
-      "thai": "เพราะว่าผู้ใดก็ตามที่ทำตามน้ำพระทัยของพระเจ้า ผู้นั้นก็เป็นพี่น้องชาย พี่น้องหญิง และมารดาของเรา",
+      "thai": "เพราะว่าผู้ใดก็ตามที่ทำตามน้ำพระทัยของพระเจ้า ผู้นั้นก็เป็นพี่น้องชาย พี่น้องหญิง และมารดาของเรา”",
       "key_decisions": [
         {
           "greek": "ὃς...ἂν ποιήσῃ (indef. rel.)",

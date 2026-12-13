@@ -7,4 +7,3 @@ Per docs/translator_decisions/divine_names_table_2026-05.md
 - Chapters with first-occurrence footnote: 1
 - Hard fails: 0
 - Warnings: 0
-

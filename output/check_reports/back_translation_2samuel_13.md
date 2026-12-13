@@ -15,12 +15,12 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And Jonadab said to him, 'Lie on your bed and feign illness; and your father will come to see you, and you shall say to him, Please let Tamar my sister come and feed me bread, and let her prepare the food before my eyes that I may see and eat from her hand.'
   - BSB:  Jonadab told him, “Lie down on your bed and pretend you are ill. When your father comes to see you, say to him, ‘Please let my sister Tamar come and give me something to eat. Let her prepare it in my sight so I may watch her and eat it from her hand.’”
 - **2SA 13:28** (sim=0.05)
-  - Thai: และอับซาโลมสั่งเด็กรับใช้ของเขาว่า “จงดู เมื่อใจของอัมโนนรื่นเริงกับเหล้าองุ่นและข้าพูดต่อพวกเจ้า ‘จงตีอัมโนน’ จงประหารเขา อย่ากลัว ไม่ใช่ข้าหรือที่สั่งพวกเจ้า? จงเข้มแข็งและจงเป็นบุตรของกำลัง”
-  - Back: And Absalom commanded his young men, saying, 'See please when the heart of Amnon is merry with wine, and I say to you, Strike Amnon — then put him to death. Do not fear; have I not commanded you? Be strong and be sons of valor.'
+  - Thai: และอับซาโลมสั่งเด็กรับใช้ของเขาว่า “จงดู เมื่อใจของอัมโนนรื่นเริงกับเหล้าองุ่นและข้าพูดต่อพวกเจ้า ‘จงตีอัมโนน’ จงประหารเขา อย่ากลัว ไม่ใช่ข้าหรือที่สั่งพวกเจ้า? จงเข้มแข็งและจงเป็นคนกล้าหาญ”
+  - Back: And Absalom commanded his young men, saying, 'See please when the heart of Amnon is merry with wine, and I say to you, Strike Amnon — then put him to death. Do not fear; have I not commanded you? Be strong and be courageous.'
   - BSB:  Now Absalom had ordered his young men, “Watch Amnon until his heart is merry with wine, and when I order you to strike Amnon down, you are to kill him. Do not be afraid. Have I not commanded you? Be courageous and valiant!”
-- **2SA 13:32** (sim=0.09)
-  - Thai: และโยนาดาบบุตรของชิมอาห์พี่ชายของดาวิดตอบและพูดว่า “เจ้านายของข้าอย่าพูดว่าพวกเขาได้ฆ่าเด็กหนุ่มทั้งหมด บุตรของกษัตริย์ เพราะอัมโนนคนเดียวตาย เพราะตามปากของอับซาโลมเป็นการตั้งใจตั้งแต่วันที่เขาทำชั่วต่อทามาร์น้องสาวของเขา
-  - Back: And Jonadab son of Shimeah brother of David answered and said, 'Let not my lord say that all the young men, the sons of the king, were put to death — for Amnon alone is dead. For by the mouth of Absalom this was determined from the day of his violating Tamar his sister.
+- **2SA 13:32** (sim=0.10)
+  - Thai: และโยนาดาบบุตรของชิมอาห์พี่ชายของดาวิดตอบและพูดว่า “เจ้านายของข้าอย่าพูดว่าพวกเขาได้ฆ่าเด็กหนุ่มทั้งหมด บุตรของกษัตริย์ มีเพียงอัมโนนเท่านั้นที่ตาย อับซาโลมตั้งใจทำเช่นนี้มาตั้งแต่วันที่อัมโนนข่มขืนทามาร์น้องสาวของเขา
+  - Back: And Jonadab son of Shimeah brother of David answered and said, 'Let not my lord say that all the young men, the sons of the king, were put to death — for Amnon alone is dead. Absalom determined to do this from the day Amnon raped Tamar his sister.
   - BSB:  But Jonadab, the son of David’s brother Shimeah, spoke up: “My lord must not think they have killed all the sons of the king, for only Amnon is dead. In fact, Absalom has planned this since the day Amnon violated his sister Tamar.
 - **2SA 13:34** (sim=0.16)
   - Thai: และอับซาโลมหนีไป และเด็กรับใช้ที่เป็นยามมองยกตาของเขาขึ้นและเห็น และดูเถิด ประชาชนจำนวนมากเดินมาจากทางตามหลังเขา ข้างภูเขา

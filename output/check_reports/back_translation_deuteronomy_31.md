@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And Moses called to Joshua and said to him before the eyes of all Israel: Be strong and courageous, for you will go with this people to the land that the Lord swore to their fathers to give them, and you shall cause them to inherit it.
   - BSB:  Then Moses called for Joshua and said to him in the presence of all Israel, "Be strong and courageous, for you will go with this people into the land that the LORD swore to their fathers to give them, and you shall give it to them as an inheritance.
 - **DEU 31:16** (sim=0.22)
-  - Thai: และองค์พระผู้เป็นเจ้าตรัสกับโมเสสว่า “เจ้าจะพักกับบรรพบุรุษของเจ้าในไม่ช้านี้ และประชาชนเหล่านี้จะลุกขึ้นและปล่อยตัวเป็นโสเภณีหลังเทพต่างชาติของแผ่นดินที่พวกเขากำลังจะเข้าไป พวกเขาจะละทิ้งเราและทำลายพันธสัญญาที่เราได้ทำกับพวกเขา
+  - Thai: และองค์พระผู้เป็นเจ้าตรัสกับโมเสสว่า “เจ้าจะพักกับบรรพบุรุษของเจ้าในไม่ช้านี้ และประชาชนเหล่านี้จะลุกขึ้นและนอกใจเราเหมือนคนที่ขายตัว โดยหันไปปรนนิบัติเทพต่างชาติของแผ่นดินที่พวกเขากำลังจะเข้าไป พวกเขาจะละทิ้งเราและทำลายพันธสัญญาที่เราได้ทำกับพวกเขา
   - Back: And the Lord said to Moses: Behold, you are about to lie with your fathers, and this people will rise up and play the harlot after the foreign gods of the land where they are coming into the midst of it, and they will forsake Me and break My covenant that I have cut with them.
   - BSB:  And the LORD said to Moses, "You will soon rest with your fathers, and these people will rise up and prostitute themselves with the foreign gods of the land they are entering. They will forsake Me and break the covenant I have made with them.
 - **DEU 31:17** (sim=0.01)
@@ -27,7 +27,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: When I bring him to the ground that I swore to his fathers, flowing with milk and honey, and he shall eat and be satisfied and grow fat, and he will turn to other gods and serve them, and they will reject Me and break My covenant.
   - BSB:  When I have brought them into the land that I swore to give their fathers, a land flowing with milk and honey, they will eat their fill and prosper. Then they will turn to other gods and worship them, and they will reject Me and break My covenant.
 - **DEU 31:21** (sim=0.04)
-  - Thai: และเมื่อความทุกข์และความเดือดร้อนมากมายมาถึงพวกเขา เพลงนี้จะเป็นพยานต่อต้านพวกเขา เพราะมันจะไม่ถูกลืมจากริมฝีปากของเชื้อสายของพวกเขา เพราะเรารู้ความโน้มเอียงของพวกเขา ที่พวกเขากำลังทำอยู่ในวันนี้ ก่อนที่เราจะนำพวกเขาเข้าสู่แผ่นดินที่เราได้ปฏิญาณไว้
+  - Thai: และเมื่อความทุกข์และความเดือดร้อนมากมายมาถึงพวกเขา เพลงนี้จะเป็นพยานต่อต้านพวกเขา เพราะมันจะไม่ถูกลืมจากริมฝีปากของเชื้อสายของพวกเขา เพราะเรารู้ความโน้มเอียงของพวกเขา ที่พวกเขากำลังทำอยู่ในวันนี้ ก่อนที่เราจะนำพวกเขาเข้าสู่แผ่นดินที่เราได้ปฏิญาณไว้”
   - Back: And it shall be, when many evils and troubles find him, this song shall answer before him as a witness, for it shall not be forgotten from the mouth of his seed, for I know his inclination that he is doing today, before I bring him to the land that I swore.
   - BSB:  And when many troubles and afflictions have come upon them, this song will testify against them, because it will not be forgotten from the lips of their descendants. For I know their inclination, even before I bring them into the land that I swore to give them."
 - **DEU 31:29** (sim=0.19)

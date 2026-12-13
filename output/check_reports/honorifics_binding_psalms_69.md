@@ -14,5 +14,5 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **Psalms 69:18** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงซ่อนพระพัก` — `…ทรงรีบตอบข้าพระองค์เถิด ขออย่าทรงซ่อนพระพักตร์ของพระองค์จากผ…`
 - **Psalms 69:19** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงช่วยข้าพระ` — `…ะองค์และทรงไถ่ข้าพระองค์ไว้ ขอทรงช่วยข้าพระองค์ให้พ้นเพราะเห…`
 - **Psalms 69:20** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทราบการที่` — `…พระองค์ทรงทราบการที่ข้าพระองค์ถูกเยาะ…`
-- **Psalms 69:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงตี` — `…เพราะพวกเขาข่มเหงผู้ที่พระองค์ทรงตี และซ้ำเติมความเจ็บปวดของ…`
-- **Psalms 69:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้บาดเจ` — `…ติมความเจ็บปวดของผู้ที่พระองค์ทรงทำให้บาดเจ็บ…`
+- **Psalms 69:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงตี` — `…เพราะพวกเขาข่มเหงผู้ที่พระองค์ทรงตี และเล่าถึงความเจ็บปวดของ…`
+- **Psalms 69:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้บาดเจ` — `…ถึงความเจ็บปวดของผู้ที่พระองค์ทรงทำให้บาดเจ็บ…`

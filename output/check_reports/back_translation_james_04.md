@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **James 4:11** (sim=0.33)
-  - Thai: พี่น้องทั้งหลาย อย่าพูดใส่ร้ายซึ่งกันและกัน ผู้ที่พูดใส่ร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็พูดใส่ร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ ถ้าท่านพิพากษาธรรมบัญญัติ ท่านก็ไม่ใช่ผู้ปฏิบัติตามธรรมบัญญัติ แต่เป็นผู้พิพากษา
-  - Back: Brothers, do not slander one another. Whoever slanders his brother or judges his brother, slanders the law and judges the law. If you judge the law, you are not a doer of the law, but a judge
+- **James 4:11** (sim=0.13)
+  - Thai: พี่น้องทั้งหลาย อย่ากล่าวร้ายซึ่งกันและกัน ผู้ที่กล่าวร้ายพี่น้องของตน หรือพิพากษาพี่น้องของตน ก็กล่าวร้ายธรรมบัญญัติและพิพากษาธรรมบัญญัติ ถ้าท่านพิพากษาธรรมบัญญัติ ท่านก็ไม่ใช่ผู้ปฏิบัติตามธรรมบัญญัติ แต่เป็นผู้พิพากษา
+  - Back: Brothers, do not speak against one another. Whoever speaks against his brother or judges his brother, speaks against the law and judges the law. If you judge the law, you are not a doer of the law, but a judge
   - BSB:  Brothers, do not slander one another. Anyone who speaks against his brother or judges him speaks against the law and judges it. And if you judge the law, you are not a practitioner of the law, but a judge of it.
 
 ## Acceptable

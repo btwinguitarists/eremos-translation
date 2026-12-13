@@ -46,7 +46,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**5** ท่านที่รัก ท่านได้ทำสิ่งที่สัตย์ซื่อ ในสิ่งใดก็ตามที่ท่านได้ทำเพื่อพี่น้อง และโดยเฉพาะอย่างยิ่งเพื่อคนแปลกหน้า
+**5** ท่านที่รัก ท่านได้ทำสิ่งที่สัตย์ซื่อ ในสิ่งใดก็ตามที่ท่านได้ทำเพื่อพี่น้อง แม้ว่าพวกเขาจะเป็นคนแปลกหน้าสำหรับท่าน
 
 > ___
 
@@ -54,7 +54,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**7** เพราะพวกเขาออกไปเพื่อพระนาม ไม่ได้รับสิ่งใดจากคนต่างชาติ
+**7** เพราะพวกเขาออกไปเพื่อพระนาม ไม่ได้รับสิ่งใดจากผู้ที่ไม่เชื่อในพระคริสต์
 
 > ___
 
@@ -94,5 +94,5 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/3john_01.json` | `6a33835ace1ffcdadf5bb21cd14326b6c7d339e3fda4c3dea6796462aa1af3eb` |
+| `output/translations/3john_01.json` | `5d29771b77f68126832ad3ea7c6def98d4f8a986801abcdfbbc580fde359aa7a` |
 

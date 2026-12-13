@@ -8,6 +8,8 @@
 | Honorifics binding (Rachasap) | ✅ clean | [honorifics_binding_deuteronomy_27.md](honorifics_binding_deuteronomy_27.md) |
 | Back-translation | ✅ clean | [back_translation_deuteronomy_27.md](back_translation_deuteronomy_27.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_deuteronomy_27.md](summary_coverage_deuteronomy_27.md) |
+| Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_deuteronomy_27.md](claim_consistency_deuteronomy_27.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_deuteronomy_27.md](uw_wording_deuteronomy_27.md) |
 
 ## Ship criterion
 

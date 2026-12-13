@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **Genesis 44:16** (sim=0.07)
-  - Thai: ยูดาห์ทูลว่า "เราจะกราบทูลนายของเราอย่างไร เราจะพูดอะไร เราจะแก้ตัวอย่างไร พระเจ้าทรงเปิดเผยความผิดของผู้รับใช้ของท่านแล้ว ดูเถิด เราเป็นทาสของนายเรา ทั้งเราและผู้ที่พบถ้วยอยู่ในมือของเขา"
+  - Thai: ยูดาห์กล่าวว่า "เราจะเรียนนายของเราอย่างไร เราจะพูดอะไร เราจะแก้ตัวอย่างไร พระเจ้าทรงเปิดเผยความผิดของผู้รับใช้ของท่านแล้ว ดูเถิด เราเป็นทาสของนายเรา ทั้งเราและผู้ที่พบถ้วยอยู่ในมือของเขา"
   - Back: Judah said, 'What shall we say to my lord? What shall we speak? How shall we justify ourselves? God has revealed the iniquity of your servants. Behold, we are slaves of my lord — both we and the one in whose hand the cup was found.'
   - BSB:  “What can we say to my lord?” Judah replied. “How can we plead? How can we justify ourselves? God has exposed the iniquity of your servants. We are now my lord’s slaves—both we and the one who was found with the cup.”
 

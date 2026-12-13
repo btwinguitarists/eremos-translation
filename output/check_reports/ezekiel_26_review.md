@@ -9,6 +9,7 @@
 | Back-translation | ✅ clean | [back_translation_ezekiel_26.md](back_translation_ezekiel_26.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_ezekiel_26.md](summary_coverage_ezekiel_26.md) |
 | Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_ezekiel_26.md](claim_consistency_ezekiel_26.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_ezekiel_26.md](uw_wording_ezekiel_26.md) |
 
 ## Ship criterion
 

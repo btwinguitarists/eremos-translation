@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And the people were like complainers — evil in the ears of the LORD; and the LORD heard, and His anger was kindled, and the fire of the LORD burned among them, and consumed the edge of the camp.
   - BSB:  Soon the people began to complain about their hardship in the hearing of the LORD, and when He heard them, His anger was kindled, and fire from the LORD blazed among them and consumed the outskirts of the camp.
 - **NUM 11:20** (sim=0.13)
-  - Thai: แต่เป็นเดือนหนึ่งเต็ม จนกว่ามันจะออกมาจากจมูกของพวกเจ้า และเป็นที่น่าขยะแขยงแก่พวกเจ้า เพราะพวกเจ้าได้ปฏิเสธองค์พระผู้เป็นเจ้าผู้ทรงอยู่ในท่ามกลางพวกเจ้า และร้องไห้ต่อพระพักตร์พระองค์ว่า ‘ทำไมพวกเราจึงออกจากอียิปต์?’”
+  - Thai: แต่เป็นเดือนหนึ่งเต็ม จนกว่ามันจะออกมาจากจมูกของพวกเจ้า และเป็นที่น่าขยะแขยงแก่พวกเจ้า เพราะพวกเจ้าได้ปฏิเสธองค์พระผู้เป็นเจ้าผู้ทรงอยู่ในท่ามกลางพวกเจ้า และร้องไห้ต่อพระพักตร์พระองค์ว่า “ทำไมพวกเราจึงออกจากอียิปต์?”’”
   - Back: but for a whole month of days, until it comes out from your nostrils and is loathsome to you — because you have rejected the LORD who is in your midst, and have wept before Him, saying, 'Why is this — that we came out from Egypt?'
   - BSB:  but for a whole month—until it comes out of your nostrils and makes you nauseous—because you have rejected the LORD, who is among you, and have cried out before Him, saying, ‘Why did we ever leave Egypt?’”
 - **NUM 11:31** (sim=0.24)

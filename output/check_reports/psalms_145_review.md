@@ -9,6 +9,7 @@
 | Back-translation | ✅ clean | [back_translation_psalms_145.md](back_translation_psalms_145.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_psalms_145.md](summary_coverage_psalms_145.md) |
 | Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_psalms_145.md](claim_consistency_psalms_145.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_psalms_145.md](uw_wording_psalms_145.md) |
 
 ## Ship criterion
 

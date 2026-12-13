@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: They ought to be ashamed of the abomination they committed, but they are not ashamed at all, nor do they know how to blush. Therefore they will fall among the fallen; at the time of their punishment they will collapse, says the LORD.
   - BSB:  Are they ashamed of the abomination they have committed? No, they have no shame at all; they do not even know how to blush. So they will fall among the fallen; when I punish them, they will collapse, says the LORD.
 - **Jeremiah 8:19** (sim=0.05)
-  - Thai: ฟังเถิด เสียงร้องของธิดาแห่งประชากรของเราดังมาจากแผ่นดินอันไกลโพ้นว่า “องค์พระผู้เป็นเจ้าไม่ทรงอยู่ในศิโยนแล้วหรือ? กษัตริย์ของนางไม่ทรงอยู่ในนางแล้วหรือ?” “ทำไมพวกเขาจึงยั่วยุให้เราโกรธด้วยรูปสลักของพวกเขา ด้วยรูปเคารพต่างด้าวอันไร้ค่า?”
+  - Thai: ฟังเถิด เสียงร้องของธิดาแห่งประชากรของข้าพเจ้าดังมาจากแผ่นดินอันไกลโพ้นว่า “องค์พระผู้เป็นเจ้าไม่ทรงอยู่ในศิโยนแล้วหรือ? กษัตริย์ของนางไม่ทรงอยู่ในนางแล้วหรือ?” “ทำไมพวกเขาจึงยั่วยุให้เราโกรธด้วยรูปสลักของพวกเขา ด้วยรูปเคารพต่างด้าวอันไร้ค่า?”
   - Back: Listen — the sound of the cry of the daughter of my people from a distant land: 'Is the LORD no longer in Zion? Is her King no longer in her?' 'Why have they provoked Me to anger with their carved images, with their worthless foreign idols?'
   - BSB:  Listen to the cry of the daughter of my people from a land far away: “Is the LORD no longer in Zion? Is her King no longer there?” “Why have they provoked Me to anger with their carved images, with their worthless foreign idols?”
 

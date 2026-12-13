@@ -166,7 +166,7 @@
     "greek": "Τοῦ δὲ Ἰησοῦ γενομένου ἐν Βηθανίᾳ ἐν οἰκίᾳ Σίμωνος τοῦ λεπροῦ,",
     "bsb_english": "While Jesus was in Bethany in the home of Simon the Leper,",
     "translation": {
-      "thai": "ขณะที่พระเยซูประทับอยู่ที่หมู่บ้านเบธานีในบ้านของซีโมนคนที่เคยเป็นโรคเรื้อน",
+      "thai": "ขณะที่พระเยซูประทับอยู่ที่หมู่บ้านเบธานีในบ้านของซีโมนคนโรคเรื้อน",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -177,8 +177,8 @@
         },
         {
           "greek": "Σίμωνος τοῦ λεπροῦ",
-          "thai": "ซีโมนคนที่เคยเป็นโรคเรื้อน",
-          "rationale": "Matching Mark 14:3's rendering. The epithet likely implies Simon had been healed (uW option 1); a leper would have been ritually quarantined from dinner hosting"
+          "thai": "ซีโมนคนโรคเรื้อน",
+          "rationale": "The epithet identifies Simon. Recovery is possible but the narrative only names the house."
         }
       ],
       "notes": "Bethany is a village about 2 miles east of Jerusalem on the Mount of Olives. This Simon is not the apostle Simon Peter (uW note). 'The leper' likely means he had been healed, since an active leper could not legally host a dinner. The narrative now flashes back — per Mark 14:1-2, it is 'two days before Passover,' but per John 12:1, the anointing is six days before Passover; Matthew arranges the material thematically, not strictly chronologically."
@@ -811,13 +811,13 @@
     "greek": "τοῦτο γάρ ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν·",
     "bsb_english": "This is My blood of the covenant, which is poured out for many for the forgiveness of sins.",
     "translation": {
-      "thai": "เพราะนี่เป็นโลหิตแห่งพันธสัญญาของเรา ที่หลั่งออกเพื่อคนเป็นอันมากให้ได้รับการยกโทษบาป",
+      "thai": "เพราะนี่เป็นโลหิตของเราแห่งพันธสัญญา ที่หลั่งออกเพื่อคนเป็นอันมากให้ได้รับการยกโทษบาป",
       "thai_literal": null,
       "thai_summary": "การกล่าว “โลหิตแห่งพันธสัญญา” ชวนนึกถึงอพย 24:8 ที่โมเสสพรมเลือดบนประชาชนเพื่อประทับตราพันธสัญญาที่ภูเขาซีนาย พระเยซูทรงประกาศว่าการสิ้นพระชนม์ของพระองค์กำลังสถาปนาพันธสัญญาใหม่ที่ผ่านการยกโทษบาป (เทียบ ยรม 31:31-34) — จุดเด่นที่ไม่มีในมาระโกคือ “เพื่อให้ได้รับการอภัยบาป”",
       "key_decisions": [
         {
           "greek": "τὸ αἷμά μου τῆς διαθήκης",
-          "thai": "โลหิตแห่งพันธสัญญาของเรา",
+          "thai": "โลหิตของเราแห่งพันธสัญญา",
           "rationale": "Non-negotiable pairing: αἷμα=โลหิต, διαθήκη=พันธสัญญา (RULES.md §4). 'My' (μου) attaches to 'blood' in the Greek word order — matches Mark 14:24 rendering"
         },
         {

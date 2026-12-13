@@ -27,8 +27,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And the oversight of Eleazar son of Aaron the priest: the oil for the light, and the fragrant incense, and the regular grain offering, and the anointing oil — the oversight of the whole tabernacle and everything that is in it, in the sanctuary and in its vessels."
   - BSB:  Eleazar son of Aaron the priest shall oversee the oil for the light, the fragrant incense, the daily grain offering, and the anointing oil. He has oversight of the entire tabernacle and everything in it, including the holy objects and their utensils.”
 - **NUM 4:32** (sim=0.17)
-  - Thai: และเสาของลานที่ล้อมรอบ และฐาน หมุดเต็นท์ และเชือกของพวกเขา รวมเครื่องใช้ทั้งหมดและทุกสิ่งสำหรับงานรับใช้ของพวกเขา และเจ้าจงระบุชื่อเครื่องใช้ที่พวกเขาต้องรับผิดชอบในการแบก
-  - Back: and the posts of the courtyard around, and their bases, and their tent pegs, and their cords, for all their equipment and for all their service. And by names you shall assign the vessels of the duty of their burden.
+  - Thai: และเสาของลานที่ล้อมรอบ และฐาน หมุดเต็นท์ และเชือกของพวกเขา รวมเครื่องใช้ทั้งหมดและทุกสิ่งสำหรับงานรับใช้ของพวกเขา และพวกเจ้าจงระบุชื่อเครื่องใช้ที่พวกเขาต้องรับผิดชอบในการแบก
+  - Back: and the posts of the courtyard around, and their bases, and their tent pegs, and their cords, for all their equipment and for all their service. And by names you all shall assign the vessels of the duty of their burden.
   - BSB:  and the posts of the surrounding courtyard with their bases, tent pegs, and ropes, including all their equipment and everything related to their use. You shall assign by name the items that they are responsible to carry.
 
 ## Acceptable

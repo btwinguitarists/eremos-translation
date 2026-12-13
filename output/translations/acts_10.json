@@ -161,7 +161,7 @@
     "greek": "οὗτος ξενίζεται παρά τινι Σίμωνι βυρσεῖ,ᾧ ἐστιν οἰκία παρὰ θάλασσαν.",
     "bsb_english": "He is staying with Simon the tanner, whose house is by the sea.",
     "translation": {
-      "thai": "เขาพักอยู่กับซีโมนช่างฟอกหนังคนหนึ่งซึ่งบ้านตั้งอยู่ริมทะเล",
+      "thai": "เขาพักอยู่กับซีโมนช่างฟอกหนังคนหนึ่งซึ่งบ้านตั้งอยู่ริมทะเล”",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -836,14 +836,14 @@
     "greek": "Καὶ ὁ Κορνήλιος ἔφη·Ἀπὸ τετάρτης ἡμέρας μέχρι ταύτης τῆς ὥρας ἤμην τὴν ἐνάτην προσευχόμενος ἐν τῷ οἴκῳ μου,καὶ ἰδοὺ ἀνὴρ ἔστη ἐνώπιόν μου ἐν ἐσθῆτι λαμπρᾷ",
     "bsb_english": "Cornelius answered: “Four days ago I was in my house praying at this, the ninth hour. Suddenly a man in radiant clothing stood before me",
     "translation": {
-      "thai": "โครเนลิอัสจึงตอบว่า “เมื่อสี่วันก่อนนี้ในช่วงเวลาเดียวกันนี้ ข้าพเจ้ากำลังอธิษฐานอยู่เวลาบ่ายสามโมงที่บ้านของข้าพเจ้า และดูเถิด มีชายคนหนึ่งสวมเสื้อผ้าสว่างพราวมายืนอยู่ต่อหน้าข้าพเจ้า",
+      "thai": "โครเนลิอัสจึงตอบว่า “นับถึงวันนี้ก็เป็นวันที่สี่แล้ว เวลานี้ของวันนั้น ข้าพเจ้ากำลังอธิษฐานอยู่เวลาบ่ายสามโมงที่บ้านของข้าพเจ้า และดูเถิด มีชายคนหนึ่งสวมเสื้อผ้าสว่างพราวมายืนอยู่ต่อหน้าข้าพเจ้า",
       "thai_literal": null,
-      "thai_summary": "การนับ “สี่วันก่อน” ตามวัฒนธรรมโบราณใช้การนับแบบรวมวันนี้ — วันนี้คือวันที่หนึ่ง เมื่อวานคือวันที่สอง สองวันก่อนคือวันที่สาม สามวันก่อน (ตามการนับสมัยใหม่) คือวันที่สี่ ในฉบับของเรา SBLGNT ข้อนี้ตรัสเพียงว่า “กำลังอธิษฐานเวลาบ่ายสามโมง” แต่ต้นฉบับแบบไบแซนไทน์เพิ่มว่า “กำลังอดอาหารและอธิษฐาน” เราตามเนื้อความ SBLGNT ที่ไม่มีคำว่าอดอาหาร",
+      "thai_summary": "ถ้านับวันที่โครเนลิอัสเห็นนิมิตเป็นวันแรก วันที่เปโตรมาถึงก็เป็นวันที่สี่ (ข้อ 3, 9, 23–24) ต้นฉบับบางฉบับกล่าวถึงการอดอาหารด้วย ส่วนข้อความกรีกที่ใช้แปลกล่าวถึงการอธิษฐาน",
       "key_decisions": [
         {
           "greek": "Ἀπὸ τετάρτης ἡμέρας μέχρι ταύτης τῆς ὥρας",
-          "thai": "เมื่อสี่วันก่อนนี้ในช่วงเวลาเดียวกันนี้",
-          "rationale": "Per uW figs-idiom: ancient inclusive-counting where today=day-1, yesterday=day-2, etc. — so 'four-days-ago' by their reckoning = 'three-days-ago' by modern-Western counting. uW alternative 'Three days ago' (per UST). Thai 'เมื่อสี่วันก่อน' preserves the Greek numeral (faithful-to-source); thai_summary explains the inclusive-counting-convention for reader-comprehension. 'ในช่วงเวลาเดียวกันนี้' renders μέχρι ταύτης τῆς ὥρας 'until this hour' — the present-moment-marker preserves the narrative-time-alignment."
+          "thai": "นับถึงวันนี้ก็เป็นวันที่สี่แล้ว เวลานี้ของวันนั้น",
+          "rationale": "Counting the day of the vision as day one makes today day four. The wording avoids implying four elapsed days."
         },
         {
           "greek": "ἤμην τὴν ἐνάτην προσευχόμενος ἐν τῷ οἴκῳ μου",
@@ -1006,9 +1006,9 @@
     "greek": "τὸν λόγον ὃν ἀπέστειλεν τοῖς υἱοῖς Ἰσραὴλ εὐαγγελιζόμενος εἰρήνην διὰ Ἰησοῦ Χριστοῦ·οὗτός ἐστιν πάντων κύριος.",
     "bsb_english": "He has sent this message to the people of Israel, proclaiming the gospel of peace through Jesus Christ, who is Lord of all.",
     "translation": {
-      "thai": "พระองค์ทรงส่งพระวจนะแก่ชนชาติอิสราเอลประกาศข่าวประเสริฐเรื่องสันติสุขโดยทางพระเยซูคริสต์ ผู้ทรงเป็นองค์พระผู้เป็นเจ้าเหนือสรรพสิ่ง",
+      "thai": "พระองค์ทรงส่งพระวจนะแก่ชนชาติอิสราเอลประกาศข่าวประเสริฐเรื่องสันติสุขโดยทางพระเยซูคริสต์ ผู้ทรงเป็นองค์พระผู้เป็นเจ้าเหนือทั้งปวง",
       "thai_literal": null,
-      "thai_summary": "วลี “ประกาศข่าวประเสริฐเรื่องสันติสุข” สะท้อนอิสยาห์ 52:7 “ช่างงดงามเหนือภูเขา เท้าของผู้นำข่าวประเสริฐ ผู้ประกาศสันติภาพ” ในเชิงพยากรณ์ — เปโตรกำลังประกาศว่าข่าวประเสริฐของพระเยซูเป็นการสำเร็จคำพยากรณ์ของอิสยาห์เรื่องการกลับคืนของอิสราเอลจากการเป็นเชลย แต่คราวนี้ “สันติสุข” ไม่เพียงสำหรับอิสราเอลเท่านั้น — พระเยซูคือ “องค์พระผู้เป็นเจ้าเหนือสรรพสิ่ง” ทั้งอิสราเอลและนานาชาติ",
+      "thai_summary": "วลี “ประกาศข่าวประเสริฐเรื่องสันติสุข” สะท้อนอิสยาห์ 52:7 “ช่างงดงามเหนือภูเขา เท้าของผู้นำข่าวประเสริฐ ผู้ประกาศสันติภาพ” ในเชิงพยากรณ์ — เปโตรกำลังประกาศว่าข่าวประเสริฐของพระเยซูเป็นการสำเร็จคำพยากรณ์ของอิสยาห์เรื่องการกลับคืนของอิสราเอลจากการเป็นเชลย แต่คราวนี้ “สันติสุข” ไม่เพียงสำหรับอิสราเอลเท่านั้น — พระเยซูคือ “องค์พระผู้เป็นเจ้าเหนือทั้งปวง” ทั้งอิสราเอลและนานาชาติ",
       "key_decisions": [
         {
           "greek": "τὸν λόγον ὃν ἀπέστειλεν τοῖς υἱοῖς Ἰσραὴλ",
@@ -1022,8 +1022,8 @@
         },
         {
           "greek": "οὗτός ἐστιν πάντων κύριος",
-          "thai": "ผู้ทรงเป็นองค์พระผู้เป็นเจ้าเหนือสรรพสิ่ง",
-          "rationale": "Per uW: πάντων 'of-all' could mean (1) all peoples — both Jew and Gentile (matching Peter's impartiality-argument), OR (2) all-created-things (cosmic-lordship). Thai 'เหนือสรรพสิ่ง' (over-all-things) preserves the semantic-range of BOTH readings naturally. The Christological climax 'Lord of all' is the theological warrant for Gentile-inclusion — if Jesus is Lord over all-peoples, then all-peoples may come to him. κύριος (Christological-title) → องค์พระผู้เป็นเจ้า (glossary-locked divine-register)."
+          "thai": "ผู้ทรงเป็นองค์พระผู้เป็นเจ้าเหนือทั้งปวง",
+          "rationale": "เหนือทั้งปวง leaves the scope open while v.35 makes people of every nation immediately relevant."
         }
       ],
       "notes": "OT CITATION (added to nt_ot_citations.json): ISA 52:7 LXX 'ὡς πόδες εὐαγγελιζομένου ἀκοὴν εἰρήνης' + NAH 1:15 LXX 'ἰδού ἐπὶ τὰ ὄρη πόδες εὐαγγελιζομένου καὶ ἀπαγγέλλοντος εἰρήνην' — the εὐαγγελίζω+εἰρήνη combination is Isaianic-Nahum-feet-of-good-news imagery, applied to the apostolic-gospel-proclamation. The verse's anacoluthic-Greek (hanging accusative) is best parsed as 'The word which he sent...' anticipating or expanding v.37's ὑμεῖς οἴδατε. The 'Lord of all' climax (πάντων κύριος) is a high-Christological confession applying YHWH-kyrios-language of LXX to Jesus. Per uW figs-metaphor + figs-abstractnouns: 'sons of Israel' + 'peace' both concretized naturally in Thai. No hapax. No textual variant."
@@ -1366,7 +1366,7 @@
     "greek": "προσέταξεν δὲ αὐτοὺς ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ βαπτισθῆναι.τότε ἠρώτησαν αὐτὸν ἐπιμεῖναι ἡμέρας τινάς.",
     "bsb_english": "So he ordered that they be baptized in the name of Jesus Christ. Then they asked him to stay for a few days.",
     "translation": {
-      "thai": "แล้วเปโตรก็สั่งให้พวกเขารับบัพติศมาในพระนามของพระเยซูคริสต์ หลังจากนั้นพวกเขาก็ทูลขอให้เปโตรพักอยู่ที่นั่นหลายวัน",
+      "thai": "แล้วเปโตรก็สั่งให้พวกเขารับบัพติศมาในพระนามของพระเยซูคริสต์ หลังจากนั้นพวกเขาก็ขอให้เปโตรพักอยู่ที่นั่นหลายวัน",
       "thai_literal": null,
       "thai_summary": "การปิดเรื่องด้วยการ “พักอยู่หลายวัน” บ่งบอกถึงความสนิทสนมใหม่ที่เกิดขึ้นระหว่างเปโตรกับครัวเรือนของโครเนลิอัส — เปโตรได้รับประทานอาหารในบ้านของคนต่างชาติและพักอยู่ที่นั่น การกระทำนี้จะเป็นประเด็นที่พี่น้องในกรุงเยรูซาเล็มจะตำหนิเปโตรในกิจการ 11:3 “ท่านเข้าไปคบหากับคนที่ไม่ได้เข้าสุหนัตและรับประทานร่วมกับพวกเขา”",
       "key_decisions": [
@@ -1377,8 +1377,8 @@
         },
         {
           "greek": "ἠρώτησαν αὐτὸν ἐπιμεῖναι ἡμέρας τινάς",
-          "thai": "พวกเขาก็ทูลขอให้เปโตรพักอยู่ที่นั่นหลายวัน",
-          "rationale": "ἐρωτάω 'request' → ทูลขอ (request-politely; the Gentile-converts now address Peter with the apostolic-respect they now owe him as their-messenger-of-the-gospel). ἐπιμένω → พักอยู่ (stay-remain, locked from ACT 9:43 'ἐγένετο...ἡμέρας ἱκανὰς μεῖναι ἐν Ἰόππῃ → พักอยู่ในเมืองยัฟฟาหลายวัน'). The request marks the new-fellowship — they want ongoing instruction, and Peter's acceptance of the stay (ACT 11:3 will confirm he did-stay-eat-with-them) will be the charge against him at Jerusalem."
+          "thai": "พวกเขาก็ขอให้เปโตรพักอยู่ที่นั่นหลายวัน",
+          "rationale": "ขอให้ expresses an ordinary polite request to Peter."
         }
       ],
       "notes": "The chapter's narrative-conclusion: baptism performed + extended-stay requested. PHRASE LOCK ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ → ในพระนามของพระเยซูคริสต์ (ACT 2:38 precedent; RULES.md v0.5 multi-word Greek phrase lock). Per uW figs-explicit + figs-activepassive: implied-administrators + passive-to-active. The extended-stay detail sets up ACT 11:1-3 where Jerusalem-brethren will confront Peter over his fellowship-with-Gentiles — a controversy resolved only when Peter retells the full Cornelius-narrative at ACT 11:4-18. No hapax. No textual variant."

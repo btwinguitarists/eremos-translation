@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **2KI 25:4** (sim=0.15)
-  - Thai: แล้วกำแพงเมืองก็ถูกตีแตก แม้ชาวเคลเดียจะล้อมเมืองอยู่ ทหารทั้งปวงก็พากันหนีออกไปในเวลากลางคืนทางประตูระหว่างกำแพงสองชั้นข้างราชอุทยาน มุ่งหน้าไปทางอาราบาห์
-  - Back: Then the city was breached, and though the Chaldeans were around the city, all the men of war fled by night by way of the gate between the two walls beside the king’s garden, heading toward the Arabah.
+- **2KI 25:4** (sim=0.14)
+  - Thai: แล้วกำแพงเมืองก็ถูกตีแตก แม้ชาวเคลเดียจะล้อมเมืองอยู่ ทหารทั้งปวงก็พากันหนีออกไปในเวลากลางคืนทางประตูระหว่างกำแพงสองชั้นข้างราชอุทยาน ส่วนกษัตริย์เสด็จมุ่งหน้าไปทางอาราบาห์
+  - Back: Then the city was breached, and though the Chaldeans were around the city, all the men of war fled by night by way of the gate between the two walls beside the king’s garden. The king headed toward the Arabah.
   - BSB:  Then the city was breached; and though the Chaldeans had surrounded the city, all the men of war fled by night by way of the gate between the two walls near the king’s garden. They headed toward the Arabah,
 - **2KI 25:19** (sim=0.09)
   - Thai: และจากบรรดาผู้ที่ยังอยู่ในเมือง เขาได้คุมตัวขันทีผู้บังคับบัญชาเหล่าทหาร ที่ปรึกษาของกษัตริย์ห้าคนที่ยังอยู่ในเมือง อาลักษณ์ของแม่ทัพผู้เกณฑ์ราษฎรในแผ่นดิน และราษฎรอีกหกสิบคนที่พบในเมืองนั้น

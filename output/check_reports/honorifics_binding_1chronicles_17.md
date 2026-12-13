@@ -14,4 +14,4 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **1 Chronicles 17:23** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงกระทำตามที` — `…ได้รับการสถาปนาไว้เป็นนิตย์ ขอทรงกระทำตามที่ทรงสัญญาไว้…`
 - **1 Chronicles 17:23** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสัญญาไว้` — `…าไว้เป็นนิตย์ ขอทรงกระทำตามที่ทรงสัญญาไว้…`
 - **1 Chronicles 17:25** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างราชวง` — `…เผยแก่ผู้รับใช้ของพระองค์ว่าจะทรงสร้างราชวงศ์ให้แก่เขา ดังนั…`
-- **1 Chronicles 17:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงพอพระทัยที` — `…บัดนี้ ขอพระองค์ทรงพอพระทัยที่จะอวยพรวงศ์วานขอ…`
+- **1 Chronicles 17:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงพอพระทัยที` — `…บัดนี้ พระองค์ได้ทรงพอพระทัยที่จะอวยพรวงศ์วานขอ…`

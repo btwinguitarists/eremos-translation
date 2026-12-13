@@ -19,8 +19,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: We know where you live, namely where the throne of Satan is set up, and you hold fast to Our name. You have not denied your faith in Us, even in the days of Antipas, Our faithful witness, who was killed among you, where Satan dwells
   - BSB:  I know where you live, where the throne of Satan sits, yet you hold fast to My name. You did not deny your faith in Me, even in the days of My faithful witness Antipas, who was killed among you where Satan dwells.
 - **Revelation 2:14** (sim=0.03)
-  - Thai: แต่เรามีข้อกล่าวหาเจ้าเพียงเล็กน้อย คือ เจ้ามีบางคนที่นั่นยึดถือคำสอนของบาลาอัม ผู้ที่สอนบาลาคให้ตั้งสิ่งที่ทำให้สะดุดต่อหน้าบรรดาบุตรของอิสราเอล ให้กินสิ่งที่บูชารูปเคารพและล่วงประเวณี
-  - Back: But We have a small charge against you. You have some who hold the teaching of Balaam, who taught Balak to set a stumbling-block before the children of Israel, to eat what is sacrificed to idols and to commit sexual immorality
+  - Thai: แต่เรามีข้อกล่าวหาเจ้าสองสามข้อ คือ เจ้ามีบางคนที่นั่นยึดถือคำสอนของบาลาอัม ผู้ที่สอนบาลาคให้ตั้งสิ่งที่ทำให้สะดุดต่อหน้าบรรดาบุตรของอิสราเอล ให้กินสิ่งที่บูชารูปเคารพและล่วงประเวณี
+  - Back: But We have a few charges against you. You have some who hold the teaching of Balaam, who taught Balak to set a stumbling-block before the children of Israel, to eat what is sacrificed to idols and to commit sexual immorality
   - BSB:  But I have a few things against you, because some of you hold to the teaching of Balaam, who taught Balak to place a stumbling block before the Israelites so they would eat food sacrificed to idols and commit sexual immorality.
 
 ## Acceptable

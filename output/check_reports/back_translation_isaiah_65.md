@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Never again will there be an infant who lives only a few days, or an old man who does not complete his years; for the one who dies at a hundred will be considered a youth, and the one who falls short of a hundred will be considered cursed.
   - BSB:  No longer will a nursing infant live but a few days, or an old man fail to live out his years. For the youth will die at a hundred years, and he who fails to reach a hundred will be considered accursed.
 - **Isaiah 65:22** (sim=0.30)
-  - Thai: พวกเขาจะไม่สร้างเพื่อให้คนอื่นเข้าอยู่ จะไม่ปลูกเพื่อให้คนอื่นกิน เพราะวันเวลาของประชากรของเราจะเป็นเหมือนวันเวลาของต้นไม้ และผู้ที่เราเลือกสรรจะได้ชื่นใช้ผลงานแห่งมือของตนจนนาน
+  - Thai: พวกเขาจะไม่สร้างเพื่อให้คนอื่นเข้าอยู่ จะไม่ปลูกเพื่อให้คนอื่นกิน เพราะวันเวลาของประชากรของเราจะเป็นเหมือนวันเวลาของต้นไม้ และผู้ที่เราเลือกสรรจะได้ชื่นชมผลงานแห่งมือของตนไปอีกนาน
   - Back: They will not build for another to inhabit, nor plant for another to eat; for the days of my people will be like the days of a tree, and my chosen ones will long enjoy the work of their hands.
   - BSB:  No longer will they build houses for others to inhabit, nor plant for others to eat. For as is the lifetime of a tree, so will be the days of My people, and My chosen ones will fully enjoy the work of their hands.
 

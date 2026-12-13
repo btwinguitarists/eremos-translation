@@ -278,7 +278,7 @@
     "greek": "Διακόνους ὡσαύτως σεμνούς,μὴ διλόγους,μὴ οἴνῳ πολλῷ προσέχοντας,μὴ αἰσχροκερδεῖς,",
     "bsb_english": "Deacons likewise must be dignified, not double-tongued or given to much wine or greedy for money.",
     "translation": {
-      "thai": "เช่นเดียวกัน มัคนายกต้องเป็นผู้น่าเคารพ ไม่พูดสองลิ้น ไม่ติดเหล้า ไม่โลภในกำไรที่น่าอาย",
+      "thai": "เช่นเดียวกัน มัคนายกต้องเป็นผู้น่าเคารพ ไม่พูดสองลิ้น ไม่ดื่มเหล้าจัด ไม่โลภในกำไรที่น่าอาย",
       "key_decisions": [
         {
           "greek": "Διακόνους",
@@ -302,8 +302,8 @@
         },
         {
           "greek": "οἴνῳ πολλῷ προσέχοντας",
-          "thai": "ติดเหล้า",
-          "rationale": "The Greek warns against giving attention to much wine. The Thai ไม่ติดเหล้า expresses habitual attachment without a separate quantity word. Verse 3 has a different Greek expression, πάροινον, rendered ไม่ติดสุรา."
+          "thai": "ดื่มเหล้าจัด",
+          "rationale": "The phrase describes a habit of drinking large amounts. The explicit quantity distinguishes this from the expression in verse 3."
         },
         {
           "greek": "αἰσχροκερδεῖς",
@@ -468,7 +468,7 @@
     "greek": "οἱ γὰρ καλῶς διακονήσαντες βαθμὸν ἑαυτοῖς καλὸν περιποιοῦνται καὶ πολλὴν παρρησίαν ἐν πίστει τῇ ἐν Χριστῷ Ἰησοῦ.",
     "bsb_english": "For those who have served well as deacons acquire for themselves a high standing and great confidence in the faith that is in Christ Jesus.",
     "translation": {
-      "thai": "เพราะคนเหล่านั้นที่ได้ปฏิบัติหน้าที่มัคนายกอย่างดี ก็จะได้ตำแหน่งอันดีสำหรับตนเอง และความกล้าหาญอย่างยิ่งในความเชื่อที่อยู่ในพระเยซูคริสต์",
+      "thai": "เพราะคนเหล่านั้นที่ได้ปฏิบัติหน้าที่มัคนายกอย่างดี ก็จะได้ฐานะอันดีสำหรับตนเอง และความกล้าหาญอย่างยิ่งในความเชื่อที่อยู่ในพระเยซูคริสต์",
       "key_decisions": [
         {
           "greek": "διακονήσαντες (aor. act. ptcp)",
@@ -477,8 +477,8 @@
         },
         {
           "greek": "βαθμὸν...καλὸν (HAPAX)",
-          "thai": "ตำแหน่งอันดี",
-          "rationale": "HAPAX LEGOMENON. βαθμός = step, grade, rank, standing. Classical usage: step of a staircase, military rank. Metaphorically here: 'a good standing/position.' Debated meanings: (a) advancement in ecclesiastical rank (but no hierarchy evident in early church), (b) spiritual maturity / firm foothold in faith, (c) high esteem among the community. Majority view: 'good standing' (general reputation plus spiritual maturity). ตำแหน่งอันดี = 'a good standing/position' — preserves the ambiguity between reputation and spiritual advancement."
+          "thai": "ฐานะอันดี",
+          "rationale": "Good standing can include recognition in the community. The verse names no office to which the person advances."
         },
         {
           "greek": "περιποιοῦνται (pres. mid.)",
@@ -498,7 +498,7 @@
       ],
       "notes": "HAPAX: βαθμός (3:13). Classical meaning secure (step, rank). Interpretive ambiguity: whether the 'good standing' is ecclesial, spiritual, or reputational. Thai preserves generality. LEXICAL NOTE: παρρησία is a rich Pauline/Johannine term; rendered here ความกล้าหาญ but in other contexts may warrant different Thai (e.g., ความมั่นใจ for 'confidence before God').",
       "thai_literal": null,
-      "thai_summary": "คำว่า ‘ตำแหน่งดี’ (βαθμός) มีความหมายได้หลายนัย: ความก้าวหน้าในคริสตจักร การเจริญทางวิญญาณ หรือชื่อเสียงที่ดี เปาโลจงใจเขียนกว้าง ‘ความกล้าหาญในความเชื่อ’ (παρρησία) เป็นคำสำคัญในพันธสัญญาใหม่ — หมายถึงความกล้าพูดความจริงของพระเจ้าอย่างตรงไปตรงมา"
+      "thai_summary": "คำว่า ‘ฐานะอันดี’ (βαθμός) อาจหมายถึงการได้รับความนับถือหรือความก้าวหน้าในการรับใช้ ข้อนี้ไม่ได้ระบุตำแหน่งใหม่ แต่กล่าวถึงความกล้าหาญในความเชื่อควบคู่ไปด้วย"
     },
     "model": "claude-opus-4-6 (manual)"
   },
@@ -586,7 +586,7 @@
     "greek": "καὶ ὁμολογουμένως μέγα ἐστὶν τὸ τῆς εὐσεβείας μυστήριον·Ὃς ἐφανερώθη ἐν σαρκί,ἐδικαιώθη ἐν πνεύματι,ὤφθη ἀγγέλοις,ἐκηρύχθη ἐν ἔθνεσιν,ἐπιστεύθη ἐν κόσμῳ,ἀνελήμφθη ἐν δόξῃ.",
     "bsb_english": "By common confession, the mystery of godliness is great: He appeared in the flesh, was vindicated by the Spirit, was seen by angels, was proclaimed among the nations, was believed in throughout the world, was taken up in glory.",
     "translation": {
-      "thai": "และตามที่ยอมรับร่วมกัน ข้อล้ำลึกแห่งทางของพระเจ้านั้นยิ่งใหญ่นัก คือ พระองค์ทรงปรากฏในเนื้อหนัง ทรงได้รับการพิสูจน์โดยพระวิญญาณ ทรงปรากฏแก่เหล่าทูตสวรรค์ ทรงได้รับการประกาศในหมู่ประชาชาติ ทรงเป็นที่เชื่อในโลก ทรงถูกรับขึ้นสู่พระสิริ",
+      "thai": "และตามที่ยอมรับร่วมกัน ข้อล้ำลึกแห่งทางของพระเจ้านั้นยิ่งใหญ่นัก คือ พระองค์ทรงปรากฏในเนื้อหนัง ทรงได้รับการพิสูจน์ว่าชอบธรรมโดยพระวิญญาณ ทรงปรากฏแก่เหล่าทูตสวรรค์ ทรงได้รับการประกาศในหมู่ประชาชาติ ทรงเป็นที่เชื่อในโลก ทรงถูกรับขึ้นสู่พระสิริ",
       "key_decisions": [
         {
           "greek": "ὁμολογουμένως (HAPAX)",
@@ -610,8 +610,8 @@
         },
         {
           "greek": "ἐδικαιώθη ἐν πνεύματι",
-          "thai": "ทรงได้รับการพิสูจน์โดยพระวิญญาณ",
-          "rationale": "δικαιόω aor. pass. Not forensic 'justified' in the Pauline doctrinal sense, but 'vindicated/shown to be righteous' (cf. Matt 11:19, Luke 7:35, 1 Tim 3:16). ἐν πνεύματι likely (a) 'by the Spirit' (instrumental — Holy Spirit as agent of vindication, cf. Rom 1:4's resurrection declaration) rather than (b) 'in the realm of the spirit' (contrasting with σάρξ; cf. 1 Pet 3:18). Majority view: (a). โดยพระวิญญาณ = 'by the Spirit' — chooses (a) but can hold (b) as secondary."
+          "thai": "ทรงได้รับการพิสูจน์ว่าชอบธรรมโดยพระวิญญาณ",
+          "rationale": "The passive describes vindication, being shown to be righteous. The Spirit is understood as the agent. This second line answers the manifestation in flesh."
         },
         {
           "greek": "ὤφθη ἀγγέλοις",

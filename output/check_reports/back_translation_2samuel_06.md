@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And it was told to King David, saying, 'The LORD has blessed the house of Obed-edom and all that belongs to him, because of the ark of God.' And David went and brought up the ark of God from the house of Obed-edom into the City of David with rejoicing.
   - BSB:  Now it was reported to King David, “The LORD has blessed the house of Obed-edom and all that belongs to him, because of the ark of God.” So David went and had the ark of God brought up from the house of Obed-edom into the City of David with rejoicing.
 - **2SA 6:20** (sim=0.07)
-  - Thai: และดาวิดกลับมาเพื่ออวยพรครัวเรือนของเขา และมีคาลบุตรหญิงของซาอูลออกมาพบดาวิดและพูดว่า “กษัตริย์ของอิสราเอลได้ทำให้ตนเองมีเกียรติมากในวันนี้อย่างไร ที่เปิดเผยตัวเองในวันนี้ในตาของสาวรับใช้ของข้ารับใช้ของเขา เหมือนผู้ที่ต่ำต้อยจะเปิดเผยตัวเอง!”
+  - Thai: และดาวิดกลับมาเพื่ออวยพรครัวเรือนของเขา และมีคาลบุตรหญิงของซาอูลออกมาพบดาวิดและพูดว่า “กษัตริย์ของอิสราเอลช่างมีเกียรติยิ่งนักในวันนี้ ที่เผยเรือนร่างของตนในวันนี้ในตาของสาวรับใช้ของข้ารับใช้ของเขา เหมือนผู้ที่ต่ำต้อยจะเผยเรือนร่างของตน!”
   - Back: And David returned to bless his house. And Michal daughter of Saul went out to meet David, and said, 'How honorable today the king of Israel has been — who exposed himself today in the eyes of the maidservants of his servants, as one of the empty ones would shamelessly expose himself!'
   - BSB:  When David returned home to bless his own household, Saul’s daughter Michal came out to meet him. “How the king of Israel has distinguished himself today!” she said. “He has uncovered himself today in the sight of the maidservants of his subjects, like a vulgar person would do.”
 

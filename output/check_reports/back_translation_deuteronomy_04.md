@@ -35,7 +35,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Or has any god tried to come and take for himself a nation from the midst of another nation, by trials, by signs and by wonders, and by war, and by a strong hand, and by an outstretched arm, and by great terrors, according to all that the Lord your God did for you in Egypt before your eyes?
   - BSB:  Or has any god tried to take as his own a nation out of another nation—by trials, signs, wonders, and war, by a strong hand and an outstretched arm, and by great terrors—as the LORD your God did for you in Egypt before your eyes?
 - **DEU 4:40** (sim=0.34)
-  - Thai: จงรักษาข้อกำหนดและบัญญัติของพระองค์ที่ข้าพเจ้ากำลังให้แก่เจ้าในวันนี้ เพื่อเจ้าและบุตรของเจ้าหลังจากเจ้าจะรุ่งเรือง และเพื่อเจ้าจะมีชีวิตยาวนานในแผ่นดินที่องค์พระผู้เป็นเจ้าพระเจ้าของเจ้าทรงประทานให้เจ้าตลอดไป”
+  - Thai: จงรักษาข้อกำหนดและบัญญัติของพระองค์ที่ข้าพเจ้ากำลังให้แก่เจ้าในวันนี้ เพื่อเจ้าและบุตรของเจ้าหลังจากเจ้าจะรุ่งเรือง และเพื่อเจ้าจะมีชีวิตยาวนานในแผ่นดินที่องค์พระผู้เป็นเจ้าพระเจ้าของเจ้าทรงประทานให้เจ้าตลอดไป
   - Back: And you shall keep His statutes and His commandments that I am commanding you today, so that it may go well with you and with your sons after you, and so that you may prolong days upon the ground that the Lord your God is giving you, all the days.
   - BSB:  Keep His statutes and commandments, which I am giving you today, so that you and your children after you may prosper, and that you may live long in the land that the LORD your God is giving you for all time.”
 - **DEU 4:46** (sim=0.15)

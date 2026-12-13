@@ -376,8 +376,8 @@
     "greek": "Σίμωνα ὃν καὶ ὠνόμασεν Πέτρον καὶ Ἀνδρέαν τὸν ἀδελφὸν αὐτοῦ καὶ Ἰάκωβον καὶ Ἰωάννην καὶ Φίλιππον καὶ Βαρθολομαῖον",
     "bsb_english": "Simon, whom He named Peter, and his brother Andrew; James and John; Philip and Bartholomew;",
     "translation": {
-      "thai": "คือซีโมนซึ่งพระองค์ทรงตั้งชื่อว่าเปโตร อันดรูว์น้องชายของเขา ยากอบและยอห์น ฟีลิปและบารโธโลมิว",
-      "thai_literal": "ซีโมน ผู้ซึ่ง และ ได้ทรงตั้งชื่อ เปโตร และ อันดรูว์ ทั้งหลาย น้องชาย ของเขา และ ยากอบ และ ยอห์น และ ฟีลิป และ บารโธโลมิว",
+      "thai": "คือซีโมนซึ่งพระองค์ทรงตั้งชื่อว่าเปโตร อันดรูว์ซึ่งเป็นพี่น้องกับซีโมน ยากอบและยอห์น ฟีลิปและบารโธโลมิว",
+      "thai_literal": "ซีโมน ผู้ซึ่ง และ ได้ทรงตั้งชื่อ เปโตร และ อันดรูว์ พี่น้องชาย ของเขา และ ยากอบ และ ยอห์น และ ฟีลิป และ บารโธโลมิว",
       "thai_summary": null,
       "key_decisions": [
         {
@@ -387,8 +387,8 @@
         },
         {
           "greek": "Ἀνδρέαν τὸν ἀδελφὸν αὐτοῦ",
-          "thai": "อันดรูว์น้องชายของเขา",
-          "rationale": "Ἀνδρέας → อันดรูว์ (glossary-established MAT 10:2 family, Thai Christian standard). ἀδελφός in this pairing context → น้องชาย following MAT 10:2 convention (Peter treated as elder-brother per tradition)."
+          "thai": "อันดรูว์ซึ่งเป็นพี่น้องกับซีโมน",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         },
         {
           "greek": "Ἰάκωβον καὶ Ἰωάννην καὶ Φίλιππον καὶ Βαρθολομαῖον",
@@ -406,8 +406,8 @@
     "greek": "καὶ Μαθθαῖον καὶ Θωμᾶν καὶ Ἰάκωβον Ἁλφαίου καὶ Σίμωνα τὸν καλούμενον Ζηλωτὴν",
     "bsb_english": "Matthew and Thomas; James son of Alphaeus and Simon called the Zealot;",
     "translation": {
-      "thai": "มัทธิวและโธมัส ยากอบบุตรอัลเฟอัส และซีโมนที่เรียกว่าผู้คลั่งศาสนา",
-      "thai_literal": "และ มัทธิว และ โธมัส และ ยากอบ ของอัลเฟอัส และ ซีโมน ทั้งหลาย ผู้ที่ถูกเรียก ผู้คลั่งศาสนา",
+      "thai": "มัทธิวและโธมัส ยากอบบุตรอัลเฟอัส และซีโมนที่เรียกว่าเศโลเท",
+      "thai_literal": "และ มัทธิว และ โธมัส และ ยากอบ ของอัลเฟอัส และ ซีโมน ผู้ที่ถูกเรียก เศโลเท",
       "thai_summary": null,
       "key_decisions": [
         {
@@ -422,8 +422,8 @@
         },
         {
           "greek": "Σίμωνα τὸν καλούμενον Ζηλωτὴν",
-          "thai": "ซีโมนที่เรียกว่าผู้คลั่งศาสนา",
-          "rationale": "Luke gives Simon a Greek epithet meaning “zealous one.” Acts 1:13 again calls him Simon the Zealot. The Thai uses ผู้คลั่งศาสนา for the epithet. His political affiliation cannot be established from it."
+          "thai": "ซีโมนที่เรียกว่าเศโลเท",
+          "rationale": "Luke gives Simon a Greek epithet meaning “zealous one.” Acts 1:13 again calls him Simon the Zealot. The Thai uses เศโลเท for the epithet. His political affiliation cannot be established from it."
         }
       ],
       "notes": "Simon bears the epithet Ζηλωτής here and in Acts 1:13. Matthew 10:4 and Mark 3:18 use Καναναῖος. The epithet distinguishes this Simon from Simon Peter, but it does not establish affiliation with an organized political party."
@@ -606,9 +606,9 @@
     "greek": "Μακάριοί ἐστε ὅταν μισήσωσιν ὑμᾶς οἱ ἄνθρωποι,καὶ ὅταν ἀφορίσωσιν ὑμᾶς καὶ ὀνειδίσωσιν καὶ ἐκβάλωσιν τὸ ὄνομα ὑμῶν ὡς πονηρὸν ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου·",
     "bsb_english": "Blessed are you when people hate you, and when they exclude you and insult you and reject your name as evil because of the Son of Man.",
     "translation": {
-      "thai": "พวกท่านเป็นสุข เมื่อคนทั้งหลายเกลียดชังพวกท่าน เมื่อเขากีดกันพวกท่าน เย้ยเหยียดพวกท่าน และถอนชื่อพวกท่านออกเป็นชื่อชั่วร้าย เพราะเหตุแห่งบุตรมนุษย์",
-      "thai_literal": "เป็นสุข พวกท่านเป็น เมื่อใด พวกเขาจะเกลียด พวกท่าน ทั้งหลาย มนุษย์ และ เมื่อใด พวกเขาจะกีดกัน พวกท่าน และ พวกเขาจะเย้ยเหยียด และ พวกเขาจะถอน ทั้งหลาย ชื่อ ของพวกท่าน ดัง ชั่วร้าย เพราะเหตุ ของบุตร ของมนุษย์",
-      "thai_summary": "วาทะแห่งความสุขข้อที่ 4 — ยาวที่สุดและเน้นที่การถูกข่มเหงเพราะติดตามพระเยซู มีการกระทำสี่อย่างที่พระเยซูทรงระบุ (1) เกลียดชัง (2) กีดกัน — อาจหมายถึงการขับออกจากธรรมศาลา (ยน 9:22; 12:42; 16:2) (3) เย้ยเหยียด (4) ถอนชื่อ “ถอนชื่อ” เป็นสำนวนฮีบรูหมายถึงการทำให้ชื่อเสียงเสียหายหรือการประกาศห้ามใช้ชื่อนั้น “เพราะเหตุแห่งบุตรมนุษย์” (ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου) เป็นเครื่องหมายสำคัญ — การข่มเหงที่ได้พระพรคือเฉพาะการข่มเหงเพราะติดตามพระเยซู ไม่ใช่เพราะความผิดของเราเอง",
+      "thai": "พวกท่านเป็นสุข เมื่อคนทั้งหลายเกลียดชังพวกท่าน เมื่อเขากีดกันพวกท่าน เย้ยเหยียดพวกท่าน และรังเกียจชื่อของพวกท่านว่าเป็นชื่อชั่วร้าย เพราะเหตุแห่งบุตรมนุษย์",
+      "thai_literal": "เป็นสุข พวกท่านเป็น เมื่อใด พวกเขาจะเกลียด พวกท่าน ทั้งหลาย มนุษย์ และ เมื่อใด พวกเขาจะกีดกัน พวกท่าน และ พวกเขาจะเย้ยเหยียด และ พวกเขาจะขับออก ชื่อ ของพวกท่าน ดัง ชั่วร้าย เพราะเหตุ ของบุตร ของมนุษย์",
+      "thai_summary": "วาทะแห่งความสุขข้อที่ 4 — ยาวที่สุดและเน้นที่การถูกข่มเหงเพราะติดตามพระเยซู มีการกระทำสี่อย่างที่พระเยซูทรงระบุ (1) เกลียดชัง (2) กีดกัน — อาจหมายถึงการขับออกจากธรรมศาลา (ยน 9:22; 12:42; 16:2) (3) เย้ยเหยียด (4) รังเกียจแม้แต่ชื่อของพวกท่านว่าเป็นชื่อชั่วร้าย “เพราะเหตุแห่งบุตรมนุษย์” (ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου) เป็นเครื่องหมายสำคัญ — การข่มเหงที่ได้พระพรคือเฉพาะการข่มเหงเพราะติดตามพระเยซู ไม่ใช่เพราะความผิดของเราเอง",
       "key_decisions": [
         {
           "greek": "Μακάριοί ἐστε ὅταν μισήσωσιν ὑμᾶς οἱ ἄνθρωποι",
@@ -622,8 +622,8 @@
         },
         {
           "greek": "ἐκβάλωσιν τὸ ὄνομα ὑμῶν ὡς πονηρὸν",
-          "thai": "ถอนชื่อพวกท่านออกเป็นชื่อชั่วร้าย",
-          "rationale": "Per uW figs-metonymy: ὄνομα ('name') = reputation/standing. ἐκβάλλω ὡς πονηρόν = throw-out-as-evil = strip-of-reputation / publicly-denounce. Thai 'ถอนชื่อ...ออกเป็นชื่อชั่วร้าย' preserves the casting-out-of-the-name imagery. Hebraic idiom (cf. DEU 22:14 where slandering-a-name is a legal-offense). Preferred over flattening to 'ใส่ร้าย' (slander) which loses the name-as-identity-cast-out image."
+          "thai": "รังเกียจชื่อของพวกท่านว่าเป็นชื่อชั่วร้าย",
+          "rationale": "The name stands for public reputation. People reject it as evil, without any stated list or register."
         },
         {
           "greek": "ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου",
@@ -731,14 +731,14 @@
     "greek": "Οὐαὶ ὅταν καλῶς ὑμᾶς εἴπωσιν πάντες οἱ ἄνθρωποι,κατὰ τὰ αὐτὰ γὰρ ἐποίουν τοῖς ψευδοπροφήταις οἱ πατέρες αὐτῶν.",
     "bsb_english": "Woe to you when all men speak well of you, for their fathers treated the false prophets in the same way.",
     "translation": {
-      "thai": "วิบัติแก่พวกท่าน เมื่อคนทั้งหลายกล่าวชมเชยพวกท่าน เพราะบรรพบุรุษของเขาทั้งหลายก็ได้กระทำเช่นนั้นต่อบรรดาผู้เผยพระวจนะเท็จ",
-      "thai_literal": "วิบัติ เมื่อใด ดี พวกท่าน พวกเขาจะกล่าว ทั้งหลาย ทั้งหลาย มนุษย์ ตาม ทั้งหลาย เดียวกัน เพราะ พวกเขาได้กระทำ แก่ผู้เผยพระวจนะเท็จทั้งหลาย ทั้งหลาย บรรพบุรุษ ของพวกเขา",
+      "thai": "วิบัติแก่พวกท่าน เมื่อทุกคนกล่าวชมเชยพวกท่าน เพราะบรรพบุรุษของเขาทั้งหลายก็ได้กระทำเช่นนั้นต่อบรรดาผู้เผยพระวจนะเท็จ",
+      "thai_literal": "วิบัติ เมื่อใด ดี พวกท่าน พวกเขาจะกล่าว ทั้งหมด มนุษย์ ตาม ทั้งหลาย เดียวกัน เพราะ พวกเขาได้กระทำ แก่ผู้เผยพระวจนะเท็จทั้งหลาย ทั้งหลาย บรรพบุรุษ ของพวกเขา",
       "thai_summary": "ข้อนี้คือภาพสะท้อนของข้อ 23 — ข้อ 23 ให้พระพรแก่ผู้ถูกข่มเหง (ดั่งบรรพบุรุษข่มเหงผู้เผยพระวจนะแท้) ข้อ 26 ทำนายวิบัติแก่ผู้ได้รับคำชมจากทุกคน (ดั่งบรรพบุรุษชมเชยผู้เผยพระวจนะเท็จ) การได้รับคำยกย่องจากคนทุกกลุ่มเป็นสัญญาณอันตราย — ความจริงของพระเจ้าย่อมสร้างศัตรูเสมอ ผู้เผยพระวจนะเท็จ (เช่น ในรัชสมัยอาหับ — 1กษ 18:19-40) ได้รับความนิยมเพราะทำนายสิ่งที่ผู้ฟังอยากได้ยิน",
       "key_decisions": [
         {
           "greek": "καλῶς ὑμᾶς εἴπωσιν πάντες οἱ ἄνθρωποι",
-          "thai": "คนทั้งหลายกล่าวชมเชยพวกท่าน",
-          "rationale": "Per uW figs-hyperbole: πάντες here IS hyperbolic (generalization-for-emphasis — not literal 'every single person'). Thai 'คนทั้งหลาย' naturally hyperbolic. καλῶς εἶπον = 'speak-well-of' → ชมเชย (praise/flatter). Per uW figs-gendernotations: οἱ ἄνθρωποι here is generic 'people' not just 'men.' Thai 'คน' is naturally gender-inclusive."
+          "thai": "ทุกคนกล่าวชมเชยพวกท่าน",
+          "rationale": "Per uW figs-hyperbole: πάντες here IS hyperbolic (generalization-for-emphasis — not literal 'every single person'). Thai ทุกคน retains the universal expression. καλῶς εἶπον = 'speak-well-of' → ชมเชย (praise/flatter). Per uW figs-gendernotations: οἱ ἄνθρωποι here is generic 'people' not just 'men.' Thai 'คน' is naturally gender-inclusive."
         },
         {
           "greek": "ψευδοπροφήταις",

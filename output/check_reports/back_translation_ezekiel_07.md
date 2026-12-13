@@ -11,8 +11,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **Ezekiel 7:13** (sim=0.22)
-  - Thai: เพราะผู้ขายจะไม่ได้สิ่งที่ขายไปกลับคืนมาตราบที่ทั้งสองยังมีชีวิตอยู่ ด้วยว่านิมิตที่เกี่ยวกับฝูงชนทั้งหมดนั้นจะไม่ถูกยกเลิก และเพราะความผิดบาปของตน จะไม่มีผู้ใดรักษาชีวิตของตนไว้ได้
-  - Back: For the seller will not get back what he sold while both remain alive, for the vision concerning the whole multitude will not be revoked; and because of his iniquity, no one will preserve his life.
+  - Thai: เพราะผู้ขายจะไม่ได้สิ่งที่ขายไปกลับคืนมา แม้ทั้งสองฝ่ายจะยังมีชีวิตอยู่ ด้วยว่านิมิตที่เกี่ยวกับฝูงชนทั้งหมดนั้นจะไม่ถูกยกเลิก และเพราะความผิดบาปของตน จะไม่มีผู้ใดรักษาชีวิตของตนไว้ได้
+  - Back: For the seller will not get back what he sold even if both remain alive, for the vision concerning the whole multitude will not be revoked; and because of his iniquity, no one will preserve his life.
   - BSB:  The seller will surely not recover what he sold while both remain alive. For the vision concerning the whole multitude will not be revoked, and because of their iniquity, not one of them will preserve his life.
 
 ## Acceptable

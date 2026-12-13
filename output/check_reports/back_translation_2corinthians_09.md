@@ -11,8 +11,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **2 Corinthians 9:5** (sim=0.05)
-  - Thai: ดังนั้น ข้าพเจ้าจึงเห็นว่าจำเป็นต้องขอร้องพี่น้องเหล่านั้นให้ไปหาพวกท่านล่วงหน้า เพื่อจัดเตรียมพระพรที่พวกท่านได้สัญญาไว้ก่อน เพื่อให้พระพรนี้พร้อมในลักษณะของพระพร ไม่ใช่ในลักษณะของการบีบบังคับเพราะใจโลภ
-  - Back: Therefore, I considered it necessary to ask the brothers to go to you in advance, in order to prepare in advance the blessing which you had previously promised, so that this blessing would be prepared in the manner of a blessing, and not in the manner of forced extortion through greed.
+  - Thai: ดังนั้น ข้าพเจ้าจึงเห็นว่าจำเป็นต้องขอร้องพี่น้องเหล่านั้นให้ไปหาพวกท่านล่วงหน้า เพื่อจัดเตรียมของถวายที่พวกท่านได้สัญญาไว้ก่อน เพื่อให้ของถวายนี้พร้อมเป็นการให้ด้วยใจกว้าง ไม่ใช่เป็นการให้เพราะถูกบีบบังคับด้วยความโลภ
+  - Back: Therefore, I considered it necessary to ask the brothers to go to you in advance, in order to prepare in advance the gift which you had previously promised, so that this gift would be ready as an act of generosity, and not in the manner of forced extortion through greed.
   - BSB:  So I thought it necessary to urge the brothers to visit you beforehand and make arrangements for the generous gift you had promised. This way, your gift will be prepared generously and not begrudgingly.
 - **2 Corinthians 9:13** (sim=0.17)
   - Thai: โดยบทพิสูจน์ของการรับใช้นี้ พวกเขาจะถวายเกียรติแด่พระเจ้า เพราะการเชื่อฟังในการกล่าวยอมรับข่าวประเสริฐของพระคริสต์ของพวกท่าน และเพราะความเอื้อเฟื้อในการมีส่วนร่วมของพวกท่านต่อพวกเขาและต่อทุกคน

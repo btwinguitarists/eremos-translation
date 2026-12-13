@@ -27,5 +27,5 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **Psalms 89:46** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงตัดวันเวลา` — `…พระองค์ทรงตัดวันเวลาแห่งวัยหนุ่มของเข…`
 - **Psalms 89:46** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงคลุมเขาไว้` — `…ห่งวัยหนุ่มของเขาให้สั้นลง และทรงคลุมเขาไว้ด้วยความอับอาย เซ…`
 - **Psalms 89:48** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงระลึกว่าช่` — `…ขอทรงระลึกว่าช่วงชีวิตของข้าพระอ…`
-- **Psalms 89:48** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างมนุษย` — `…งข้าพระองค์สั้นเพียงใด พระองค์ทรงสร้างมนุษย์ทั้งปวงมาอย่างไร…`
+- **Psalms 89:48** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างมนุษย` — `…งข้าพระองค์สั้นเพียงใด พระองค์ทรงสร้างมนุษย์ทั้งปวงมาเพื่อคว…`
 - **Psalms 89:50** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงปฏิญาณต่อด` — `…นนั้นอยู่ที่ไหน ซึ่งพระองค์ได้ทรงปฏิญาณต่อดาวิดด้วยความซื่อส…`

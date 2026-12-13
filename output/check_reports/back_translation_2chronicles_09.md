@@ -5,13 +5,17 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 - Verses checked: 31
 - Missing back-translations: **0**
 - Flagged (low similarity AND no rationale): **0**
-- Low similarity but with rationale: 2
-- Acceptable similarity: 29
+- Low similarity but with rationale: 3
+- Acceptable similarity: 28
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
+- **2 Chronicles 9:4** (sim=0.27)
+  - Thai: อาหารบนโต๊ะเสวย ที่นั่งของบรรดาข้าราชบริพาร การปรนนิบัติและเครื่องแต่งกายของมหาดเล็ก พนักงานเชิญถ้วยเสวยและเครื่องแต่งกายของพวกเขา และทางขึ้นที่ทรงใช้เสด็จขึ้นไปยังพระนิเวศขององค์พระผู้เป็นเจ้า พระนางก็แทบสิ้นสติ
+  - Back: the food of his table, the seating of his officials, the service and attire of his attendants, his cupbearers and their attire, and the ascent by which he went up to the house of the LORD, there was no more spirit in her.
+  - BSB:  the food at his table, the seating of his servants, the service and attire of his attendants, the attire of his cupbearers, and the burnt offerings he presented at the house of the LORD, it took her breath away.
 - **2 Chronicles 9:11** (sim=0.30)
-  - Thai: กษัตริย์ทรงใช้ไม้อัลกุมทำเป็นขั้นบันไดสำหรับพระนิเวศขององค์พระผู้เป็นเจ้าและพระราชวัง ทั้งทำพิณเขาคู่และพิณใหญ่สำหรับนักร้อง ไม่เคยมีสิ่งใดเหมือนเช่นนี้ปรากฏในแผ่นดินยูดาห์มาก่อน
+  - Thai: กษัตริย์ทรงใช้ไม้อัลกุมทำเป็นขั้นบันไดสำหรับพระนิเวศขององค์พระผู้เป็นเจ้าและพระราชวัง ทั้งทำพิณเขาคู่และพิณใหญ่สำหรับนักร้อง ไม่เคยมีสิ่งใดเหมือนเช่นนี้ปรากฏในแผ่นดินยูดาห์มาก่อน)
   - Back: The king used the algum wood to make steps for the house of the LORD and for the royal palace, and lyres and harps for the singers; nothing like them had been seen before in the land of Judah.)
   - BSB:  The king made the algum wood into steps for the house of the LORD and for the king’s palace, and into lyres and harps for the singers. Never before had anything like them been seen in the land of Judah.)
 - **2 Chronicles 9:29** (sim=0.30)
@@ -21,4 +25,4 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## Acceptable
 
-29 verses passed the similarity threshold without issue.
+28 verses passed the similarity threshold without issue.

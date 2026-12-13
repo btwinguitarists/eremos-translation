@@ -19,8 +19,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Say to them, the Lord GOD says this: Behold, I will take the Israelites out of the nations to which they have gone, gather them from all around, and bring them into their own land.
   - BSB:  you are to tell them that this is what the Lord GOD says: ‘I will take the Israelites out of the nations to which they have gone, and I will gather them from all around and bring them into their own land.
 - **Ezekiel 37:23** (sim=0.30)
-  - Thai: พวกเขาจะไม่ทำตัวเป็นมลทินด้วยรูปเคารพ ด้วยสิ่งน่าสะอิดสะเอียน หรือด้วยการละเมิดใด ๆ ของพวกเขาอีกต่อไป เราจะช่วยพวกเขาให้รอดจากการกลับกลอกทั้งสิ้นที่พวกเขาได้ทำบาป และเราจะชำระพวกเขาให้สะอาด พวกเขาจะเป็นประชากรของเรา และเราจะเป็นพระเจ้าของพวกเขา
-  - Back: They will no longer defile themselves with their idols, their detestable things, or any of their transgressions. I will save them from all the apostasies by which they sinned, and I will cleanse them. They will be My people, and I will be their God.
+  - Thai: พวกเขาจะไม่ทำตัวเป็นมลทินด้วยรูปเคารพ ด้วยสิ่งน่าสะอิดสะเอียน หรือด้วยการละเมิดใด ๆ ของพวกเขาอีกต่อไป เราจะช่วยพวกเขาให้รอดจากทุกแห่งที่พวกเขาเคยอาศัยและทำบาป และเราจะชำระพวกเขาให้สะอาด พวกเขาจะเป็นประชากรของเรา และเราจะเป็นพระเจ้าของพวกเขา
+  - Back: They will no longer defile themselves with their idols, their detestable things, or any of their transgressions. I will save them from all the places where they lived and sinned, and I will cleanse them. They will be My people, and I will be their God.
   - BSB:  They will no longer defile themselves with their idols or detestable images, or with any of their transgressions. I will save them from all their apostasies by which they sinned, and I will cleanse them. Then they will be My people, and I will be their God.
 
 ## Acceptable

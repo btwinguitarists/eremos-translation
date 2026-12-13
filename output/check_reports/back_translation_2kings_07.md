@@ -15,8 +15,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Elisha said, “Hear the word of the LORD! Thus says the LORD: ‘About this time tomorrow, at the gate of Samaria, a seah of fine flour will sell for a shekel and two seahs of barley for a shekel.’”
   - BSB:  Then Elisha said, “Hear the word of the LORD! This is what the LORD says: ‘About this time tomorrow at the gate of Samaria, a seah of fine flour will sell for a shekel, and two seahs of barley will sell for a shekel.’”
 - **2KI 7:13** (sim=0.19)
-  - Thai: ข้าราชการคนหนึ่งทูลว่า “ขอให้คนเอาม้าที่เหลืออยู่ในเมืองห้าตัวไปดูเถิด ม้าเหล่านั้นก็คงเป็นเหมือนคนอิสราเอลทั้งหมดที่เหลืออยู่ในเมือง ซึ่งกำลังจะพินาศอยู่แล้ว ขอให้เราส่งคนไปดูให้รู้แน่”
-  - Back: One of his servants said, “Please let some men take five of the horses that remain in the city—they will fare no worse than all the Israelites left here who are about to perish—and let us send them to find out.”
+  - Thai: ข้าราชการคนหนึ่งทูลว่า “ขอให้คนเอาม้าที่เหลืออยู่ในเมืองห้าตัวไปเถิด ม้าเหล่านั้นก็เหมือนคนอิสราเอลทั้งหมดที่ยังเหลืออยู่ในเมือง และก็เหมือนคนอิสราเอลทั้งหมดที่พินาศไปแล้ว ขอให้เราส่งคนไปดูให้รู้แน่”
+  - Back: One of his servants said, “Please let some men take five of the horses that remain in the city—they are like all the Israelites still left here and like all the Israelites who have already perished—and let us send them to find out.”
   - BSB:  But one of his servants replied, “Please, have scouts take five of the horses that remain in the city. Their plight will be no worse than all the Israelites who are left here. You can see that all the Israelites here are doomed. So let us send them and find out.”
 
 ## Acceptable

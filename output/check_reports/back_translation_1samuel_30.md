@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And he brought him down, and behold, they were spread out over the face of all the land, eating and drinking and celebrating with all the great plunder that they had taken from the land of the Philistines and from the land of Judah.
   - BSB:  So he led David down, and there were the Amalekites spread out over all the land, eating, drinking, and celebrating the great amount of plunder they had taken from the land of the Philistines and the land of Judah.
 - **1SA 30:22** (sim=0.05)
-  - Thai: และทุกชายชั่วและเบลียัลในบรรดาคนที่ไปกับดาวิดตอบและพูดว่า “เพราะพวกเขาไม่ได้ไปกับพวกเรา พวกเราจะไม่แบ่งของปล้นที่พวกเราได้กู้กลับมาให้พวกเขา ยกเว้นแต่ละคนสามารถเอาภรรยาและบุตรของตน และจงให้พวกเขาขับและไป”
+  - Thai: และชายชั่วช้าเลวทรามทุกคนในบรรดาคนที่ไปกับดาวิดตอบและพูดว่า “เพราะพวกเขาไม่ได้ไปกับพวกเรา พวกเราจะไม่แบ่งของปล้นที่พวกเราได้กู้กลับมาให้พวกเขา ให้แต่ละคนรับไปได้เพียงภรรยาและบุตรของตน แล้วพาไปเสีย”
   - Back: And every wicked and worthless man of the men who had gone with David answered and said, 'Because they did not go with us, we will not give to them from the plunder we rescued, except each man's wife and his children, that they may lead them away and go.'
   - BSB:  but all the wicked and worthless men among those who had gone with David said, “Because they did not go with us, we will not share with them the plunder we recovered, except for each man’s wife and children. They may take them and go.”
 

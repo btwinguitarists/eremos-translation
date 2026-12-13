@@ -3,7 +3,7 @@
 Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 - Hard fails: **0**
-- Warnings: 23
+- Warnings: 24
 
 ## ⚠ Warnings
 
@@ -14,6 +14,7 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **2KI 21:3** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างเสาอา` — `…ม่ ทรงตั้งแท่นบูชาแก่พระบาอัล ทรงสร้างเสาอาเชราห์เหมือนอย่าง…`
 - **2KI 21:4** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างแท่นบ` — `…มนัสเสห์ยังทรงสร้างแท่นบูชาขึ้นในพระนิเวศ…`
 - **2KI 21:5** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสร้างแท่นบ` — `…พระองค์ทรงสร้างแท่นบูชาแก่บริวารแห่งฟ…`
+- **2KI 21:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำโอรสของพ` — `…พระองค์ทรงนำโอรสของพระองค์ผ่านไฟ ทรงเ…`
 - **2KI 21:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงปรึกษาคนทร` — `…ทรงเล่นคาถาอาคมและการทำนาย และทรงปรึกษาคนทรงและหมอผี พระองค์…`
 - **2KI 21:6** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำสิ่งชั่ว` — `…ทรงปรึกษาคนทรงและหมอผี พระองค์ทรงทำสิ่งชั่วร้ายมากมายในสายพร…`
 - **2KI 21:7** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำรูปสลักเ` — `…มนัสเสห์ยังทรงนำรูปสลักเสาอาเชราห์ที่ทรงส…`

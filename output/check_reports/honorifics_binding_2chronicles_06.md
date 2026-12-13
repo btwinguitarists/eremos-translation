@@ -29,7 +29,7 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 - **2 Chronicles 6:26** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงลงโทษพวกเข` — `… และหันจากบาปของตนเมื่อพระองค์ทรงลงโทษพวกเขา…`
 - **2 Chronicles 6:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสดับจากฟ้า` — `…ขอทรงสดับจากฟ้าสวรรค์ ทรงอภัยบาป…`
 - **2 Chronicles 6:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงอภัยบาปของ` — `…ขอทรงสดับจากฟ้าสวรรค์ ทรงอภัยบาปของผู้รับใช้ของพระอง…`
-- **2 Chronicles 6:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสอนทางที่ด` — `…ออิสราเอลประชากรของพระองค์ โดยทรงสอนทางที่ดีที่พวกเขาควรดำเน…`
+- **2 Chronicles 6:27** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสอนทางที่ด` — `…ประชากรของพระองค์ เพราะพระองค์ทรงสอนทางที่ดีที่พวกเขาควรดำเน…`
 - **2 Chronicles 6:30** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงสดับจากฟ้า` — `…ขอทรงสดับจากฟ้าสวรรค์ที่ประทับขอ…`
 - **2 Chronicles 6:30** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงอภัย` — `…กฟ้าสวรรค์ที่ประทับของพระองค์ ทรงอภัย และประทานแก่แต่ละคนตาม…`
 - **2 Chronicles 6:30** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทราบใจของเ` — `…ิทั้งสิ้นของเขา ผู้ซึ่งพระองค์ทรงทราบใจของเขา (เพราะพระองค์ผ…`

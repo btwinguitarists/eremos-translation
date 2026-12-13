@@ -56,19 +56,19 @@
     "greek": "ἄστοργοι,ἄσπονδοι,διάβολοι,ἀκρατεῖς,ἀνήμεροι,ἀφιλάγαθοι,",
     "bsb_english": "unloving, unforgiving, slanderous, without self-control, brutal, without love of good,",
     "translation": {
-      "thai": "ปราศจากความรักทางสายเลือด ไม่ยอมประนีประนอม ใส่ร้าย ขาดการบังคับตน ดุร้าย เกลียดความดี",
+      "thai": "ปราศจากความรักในครอบครัว ไม่ยอมประนีประนอม ใส่ร้าย ขาดการบังคับตน ดุร้าย ไม่รักความดี",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "ἄστοργοι",
-          "thai": "ปราศจากความรักทางสายเลือด",
-          "rationale": "ἄστοργος → ปราศจากความรักทางสายเลือด (without-natural-affection). The α-privative + στοργή (familial-affection / blood-love). Corpus-precedent ROM 1:31. στοργή = the love-of-kin specifically (vs. ἀγάπη = self-giving-love, φιλία = friendship-love, ἔρως = romantic-love). Thai ‘ความรักทางสายเลือด’ captures the family-affection specificity."
+          "thai": "ปราศจากความรักในครอบครัว",
+          "rationale": "The term denotes the absence of natural affection, particularly within a family. Compare Romans 1:31."
         },
         {
           "greek": "ἄσπονδοι, διάβολοι, ἀκρατεῖς, ἀνήμεροι, ἀφιλάγαθοι",
-          "thai": "ไม่ยอมประนีประนอม ใส่ร้าย ขาดการบังคับตน ดุร้าย เกลียดความดี",
-          "rationale": "ἀκρατεῖς describes people lacking restraint. The call to self-control in 2 Timothy 1:7 is related in sense; σωφρονισμός there comes from a different Greek root."
+          "thai": "ไม่ยอมประนีประนอม ใส่ร้าย ขาดการบังคับตน ดุร้าย ไม่รักความดี",
+          "rationale": "The final negative compound expresses a lack of love for what is good."
         }
       ],
       "notes": "Among the six terms, ἄσπονδος, ἀκρατής, ἀνήμερος and ἀφιλάγαθος occur here alone in the selected Greek New Testament. Romans 1:31 also has ἄστοργος. διάβολοι describes slanderers as in 1 Timothy 3:11."
@@ -361,7 +361,7 @@
     "greek": "σὺ δὲ μένε ἐν οἷς ἔμαθες καὶ ἐπιστώθης,εἰδὼς παρὰ τίνων ἔμαθες,",
     "bsb_english": "But as for you, continue in the things you have learned and firmly believed, since you know from whom you have learned them.",
     "translation": {
-      "thai": "แต่ส่วนท่าน จงดำรงอยู่ในสิ่งที่ท่านได้เรียนรู้และเชื่ออย่างมั่นคง โดยรู้ว่าท่านได้เรียนมาจากใคร",
+      "thai": "แต่ส่วนท่าน จงดำรงอยู่ในสิ่งที่ท่านได้เรียนรู้และเชื่ออย่างมั่นคง โดยรู้ว่าท่านได้เรียนมาจากใครบ้าง",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -372,8 +372,8 @@
         },
         {
           "greek": "εἰδὼς παρὰ τίνων ἔμαθες",
-          "thai": "โดยรู้ว่าท่านได้เรียนมาจากใคร",
-          "rationale": "τίνων is plural in SBLGNT, Westcott–Hort, Tregelles and NA28. Robinson–Pierpont has the singular τίνος. Thai จากใคร leaves number implicit. The identities of the teachers must be inferred from the wider letter."
+          "thai": "โดยรู้ว่าท่านได้เรียนมาจากใครบ้าง",
+          "rationale": "SBLGNT, Westcott–Hort, Tregelles and NA28 have plural τίνων. Robinson–Pierpont has singular τίνος. ใครบ้าง conveys plurality without naming the teachers."
         }
       ],
       "notes": "The reminder that Timothy knows his teachers leads into his familiarity with the sacred writings from childhood in verse 15. Paul, Lois and Eunice supply possible points of reference elsewhere in the letter; this verse leaves the teachers unnamed."

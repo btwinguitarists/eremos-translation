@@ -94,7 +94,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**17** เพราะฉะนั้น ถ้าท่านถือว่าข้าพเจ้าเป็นเพื่อนร่วม จงต้อนรับเขาเหมือนต้อนรับข้าพเจ้า
+**17** เพราะฉะนั้น ถ้าท่านถือว่าข้าพเจ้าเป็นเพื่อนร่วมพันธกิจ จงต้อนรับเขาเหมือนต้อนรับข้าพเจ้า
 
 > ___
 
@@ -147,5 +147,5 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/philemon_01.json` | `56d4e34ffe42de76ff7462659fc60e8185b2820afa76f9e318e74a5313f05b58` |
+| `output/translations/philemon_01.json` | `6929dcc8db21c67dcb0f4ef170baf97f6922bf8dea4b131ef7590e731d92b0bc` |
 
