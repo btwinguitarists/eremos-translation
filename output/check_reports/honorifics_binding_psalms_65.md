@@ -7,7 +7,7 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 ## ⚠ Warnings
 
-- **Psalms 65:4** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงลบล้างการล` — `…หนือข้าพระองค์ทั้งหลาย พระองค์ทรงลบล้างการล่วงละเมิดของเรา…`
+- **Psalms 65:4** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงลบล้างการล` — `…าปผิดท่วมท้นข้าพระองค์ พระองค์ทรงลบล้างการล่วงละเมิดของเรา…`
 - **Psalms 65:5** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงนำเข้ามาใก` — `…ขมีแก่ผู้ที่พระองค์ทรงเลือกและทรงนำเข้ามาใกล้ ให้อาศัยอยู่ใน…`
 - **Psalms 65:7** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงคาดพระองค์` — `…ูเขาไว้ด้วยพระกำลังของพระองค์ ทรงคาดพระองค์ไว้ด้วยฤทธานุภาพ…`
 - **Psalms 65:9** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงทำให้ที่ที` — `…ลัวหมายสำคัญของพระองค์ พระองค์ทรงทำให้ที่ที่ดวงอาทิตย์ขึ้นแล…`
