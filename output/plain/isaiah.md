@@ -3532,7 +3532,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/isaiah_18.json` | `4ed8b97239d84eef4afdda81c7e71ba93f179971a7dd47588e73f74708ce79b6` |
 | `output/translations/isaiah_19.json` | `dc66bfc5dcc3046d8b1eb5e7b528c7f31012ed1db07b401ea4de303bbeef8dac` |
 | `output/translations/isaiah_20.json` | `9eb5ffab2352ff0c67f39cee1e231c2e13b558412c8ace3127abbd43beacdcc9` |
-| `output/translations/isaiah_21.json` | `5ef996a56c9f3c5ea5a39b4554716c39082ad792ca6f32abfba3c820c7ffde47` |
+| `output/translations/isaiah_21.json` | `c2f9205910ed826c9125a8eae8d3b4b2bf1bdc5ef5dc9cd4ccf33f7882ba9918` |
 | `output/translations/isaiah_22.json` | `297838407622833ae748c2ed36517fc86a87659f08ea9803529ac98721400703` |
 | `output/translations/isaiah_23.json` | `f475a21f9f8192c3adc96f41e0ebe7c9ae951e4d2b66ca71db1d50b076ee699a` |
 | `output/translations/isaiah_24.json` | `a98d5c0e3fd243421de7846e8189a41c9430bc7e00da6c34a5aed8aabaaa0756` |

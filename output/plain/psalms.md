@@ -5817,9 +5817,9 @@ _**องค์พระผู้เป็นเจ้า** (ปรากฏค�
 
 **16** เพราะเขาไม่เคยคิดที่จะสำแดงความกรุณา แต่กลับข่มเหงคนยากจน คนขัดสน และคนชอกช้ำใจ จนถึงความตาย
 
-**17** เขารักการสาปแช่ง ขอให้การสาปแช่งนั้นตกแก่เขา เขาไม่ยินดีในการอวยพร ขอให้พรนั้นห่างไกลจากเขา
+**17** เขารักการสาปแช่ง การสาปแช่งนั้นจึงตกแก่เขา เขาไม่ยินดีในการอวยพร พรนั้นจึงห่างไกลจากเขา
 
-**18** เขาสวมการสาปแช่งเหมือนเสื้อคลุม ขอให้มันซึมเข้าในตัวเขาเหมือนน้ำ และเข้าในกระดูกของเขาเหมือนน้ำมัน
+**18** เขาสวมการสาปแช่งเหมือนเสื้อคลุม มันจึงซึมเข้าในตัวเขาเหมือนน้ำ และเข้าในกระดูกของเขาเหมือนน้ำมัน
 
 **19** ขอให้มันเป็นเหมือนเสื้อที่ห่อหุ้มเขาไว้ เหมือนเข็มขัดที่คาดรอบตัวเขาไว้เป็นนิตย์
 
@@ -7963,7 +7963,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_68.json` | `1f052c480ef41d45d381a8577d79fbcc9459d1c51e47ce236f29052b675bb480` |
 | `output/translations/psalms_69.json` | `607a538bf62372d5d3368ea4501601b5aeee6b4d3b055506c58b3ea90335b6ce` |
 | `output/translations/psalms_70.json` | `8598baf5082030619ec568d4d47ed2867c36f7142cf2f0f05c03f8a0cfb441e8` |
-| `output/translations/psalms_71.json` | `bf389c4675fbb4774ed84b79aa4e38b84888f8e1956be481b1c9695e3bafac0f` |
+| `output/translations/psalms_71.json` | `9d5413c08112da24ab8e1e92379a9ba346e9e4867566618c0614fcb22e690763` |
 | `output/translations/psalms_72.json` | `057c4ccf0de6bdaa4aeb462655c930116142933ccd3745f80fa9fe9ef8287691` |
 | `output/translations/psalms_73.json` | `4e57d95c0e37c7ea319d5fb0fc1e137aaeab74fb2dd3268dc9493269e90a4716` |
 | `output/translations/psalms_74.json` | `531fa5f51a3dcac0bb18b1a9803421acfe8811294d613edcb2110f67a7e3f134` |
@@ -7971,7 +7971,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_76.json` | `c114863fb4bd4faed7148e13589a3b6805831168973d2ef49cee215801991235` |
 | `output/translations/psalms_77.json` | `f42738647a86a93d4ff72934afbc24bd8b8a68f9590c3ab7aeaf22597f9d6486` |
 | `output/translations/psalms_78.json` | `8e7e6b7a5c67263498ed8c292026a8d325323a46d604582eb55cd4d17cb7e349` |
-| `output/translations/psalms_79.json` | `978357dcf7c4d0ef4531d682055dd8be32511f4dff9d7cdbff7a264958d83f7b` |
+| `output/translations/psalms_79.json` | `00fbc4a0b260df00530a38ea1d2d735df7f21be47397f82170a419d174bdba6d` |
 | `output/translations/psalms_80.json` | `ae1697b75ca16c5fb70d7e3fba8acb8d425a8eaad8e11e0552b25b5663c518e7` |
 | `output/translations/psalms_81.json` | `79dfe41c0db6829b682260fa4b710221c01023e61557c685fd8c193f98be42f1` |
 | `output/translations/psalms_82.json` | `a8b4f8e286dc4e0aeaeababbfcc0a9bc2848af9173e948bdbdabe369220885c2` |
@@ -7982,7 +7982,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_87.json` | `26d4895436f1dd057850e13989039d36eeab74a0aa6ec4f0bd0d208cfdc26055` |
 | `output/translations/psalms_88.json` | `6826b32fdbd4f499cfb2abf526bc1bf3730339a7c23ad524f9cc2d4c0ad3efc3` |
 | `output/translations/psalms_89.json` | `e4f0324ebac2917bc41cc7c7171de3af8fd1bcac72466d359e31afb4f7c2551e` |
-| `output/translations/psalms_90.json` | `49fbc0e04719dbca0b361a6cf5eb08a94b7b0d87acb37efee66e45e46e1fad77` |
+| `output/translations/psalms_90.json` | `30c7cf8695962e3496c7307b009801766d7435ff8afc3892f8790d6ac2b59345` |
 | `output/translations/psalms_91.json` | `f6bf66dd4097c7c439437c7ae27673ebb7554eb42ac99a9f39535e3205ad419e` |
 | `output/translations/psalms_92.json` | `9d9eee53799baed658a54c26e85e76994e7f56a413b0b6f731a44e38382a2e1b` |
 | `output/translations/psalms_93.json` | `bc5ef122869e33c12606fcfb88a5755fc395e601f656e80cd11a263ae127fcb1` |
@@ -8001,8 +8001,8 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_106.json` | `aae77b65df2ddcb102bbf4cadceed90f798f8eedbd84ba695a7017b87b95a77a` |
 | `output/translations/psalms_107.json` | `cc3096442bed42f2508e834105fedcc8cb9bcaf7c77cbe66679bdbebd5b75027` |
 | `output/translations/psalms_108.json` | `a4581c6515dbebcacda2f6015b2223a64bf8593537043b681bfe0add7c9562d6` |
-| `output/translations/psalms_109.json` | `6508567068652f10d5a0f700c881ef771e65a5234b3a49b00150ec8778e0a4f8` |
-| `output/translations/psalms_110.json` | `7048903d23a376595072d8721b8ff3470e52d6e4d94906858863ab2b30873802` |
+| `output/translations/psalms_109.json` | `d759837457a4780ce2372643871605b62684e4960c6833246152823ecdfeb83d` |
+| `output/translations/psalms_110.json` | `a21af3c5c93cd897e5f6ea743d0c5bad58fcfe753ec06f77ea3122696c18047a` |
 | `output/translations/psalms_111.json` | `4ef8a1e522ae65836fb94a5f99b8a941461b3a3247def0e5734081444e8ba764` |
 | `output/translations/psalms_112.json` | `b1c2fa1629191172e8e0b9d8c86e81a781037f23a786f78b8ce71c8afc60121e` |
 | `output/translations/psalms_113.json` | `6885ba89f2df7a975b997a6883f8b753036f6caebe46f7a27a0b7cdb8be1779b` |
@@ -8010,7 +8010,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_115.json` | `69fa571ad7183b50fdd47f500119cfb3322969de3c24cc1828e09d1cb681db97` |
 | `output/translations/psalms_116.json` | `f4b9f907959d8c6d77f6ff71294bf15eb7ea1614b320eb293aa88c827dd9e47e` |
 | `output/translations/psalms_117.json` | `c55c3b2febdc116b2bdffa68832c54b375bcc613767dca07efa30b44eb4476f7` |
-| `output/translations/psalms_118.json` | `feb3dfe92446b1bb43d4c82917703a743d7db9f76d3ebd0d97013a4047ef5ce3` |
+| `output/translations/psalms_118.json` | `0aee249c208cc7f9bca4ff6b78e8f28bc3d3c17a72899a64ec28327eb0c4c6e1` |
 | `output/translations/psalms_119.json` | `e4e7152eadacbd8e843ff1740a97c06183100149e12e4619188474e26a954f5c` |
 | `output/translations/psalms_120.json` | `aa1b367703f8f394a9c0458ee378cdd2a039499f60290cedec997dfa8217a08e` |
 | `output/translations/psalms_121.json` | `e364f8f4b38bb9761c55aefe7e092d80b6957514c01f5f61beb0c71527ad0d0a` |
