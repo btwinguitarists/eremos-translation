@@ -8,6 +8,8 @@
 | Honorifics binding (Rachasap) | ✅ clean | [honorifics_binding_job_37.md](honorifics_binding_job_37.md) |
 | Back-translation | ✅ clean | [back_translation_job_37.md](back_translation_job_37.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_job_37.md](summary_coverage_job_37.md) |
+| Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_job_37.md](claim_consistency_job_37.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_job_37.md](uw_wording_job_37.md) |
 
 ## Ship criterion
 
