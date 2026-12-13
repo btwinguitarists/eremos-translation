@@ -22,9 +22,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: ก่อนที่หญิงสาวแต่ละคนจะถึงวาระเข้าเฝ้ากษัตริย์อาหสุเอรัส นางต้องผ่านการบำรุงตามระเบียบของฝ่ายสตรีครบสิบสองเดือน คือหกเดือนด้วยน้ำมันมดยอบ และอีกหกเดือนด้วยเครื่องหอมและเครื่องประทินโฉมของสตรี
   - Back: Before each young woman's turn came to go to King Ahasuerus, she had to complete twelve months of treatments according to the regulation for the women — six months with oil of myrrh and six months with perfumes and women's cosmetics.
   - BSB:  In the twelve months before her turn to go to King Xerxes, the harem regulation required each young woman to receive beauty treatments with oil of myrrh for six months, and then with perfumes and cosmetics for another six months.
-- **Esther 2:15** (sim=0.29)
-  - Thai: เมื่อถึงวาระของเอสเธอร์ — บุตรีของอาบีฮายิลลุงของโมรเดคัย ผู้ซึ่งรับนางมาเป็นบุตรี — ที่จะเข้าเฝ้ากษัตริย์ นางไม่ได้ขอสิ่งใดนอกจากสิ่งที่เฮกัยขันทีของกษัตริย์ผู้กำกับฝ่ายสตรีแนะนำ และเอสเธอร์เป็นที่โปรดปรานในสายตาของทุกคนที่ได้เห็นนาง
-  - Back: When Esther's turn came — the daughter of Abihail, Mordecai's uncle, who had taken her as his daughter — to go to the king, she asked for nothing except what Hegai the king's eunuch in charge of the women advised. And Esther was favored in the eyes of all who saw her.
+- **Esther 2:15** (sim=0.11)
+  - Thai: เมื่อถึงวาระของเอสเธอร์ — บุตรีของอาบีฮายิลผู้เป็นพี่น้องกับบิดาของโมรเดคัย และโมรเดคัยรับนางมาเป็นบุตรี — ที่จะเข้าเฝ้ากษัตริย์ นางไม่ได้ขอสิ่งใดนอกจากสิ่งที่เฮกัยขันทีของกษัตริย์ผู้กำกับฝ่ายสตรีแนะนำ และเอสเธอร์เป็นที่โปรดปรานในสายตาของทุกคนที่ได้เห็นนาง
+  - Back: When Esther's turn came — the daughter of Abihail, Mordecai's uncle. Mordecai had taken Esther as his daughter — to go to the king, she asked for nothing except what Hegai the king's eunuch in charge of the women advised. And Esther was favored in the eyes of all who saw her.
   - BSB:  Now Esther was the daughter of Abihail, the uncle from whom Mordecai had adopted her as his own daughter. And when it was her turn to go to the king, she did not ask for anything except what Hegai, the king’s trusted official in charge of the harem, had advised. And Esther found favor in the eyes of everyone who saw her.
 
 ## Acceptable
