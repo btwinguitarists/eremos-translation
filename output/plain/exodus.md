@@ -2968,7 +2968,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/exodus_05.json` | `51bce6d920fa946b9d50a17dbfb51dd0791b350cb7d409d3c27304553e3c7cd6` |
 | `output/translations/exodus_06.json` | `5a160eb761eb4a4b3ecad8be575af665132c21352ac5ece482184db062fe722f` |
 | `output/translations/exodus_07.json` | `7dbae0ae5b45850ca0d9d879e7a1c63ad03c7b3703f1cc1524799948d9ef79b3` |
-| `output/translations/exodus_08.json` | `71bfc19ef5e5d074be85a6bd8efe9377032b967bde42b3af49806aabd8c7fc52` |
+| `output/translations/exodus_08.json` | `234c5e1ce01478238fffe0f3c337949e50e3087794819292c81a3c2d7361f038` |
 | `output/translations/exodus_09.json` | `bcc7db5cbd7fb04b0ea64dff26e4e1461d2f9da59bb71699decc2c86310a77d9` |
 | `output/translations/exodus_10.json` | `51f1dc0c12785db0f6da22cbb3f946e6249ad64caa8d3c0911ad5cf5aadd6447` |
 | `output/translations/exodus_11.json` | `e940f59a0fdf63bddeb633f92b7046f2059e3d535f50dea3e2122636ede46455` |
