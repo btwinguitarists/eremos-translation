@@ -110,7 +110,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**3** ดั่งต้นแอปเปิลท่ามกลางหมู่ไม้แห่งป่า ที่รักของฉันก็เป็นเช่นนั้นท่ามกลางชายหนุ่มทั้งหลาย ฉันปรารถนานั่งอยู่ใต้ร่มเงาของเขา และผลของเขาก็หวานแก่เพดานปากของฉัน
+**3** ดั่งต้นแอปเปิลท่ามกลางหมู่ไม้แห่งป่า ที่รักของฉันก็เป็นเช่นนั้นท่ามกลางชายหนุ่มทั้งหลาย ฉันนั่งอยู่ใต้ร่มเงาของเขาด้วยความชื่นใจ และผลของเขาก็หวานแก่เพดานปากของฉัน
 
 > ___
 
@@ -150,11 +150,11 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**13** ต้นมะเดื่อบ่มผลอ่อนของมัน และเถาองุ่นผลิดอกส่งกลิ่นหอม ลุกขึ้นเถิด ยอดรักของฉัน คนงามของฉัน มากับฉันเถิด”
+**13** ต้นมะเดื่อบ่มผลอ่อนของมัน และเถาองุ่นผลิดอกส่งกลิ่นหอม ลุกขึ้นเถิด ยอดรักของฉัน คนงามของฉัน มากับฉันเถิด
 
 > ___
 
-**14** นกพิราบของฉันเอ๋ย ในซอกหิน ในที่กำบังแห่งหน้าผา ขอให้ฉันเห็นหน้าของเธอ ขอให้ฉันได้ยินเสียงของเธอ เพราะเสียงของเธอหวานชื่น และใบหน้าของเธอน่ารักยิ่ง
+**14** นกพิราบของฉันเอ๋ย ในซอกหิน ในที่กำบังแห่งหน้าผา ขอให้ฉันเห็นหน้าของเธอ ขอให้ฉันได้ยินเสียงของเธอ เพราะเสียงของเธอหวานชื่น และใบหน้าของเธอน่ารักยิ่ง”
 
 > ___
 
@@ -390,7 +390,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**9** แต่นกพิราบของฉัน คนงามพร้อมของฉัน มีเพียงหนึ่งเดียว เธอเป็นหนึ่งเดียวของมารดา เป็นดวงใจบริสุทธิ์ของผู้ให้กำเนิด เหล่าหญิงสาวเห็นเธอก็อวยพรเธอ ทั้งมเหสีและสนมก็พากันสรรเสริญเธอ
+**9** แต่นกพิราบของฉัน คนงามพร้อมของฉัน มีเพียงหนึ่งเดียว เธอเป็นหนึ่งเดียวของมารดา เป็นดวงใจบริสุทธิ์ของผู้ให้กำเนิด เหล่าหญิงสาวเห็นเธอก็เรียกเธอว่าเป็นสุข ทั้งมเหสีและสนมก็พากันสรรเสริญเธอ
 
 > ___
 
@@ -506,7 +506,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**10** ฉันเป็นกำแพง และทรวงอกของฉันดั่งหอคอย ในสายตาของเขา ฉันจึงเป็นดั่งผู้นำสันติภาพมาให้
+**10** ฉันเป็นกำแพง และทรวงอกของฉันดั่งหอคอย ในสายตาของเขา ฉันจึงเป็นดั่งผู้พบสันติสุข
 
 > ___
 
@@ -535,11 +535,11 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/songofsongs_01.json` | `2cc399dacf9df716f83cd5aec91d438ecdb5145ed10d046d651bf2c6142ede0f` |
-| `output/translations/songofsongs_02.json` | `b77665ea32758775f9e06f5cc948c406006f659f98d3b79264521cc5990e2ab9` |
+| `output/translations/songofsongs_02.json` | `9b3abbd986686b7b0c75b4fa5fbaaffc4fc821fc3e1308a76e28133e95ef5cbd` |
 | `output/translations/songofsongs_03.json` | `e1a30d9b6eb4ded1abbd24a690e8cfdbbc82c76a8565a6163b8e4f2ecf60f5c3` |
 | `output/translations/songofsongs_04.json` | `efd72fbb4b959d1b8b35774ecb7972257fae44f50725125b81294c56b7a2b947` |
 | `output/translations/songofsongs_05.json` | `f4bd7e92b6fb12c143c6ff02cbe193e24cb8c941d4fb0d32c8ff0c177312992b` |
-| `output/translations/songofsongs_06.json` | `9b181ce4789bac3782011f2776f17a24244dc5678434d8665c4a9274bca999e9` |
+| `output/translations/songofsongs_06.json` | `d7f89231baec425d9967a8d3146a4990ccdddaec38aace36ead456efd9bedcc8` |
 | `output/translations/songofsongs_07.json` | `39c14d77d53a07da71bcc82fda15deff2921444520bd2998f435157c90e1df29` |
-| `output/translations/songofsongs_08.json` | `7c611c35488a39f7b46f504126c08ad811752e3fc710ea071b5c4f8011c8ded5` |
+| `output/translations/songofsongs_08.json` | `26e1d10537d86f833cd2cd4dc90deebdd48e1667f2baac5d84dda1accfb24ad0` |
 
