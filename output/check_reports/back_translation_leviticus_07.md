@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: And the person who touches anything unclean—whether human uncleanness, an unclean animal, or any unclean abominable creature—and eats from the meat of the peace offering that belongs to the Lord, that person shall be cut off from his people.
   - BSB:  If one touches anything unclean, whether human uncleanness, an unclean animal, or any unclean creature, and then eats any of the meat of the peace offering that belongs to the LORD, that person must be cut off from his people.”
 - **LEV 7:34** (sim=0.33)
-  - Thai: เพราะเราได้รับเนื้ออกของเครื่องบูชายกโบกและต้นขาของเครื่องถวายจากบุตรอิสราเอล จากเครื่องสันติบูชาของพวกเขา และเราได้ให้สิ่งเหล่านี้แก่อาโรนปุโรหิตและบุตรชายของเขาเป็นส่วนถาวรจากบุตรอิสราเอล”
+  - Thai: เพราะเราได้รับเนื้ออกของเครื่องบูชายกโบกและต้นขาของเครื่องถวายจากบุตรอิสราเอล จากเครื่องสันติบูชาของพวกเขา และเราได้ให้สิ่งเหล่านี้แก่อาโรนปุโรหิตและบุตรชายของเขาเป็นส่วนถาวรจากบุตรอิสราเอล’
   - Back: For the breast of the wave offering and the thigh of the contribution I have taken from the sons of Israel, from their peace offerings, and I have given them to Aaron the priest and to his sons as a permanent statute from the sons of Israel.
   - BSB:  I have taken from the sons of Israel the breast of the wave offering and the thigh of the contribution, and I have given them to Aaron the priest and his sons as a permanent portion from the Israelites.”
 - **LEV 7:35** (sim=0.32)

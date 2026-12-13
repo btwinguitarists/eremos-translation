@@ -784,7 +784,7 @@ _**ลำดับข้อที่ต่างจากฉบับ BSB:** ใ
 
 > ___
 
-**34** เพราะเราได้รับเนื้ออกของเครื่องบูชายกโบกและต้นขาของเครื่องถวายจากบุตรอิสราเอล จากเครื่องสันติบูชาของพวกเขา และเราได้ให้สิ่งเหล่านี้แก่อาโรนปุโรหิตและบุตรชายของเขาเป็นส่วนถาวรจากบุตรอิสราเอล”
+**34** เพราะเราได้รับเนื้ออกของเครื่องบูชายกโบกและต้นขาของเครื่องถวายจากบุตรอิสราเอล จากเครื่องสันติบูชาของพวกเขา และเราได้ให้สิ่งเหล่านี้แก่อาโรนปุโรหิตและบุตรชายของเขาเป็นส่วนถาวรจากบุตรอิสราเอล’
 
 > ___
 
@@ -1360,7 +1360,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**47** พวกเจ้าจะต้องแยกระหว่างสิ่งที่ไม่สะอาดและสิ่งที่สะอาด ระหว่างสัตว์ที่กินได้และสัตว์ที่กินไม่ได้”
+**47** พวกเจ้าจะต้องแยกระหว่างสิ่งที่ไม่สะอาดและสิ่งที่สะอาด ระหว่างสัตว์ที่กินได้และสัตว์ที่กินไม่ได้’”
 
 > ___
 
@@ -1654,7 +1654,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**59** นี่คือธรรมบัญญัติเกี่ยวกับการติดเชื้อราในเสื้อผ้าขนแกะหรือผ้าป่าน ด้ายยืน ด้ายพุ่ง หรือสิ่งของหนังใด ๆ สำหรับประกาศว่าสะอาดหรือเป็นมลทิน
+**59** นี่คือธรรมบัญญัติเกี่ยวกับการติดเชื้อราในเสื้อผ้าขนแกะหรือผ้าป่าน ด้ายยืน ด้ายพุ่ง หรือสิ่งของหนังใด ๆ สำหรับประกาศว่าสะอาดหรือเป็นมลทิน”
 
 > ___
 
@@ -2040,7 +2040,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**33** ของผู้หญิงในช่วงรอบเดือนของนาง ของชายหรือหญิงที่มีของเหลวไหล และของชายที่ร่วมหลับนอนกับหญิงที่เป็นมลทิน”
+**33** ของผู้หญิงในช่วงรอบเดือนของนาง ของชายหรือหญิงที่มีของเหลวไหล และของชายที่ร่วมหลับนอนกับหญิงที่เป็นมลทิน’”
 
 > ___
 
@@ -3048,7 +3048,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**22** เมื่อพวกเจ้าเก็บเกี่ยวผลผลิตของแผ่นดินของพวกเจ้า อย่าเก็บเกี่ยวจนถึงขอบทุ่งของเจ้า หรือเก็บส่วนที่ตกหล่นในการเก็บเกี่ยวของเจ้า จงทิ้งไว้สำหรับคนยากจนและคนต่างชาติ เราคือองค์พระผู้เป็นเจ้าพระเจ้าของพวกเจ้า
+**22** เมื่อพวกเจ้าเก็บเกี่ยวผลผลิตของแผ่นดินของพวกเจ้า อย่าเก็บเกี่ยวจนถึงขอบทุ่งของเจ้า หรือเก็บส่วนที่ตกหล่นในการเก็บเกี่ยวของเจ้า จงทิ้งไว้สำหรับคนยากจนและคนต่างชาติ เราคือองค์พระผู้เป็นเจ้าพระเจ้าของพวกเจ้า’”
 
 > ___
 
@@ -3820,7 +3820,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**33** เขาจะต้องไม่ตรวจสอบว่าดีหรือไม่ดี และเขาจะต้องไม่แลกเปลี่ยน แต่ถ้าเขาแลกเปลี่ยน ทั้งสัตว์และตัวที่แลกจะเป็นของบริสุทธิ์ ไม่อาจไถ่ได้
+**33** เขาจะต้องไม่ตรวจสอบว่าดีหรือไม่ดี และเขาจะต้องไม่แลกเปลี่ยน แต่ถ้าเขาแลกเปลี่ยน ทั้งสัตว์และตัวที่แลกจะเป็นของบริสุทธิ์ ไม่อาจไถ่ได้’”
 
 > ___
 
@@ -3851,15 +3851,15 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/leviticus_04.json` | `6496d26e0745f9135f32f11c45d645697cf11203b90087a17d51ea9be628b07b` |
 | `output/translations/leviticus_05.json` | `5f4fd06efb4db84dd2e56d3795ca1dc11fbb786e21445bd76badd3e47446828f` |
 | `output/translations/leviticus_06.json` | `fc06f6d530c46f3d2c72935ff2924346619e2c4bd90b49e4dca3267f94c0cb17` |
-| `output/translations/leviticus_07.json` | `7c5fabfe3c4006503030d0d5dd6aed262cf06145011773900e86e219b5b96eb9` |
+| `output/translations/leviticus_07.json` | `5e21ab2bb5b5a4f782043be994e3c2b022e9a4ee41bd6106226b44e6f1249464` |
 | `output/translations/leviticus_08.json` | `73cfb646a403c5ebdc8e8d611e63ee74b5fe90e8145a348c2dc63633f594fc39` |
 | `output/translations/leviticus_09.json` | `331bdefb3afdebe96bcdda0d5aa85e2761b7a875ea8f7b3a557b7e28fcd8bb0c` |
 | `output/translations/leviticus_10.json` | `415959932fc819c71e2de566b5067d41969df7fc5a288bbdf3e01988b0939a2b` |
-| `output/translations/leviticus_11.json` | `5ef78c32b4528c4248de2b3c76d25eb6d56816198a633ce19cb466ed52794254` |
+| `output/translations/leviticus_11.json` | `2e8646d5b074fb4e68dca9b25147e0f285b3c61fa29044d45dacc88356f8266c` |
 | `output/translations/leviticus_12.json` | `3d15e9fa1f5a099ebe56525533091a94be975b38548214dfb77dbac79558ebe4` |
-| `output/translations/leviticus_13.json` | `ca602f6cccb15e33465a5964f73132457106980a9d30104477e7484e01296aee` |
+| `output/translations/leviticus_13.json` | `90e8b18d7f8c3952b6a92c4156526b68b544016266dd3b52fc1864f4819bb730` |
 | `output/translations/leviticus_14.json` | `86387bd160b5d658999c2d216748adc192a05888d769d4265d0c0c626b0f2f85` |
-| `output/translations/leviticus_15.json` | `0bf2f960ab0c04b4c4d98b3b8787f9f8186609fe047ddc40e034981a46233087` |
+| `output/translations/leviticus_15.json` | `21328e1ad68e11d8122f09c6abcb984e4a4d9f57b0f4d4c172431a00cc5be76c` |
 | `output/translations/leviticus_16.json` | `d7c05edec0b2b662554edce3792884708cef929b3050ae560607b8a3d28b7d2b` |
 | `output/translations/leviticus_17.json` | `d3d18a05cb8a16fa6b6152d8322632ac9db5d48cd52bd490bf0f1ff9cda10e80` |
 | `output/translations/leviticus_18.json` | `2891deb327e3cf5803c027f29dc83b54a561475226db1f5329b9e3b3a3a24362` |
@@ -3867,9 +3867,9 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/leviticus_20.json` | `30ff8cd19568a128076df228a2ee17d5faba7ca57847e3e46e0b720ba0a89809` |
 | `output/translations/leviticus_21.json` | `f8e7863507fc6ea4d38819b62f45c3f4217869d8ce32a723c63730845cbee2dd` |
 | `output/translations/leviticus_22.json` | `f3b0d19eb2f582a5b96a99d967cc6b6d59c5f392f0ff129cee112cb0c040f5ac` |
-| `output/translations/leviticus_23.json` | `41543f891e99d2f97903fd89e8fd729f202f260291ac99eaee7c9face1f89446` |
+| `output/translations/leviticus_23.json` | `25074deb1d54a94a512fa61f68c570039f63e718002b5d62a9724b5c33a2cac2` |
 | `output/translations/leviticus_24.json` | `33251ecd68e9c245df38f289c0667642dbd762c8216596f5fdac334852c47376` |
 | `output/translations/leviticus_25.json` | `c0f8b20138f191aa54070d0b76cb9c767e32582f1539015d86cc0a368d0b4a50` |
 | `output/translations/leviticus_26.json` | `84d74caa58c1997dc11ab834dfc46c917f819d940232a9c06f41de2b63defa9c` |
-| `output/translations/leviticus_27.json` | `6ed28531165cbec218580c0fb27082b22aacaa09fe8f890701278071efa6e14f` |
+| `output/translations/leviticus_27.json` | `e5a1166135aa47e1c3f69a602bd77992137709c1a09c8f0eb6a884c95da5fbd3` |
 
