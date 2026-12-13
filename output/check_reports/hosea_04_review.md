@@ -9,6 +9,7 @@
 | Back-translation | ✅ clean | [back_translation_hosea_04.md](back_translation_hosea_04.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_hosea_04.md](summary_coverage_hosea_04.md) |
 | Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_hosea_04.md](claim_consistency_hosea_04.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_hosea_04.md](uw_wording_hosea_04.md) |
 
 ## Ship criterion
 
