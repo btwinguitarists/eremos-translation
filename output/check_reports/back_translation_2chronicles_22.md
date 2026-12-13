@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **2 Chronicles 22:1** (sim=0.03)
-  - Thai: ชาวเยรูซาเล็มได้ตั้งอาหัสยาห์โอรสองค์เล็กที่สุดของเยโฮรัมขึ้นเป็นกษัตริย์แทน เพราะกองโจรที่มากับชาวอาหรับเข้ามาในค่ายได้ฆ่าโอรสองค์โตทั้งหมด ดังนั้นอาหัสยาห์โอรสของเยโฮรัมกษัตริย์แห่งยูดาห์จึงขึ้นครองราชย์
+  - Thai: ชาวเยรูซาเล็มได้ตั้งอาหัสยาห์โอรสองค์เล็กที่สุดของเยโฮรัมขึ้นเป็นกษัตริย์แทน เพราะกองโจรที่มากับชาวอาหรับเข้ามาในค่ายได้ฆ่าโอรสทุกองค์ที่มีพระชนมายุมากกว่าอาหัสยาห์ ดังนั้นอาหัสยาห์โอรสของเยโฮรัมกษัตริย์แห่งยูดาห์จึงขึ้นครองราชย์
   - Back: The inhabitants of Jerusalem made Ahaziah, the youngest son of Jehoram, king in his place, because the raiders who came with the Arabs into the camp had killed all the older sons. So Ahaziah son of Jehoram king of Judah became king.
   - BSB:  Then the people of Jerusalem made Ahaziah, the youngest son of Jehoram, king in his place, since the raiders who had come into the camp with the Arabs had killed all the older sons. So Ahaziah son of Jehoram became king of Judah.
 - **2 Chronicles 22:6** (sim=0.22)
