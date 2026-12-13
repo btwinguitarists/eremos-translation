@@ -336,7 +336,7 @@ _This reader edition shows the Thai translation and the contextual summary (บ�
 
 **12** ดังนั้น แม้ว่าข้าพเจ้าได้เขียนถึงพวกท่าน ไม่ใช่เพราะเหตุของผู้ที่ทำผิด หรือเพราะเหตุของผู้ที่ถูกทำผิด แต่เพราะเหตุที่ความกระตือรือร้นของพวกท่านที่มีต่อเราจะปรากฏชัดต่อพวกท่านเองต่อพระพักตร์พระเจ้า
 
-**13** เพราะเหตุนี้ เราจึงได้รับการหนุนใจ และเหนือกว่าการหนุนใจของเราเอง เราชื่นชมยินดียิ่งกว่านั้นเพราะความปีติยินดีของทิตัส เพราะจิตวิญญาณของเขาได้รับการพักพิงจากพวกท่านทุกคน
+**13** เพราะเหตุนี้ เราจึงได้รับการหนุนใจ และเหนือกว่าการหนุนใจของเราเอง เราชื่นชมยินดียิ่งกว่านั้นเพราะความปีติยินดีของทิตัส เพราะจิตวิญญาณของเขาสดชื่นขึ้นเพราะพวกท่านทุกคน
 
 **14** เพราะถ้าข้าพเจ้าได้ภาคภูมิใจในเรื่องใดเกี่ยวกับพวกท่านต่อเขา ข้าพเจ้าก็ไม่ต้องอับอาย ตรงกันข้าม เช่นเดียวกับที่เราได้พูดทุกอย่างกับพวกท่านด้วยความจริง ความภาคภูมิใจของเราต่อทิตัสก็ได้กลายเป็นความจริงเช่นเดียวกัน
 
@@ -658,7 +658,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/2corinthians_04.json` | `9c3ada6022f948955a55e51e41352900249b1bf8b0d187ae0e920eb21644e30f` |
 | `output/translations/2corinthians_05.json` | `ee9b9c10efcc0057a7f8031a05639343546dad863fe17fd6e1e3e0016007dffb` |
 | `output/translations/2corinthians_06.json` | `f8776825e22bbb3551e4eae0214323d0b7ef17c98d392fd2c4039c38f387243d` |
-| `output/translations/2corinthians_07.json` | `bafd59c65500cb78bc8b80ae07f70c661da9a5a28cf40e032524e61c75b412a6` |
+| `output/translations/2corinthians_07.json` | `420c9aec4f0f85c2be7fc8de0d6170a30de65983ccac8b24280fad3fd4e4177c` |
 | `output/translations/2corinthians_08.json` | `60c7964fd83306e06496ad5eab307d46aa8c7f57e8ed3a1b01f58194289f734a` |
 | `output/translations/2corinthians_09.json` | `4d0b4bbfe9a2386b7f9fbc24b58c69429419bc4e1d0ca3bf2391089e1b8275fc` |
 | `output/translations/2corinthians_10.json` | `b4fd9b640832cd1f22af830ad609371e6e83be49c3793cc859b78aea7324bf6e` |
