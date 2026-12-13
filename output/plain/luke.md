@@ -316,7 +316,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **18** ด้วยถ้อยคำตักเตือนเหล่านี้และอีกหลายประการ ยอห์นได้ประกาศข่าวประเสริฐแก่ประชาชน
 
-**19** แต่เฮโรดเจ้าเมืองประจำแคว้น ถูกยอห์นตักเตือนเรื่องนางเฮโรเดียสภรรยาของน้องชาย และเรื่องความชั่วร้ายอื่น ๆ ทั้งสิ้นที่เฮโรดได้ทำ
+**19** แต่เฮโรดเจ้าเมืองประจำแคว้น ถูกยอห์นตักเตือนเรื่องนางเฮโรเดียสภรรยาของพี่น้องชายของเฮโรด และเรื่องความชั่วร้ายอื่น ๆ ทั้งสิ้นที่เฮโรดได้ทำ
 
 **20** ได้เพิ่มการนี้อีกประการหนึ่งเข้ากับทุกสิ่ง คือได้ขังยอห์นไว้ในเรือนจำ
 
@@ -1902,7 +1902,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **24** “จงเอาเหรียญเดนาริอุสให้เราดู เหรียญนี้มีรูปและคำจารึกของผู้ใด?” พวกเขาทูลตอบว่า “ของซีซาร์”
 
-**25** พระองค์จึงตรัสกับพวกเขาว่า “ถ้าอย่างนั้น ของของซีซาร์ จงถวายแด่ซีซาร์ และของของพระเจ้า จงถวายแด่พระเจ้า”
+**25** พระองค์จึงตรัสกับพวกเขาว่า “ถ้าอย่างนั้น สิ่งที่เป็นของซีซาร์ จงถวายแด่ซีซาร์ และสิ่งที่เป็นของพระเจ้า จงถวายแด่พระเจ้า”
 
 **26** พวกเขาไม่สามารถจับผิดคำพูดของพระองค์ต่อหน้าประชาชน จึงประหลาดใจในคำตอบของพระองค์และนิ่งเงียบไป
 
@@ -2408,7 +2408,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/luke_01.json` | `9ff9d9bc687b99d72cec3a6269f124afa9775360730d032b64b7f09c786dfe11` |
 | `output/translations/luke_02.json` | `aebbb1777b934db2ce408b61316615be71e29990fac195ea59e0a95245f9d684` |
-| `output/translations/luke_03.json` | `d61cf098f4e6342fdf6c9cb2fa5d75ac7277b94c597a89297f13ca1fb0bfad63` |
+| `output/translations/luke_03.json` | `655760b6ca9935de08e7f3246bed6a08c99688130342de14bf2bd6b020f27b35` |
 | `output/translations/luke_04.json` | `eb218cf3afcd1992572062ada848438c96ce293b45fa37498f0d01b7f6b965df` |
 | `output/translations/luke_05.json` | `c6117db99abeb2a8838711dae580989b44087f505870ad708cf10e7fa634c321` |
 | `output/translations/luke_06.json` | `946797ed15c88d3fa52ec078585e5c7ebbe15fa4a5a674a54048e129f2fef183` |
@@ -2425,7 +2425,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_17.json` | `ffd3dadc947ec357e97417fb45809420ff43be73f6ebe13cfb06b8b8e0443a7e` |
 | `output/translations/luke_18.json` | `ff95059f8a8b7b966abb7df551a1f026008ecb898e4569c18b37f8ff8f9fefdf` |
 | `output/translations/luke_19.json` | `436ad54b52fc0248967ddb8c03737b445f63896b3727780fae2e3a84530ab88d` |
-| `output/translations/luke_20.json` | `c5e85be460823e2b5acd9380e54f9535197bf2fda6a523cf79cbb9f446da86ca` |
+| `output/translations/luke_20.json` | `7e3fe2b1894882e519ecb0efcabe9ad720cca0c1517bf8a45ebdde735384c2fc` |
 | `output/translations/luke_21.json` | `23b0733128fb12be4faedb0dd17b8ab37dfdd75c04dca6b3a3d953e660f76a48` |
 | `output/translations/luke_22.json` | `896d029b85dc0971478fc87bf519b7baa6872e9be751b15973b36d4d9612ef73` |
 | `output/translations/luke_23.json` | `b3ef76c9b458f7993f65ee0f5cfcd77be1f54ef68f3684095d20a5fec5dc4b4a` |

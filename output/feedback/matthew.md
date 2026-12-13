@@ -1902,7 +1902,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**3** เพราะก่อนหน้านี้ เฮโรดได้สั่งจับยอห์น จองจำเขาและขังไว้ในเรือนจำ เนื่องด้วยนางเฮโรเดียสภรรยาของฟีลิปน้องชายของตน
+**3** เพราะก่อนหน้านี้ เฮโรดได้สั่งจับยอห์น จองจำเขาและขังไว้ในเรือนจำ เนื่องด้วยนางเฮโรเดียสภรรยาของฟีลิปซึ่งเป็นพี่น้องกับเฮโรด
 
 > ___
 
@@ -1990,7 +1990,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**25** ครั้นเวลายามที่สี่ของคืนนั้น พระเยซูเสด็จมาหาพวกเขา ทรงดำเนินอยู่บนพื้นทะเล
+**25** ครั้นเวลายามที่สี่ของคืนนั้น พระเยซูเสด็จมาหาพวกเขา ทรงดำเนินอยู่บนผิวน้ำทะเล
 
 > ___
 
@@ -2074,7 +2074,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**9** พวกเขานมัสการเราอย่างเปล่าประโยชน์ ด้วยการสอนคำสั่งของมนุษย์เป็นหลักคำสอน’
+**9** พวกเขานมัสการเราอย่างเปล่าประโยชน์ ด้วยการสอนคำสั่งของมนุษย์เป็นหลักคำสอน’”
 
 > ___
 
@@ -2102,7 +2102,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**16** พระองค์ตรัสว่า “พวกเจ้าก็ยังขาดความเข้าใจอยู่อีกหรือ?”
+**16** พระองค์ตรัสว่า “พวกเจ้าก็ยังขาดความเข้าใจอยู่อีกหรือ?
 
 > ___
 
@@ -2290,7 +2290,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**23** แต่พระองค์ทรงหันมาตรัสแก่เปโตรว่า “จงถอยไปข้างหลังเรา เจ้าซาตาน เจ้าเป็นเครื่องสะดุดของเรา เพราะเจ้าไม่ได้คิดถึงสิ่งของพระเจ้า แต่คิดถึงสิ่งของมนุษย์”
+**23** แต่พระองค์ทรงหันมาตรัสแก่เปโตรว่า “จงถอยไปข้างหลังเรา เจ้าซาตาน เจ้าเป็นเครื่องสะดุดของเรา เพราะเจ้าไม่ได้คิดถึงเรื่องของพระเจ้า แต่คิดถึงเรื่องของมนุษย์”
 
 > ___
 
@@ -2394,7 +2394,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**20** พระองค์ตรัสแก่พวกเขาว่า “เป็นเพราะความเชื่อน้อยของพวกท่าน เราบอกความจริงแก่พวกท่านว่า ถ้าพวกท่านมีความเชื่อเท่าเมล็ดมัสตาร์ดเมล็ดหนึ่ง พวกท่านจะสั่งภูเขานี้ว่า ‘จงเคลื่อนจากที่นี่ไปที่นั่น’ มันก็จะเคลื่อน และจะไม่มีสิ่งใดเป็นไปไม่ได้สำหรับพวกท่าน
+**20** พระองค์ตรัสแก่พวกเขาว่า “เป็นเพราะความเชื่อน้อยของพวกท่าน เราบอกความจริงแก่พวกท่านว่า ถ้าพวกท่านมีความเชื่อเท่าเมล็ดมัสตาร์ดเมล็ดหนึ่ง พวกท่านจะสั่งภูเขานี้ว่า ‘จงเคลื่อนจากที่นี่ไปที่นั่น’ มันก็จะเคลื่อน และจะไม่มีสิ่งใดเป็นไปไม่ได้สำหรับพวกท่าน”
 
 > ___
 
@@ -3098,7 +3098,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**21** พวกเขาทูลตอบว่า “ของซีซาร์” แล้วพระองค์จึงตรัสกับพวกเขาว่า “เพราะฉะนั้น สิ่งของของซีซาร์จงถวายแด่ซีซาร์ และสิ่งของของพระเจ้าจงถวายแด่พระเจ้า”
+**21** พวกเขาทูลตอบว่า “ของซีซาร์” แล้วพระองค์จึงตรัสกับพวกเขาว่า “เพราะฉะนั้น สิ่งที่เป็นของซีซาร์ จงถวายแด่ซีซาร์ และสิ่งที่เป็นของพระเจ้า จงถวายแด่พระเจ้า”
 
 > ___
 
@@ -4431,15 +4431,15 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_11.json` | `4c92b30b02cd5a537a017327849d3da99d06bf9ab63eef33f9bec850c68b1cc0` |
 | `output/translations/matthew_12.json` | `5f2c29ea2291fa2ebb00f54de616a61db32d2d570669b48ab85154a127fd02ff` |
 | `output/translations/matthew_13.json` | `d859a7a899b2802830c6955d5b12904bcc5503f8eeba45f08d89ee4e0b536b11` |
-| `output/translations/matthew_14.json` | `6c4a318072fb4a46d44f781f7646b0f58d152de0444fe0f0f725369ca23d215a` |
-| `output/translations/matthew_15.json` | `8fcdf8476a4cbabcee6d7a1317cfb6348d4b10a52fe93ca1dc4c2cef6d4dcf09` |
-| `output/translations/matthew_16.json` | `da94681f3aca32882234f34cc1f6d4d99078c7340315e3ee715d9cfed9790218` |
-| `output/translations/matthew_17.json` | `9f9594a59c140a25daf45cd0ebf1f8f423f5232e73e84faed3d7317775a9e8ff` |
+| `output/translations/matthew_14.json` | `059b4e087b649eb0dee68f637515172f18c7de9519ddc618206fb6ffcb2e62da` |
+| `output/translations/matthew_15.json` | `2893d9ff9c5fc673d0034e4bdf034a886c2b6d6a94839bffb30e99e9b93942bf` |
+| `output/translations/matthew_16.json` | `ca29ff42e47fd9abaf3ef3fb599e74dafc19f11b71bbe17fbe5124909aec7806` |
+| `output/translations/matthew_17.json` | `0085e562147a076a1d0d68f43febac77813af651af3587310f5be2340c3979ff` |
 | `output/translations/matthew_18.json` | `64c5a57dfe5c91ed2024f1393b642d4c181ee82918be84beead6dd9b2a40c501` |
 | `output/translations/matthew_19.json` | `5944e6bfb70717181edf4a33c52480e46e3eac39f8dc750fd618f400e4fca8bb` |
 | `output/translations/matthew_20.json` | `0dde68b2451b9619dd546406519f247c0135648a5ad04cba97f2f506c4472663` |
 | `output/translations/matthew_21.json` | `3a3173c6859efb09561b1122da306ec8f6ffd79d6ec566352f4b1b4a0ba00b9d` |
-| `output/translations/matthew_22.json` | `a6f356ca5780e655b805f7aad13baf7e22e269406a39772e17fade8656bd7329` |
+| `output/translations/matthew_22.json` | `012da069542eeec37b7c3aa02e0fcd20a09c1995113b82a213feb5f6cb6e1b42` |
 | `output/translations/matthew_23.json` | `5e1d7d90e1db2c82e23f4ea18ed3f5517d5cbc8c52d0f12c6152f97b6c6210f3` |
 | `output/translations/matthew_24.json` | `f7d3ae6c9af6c0398ccf5b3b3f1979c13fd1046af56ec6e9ec71796615948685` |
 | `output/translations/matthew_25.json` | `349a0a55ec3adbafd5c0aa40ecc2f10394050e1b1237d14287613dee6c22b4f6` |

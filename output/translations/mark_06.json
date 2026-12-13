@@ -532,7 +532,7 @@
     "greek": "Αὐτὸς γὰρ ὁ Ἡρῴδης ἀποστείλας ἐκράτησεν τὸν Ἰωάννην καὶ ἔδησεν αὐτὸν ἐν φυλακῇ διὰ Ἡρῳδιάδα τὴν γυναῖκα Φιλίππου τοῦ ἀδελφοῦ αὐτοῦ, ὅτι αὐτὴν ἐγάμησεν·",
     "bsb_english": "For Herod himself had ordered that John be arrested and bound and imprisoned, on account of his brother Philip's wife Herodias, whom Herod had married.",
     "translation": {
-      "thai": "ก่อนหน้านี้ ตัวเฮโรดเองได้สั่งให้จับยอห์นมัดและจำขังในคุก เพราะเหตุนางเฮโรเดียส ภรรยาของฟีลิปน้องชายของตน เนื่องจากเฮโรดได้สมรสกับนาง",
+      "thai": "ก่อนหน้านี้ ตัวเฮโรดเองได้สั่งให้จับยอห์นมัดและจำขังในคุก เพราะเหตุนางเฮโรเดียส ภรรยาของฟีลิปซึ่งเป็นพี่น้องกับเฮโรด เนื่องจากเฮโรดได้สมรสกับนาง",
       "key_decisions": [
         {
           "greek": "Αὐτὸς γὰρ ὁ Ἡρῴδης",
@@ -546,8 +546,8 @@
         },
         {
           "greek": "διὰ Ἡρῳδιάδα τὴν γυναῖκα Φιλίππου τοῦ ἀδελφοῦ αὐτοῦ",
-          "thai": "เพราะเหตุนางเฮโรเดียส ภรรยาของฟีลิปน้องชายของตน",
-          "rationale": "Per uW writing-participants: introduces Herodias. Thai 'นางเฮโรเดียส' (Lady Herodias) — 'นาง' as honorific-female article. Per uW translate-names + translate-kinship: Φίλιππος = ฟีลิป (NOT the apostle, NOT the evangelist; Herod's brother). Per uW: probably older brother → 'น้องชาย' (younger brother) is acceptable per existing Mark glossary practice or 'พี่น้อง' for unspecified — uW says Philip was likely older, so could use 'พี่ชาย,' but Thai biblical convention often defaults to 'น้องชาย' (younger) for ἀδελφός without further specification — we use 'น้องชาย' for consistency with Mark 1:16's 'ซีโมนและอันดรูว์น้องชายของเขา' usage. JOSEPHUS COMPLICATION: Josephus says Herodias's first husband was 'Herod' (another son of Herod the Great), not Philip — Mark's 'Philip' may be a tradition-conflation (Herodias's daughter Salome did marry the tetrarch Philip). We preserve Mark's testimony as-is."
+          "thai": "เพราะเหตุนางเฮโรเดียส ภรรยาของฟีลิปซึ่งเป็นพี่น้องกับเฮโรด",
+          "rationale": "Retain the name Philip as given by Mark. The kinship expression does not identify the elder brother."
         },
         {
           "greek": "ὅτι αὐτὴν ἐγάμησεν",
@@ -568,7 +568,7 @@
     "greek": "ἔλεγεν γὰρ ὁ Ἰωάννης τῷ Ἡρῴδῃ ὅτι Οὐκ ἔξεστίν σοι ἔχειν τὴν γυναῖκα τοῦ ἀδελφοῦ σου.",
     "bsb_english": "For John had been telling Herod, \"It is not lawful for you to have your brother's wife!\"",
     "translation": {
-      "thai": "เพราะยอห์นเคยทูลเฮโรดว่า “ไม่ถูกต้องตามธรรมบัญญัติ ที่ท่านจะรับภรรยาของน้องชายมาเป็นภรรยาของตน”",
+      "thai": "เพราะยอห์นเคยทูลเฮโรดว่า “ไม่ถูกต้องตามธรรมบัญญัติ ที่ท่านจะรับภรรยาของพี่น้องชายของท่านมาเป็นภรรยาของตน”",
       "key_decisions": [
         {
           "greek": "ἔλεγεν γὰρ ὁ Ἰωάννης τῷ Ἡρῴδῃ",
@@ -577,7 +577,7 @@
         },
         {
           "greek": "Οὐκ ἔξεστίν σοι ἔχειν τὴν γυναῖκα τοῦ ἀδελφοῦ σου",
-          "thai": "‘ไม่ถูกต้องตามธรรมบัญญัติ ที่ท่านจะรับภรรยาของน้องชายมาเป็นภรรยาของตน’",
+          "thai": "‘ไม่ถูกต้องตามธรรมบัญญัติ ที่ท่านจะรับภรรยาของพี่น้องชายของท่านมาเป็นภรรยาของตน’",
           "rationale": "Per uW figs-quotations + figs-yousingular: direct quotation; σοι/σου singular (John addressing Herod individually). ἔξεστιν = 'it is permitted/lawful' — legal-Torah verb. Thai 'ไม่ถูกต้องตามธรรมบัญญัติ' (not-correct according-to Torah) makes the legal basis explicit (Lev 18:16; 20:21 forbid taking a brother's wife while the brother is alive). For 'ท่าน' (formal-respectful 2nd-person) for Herod — John speaks with prophetic firmness but conventional deference. ἔχειν τὴν γυναῖκα = 'to have the wife' — euphemistic legal phrase for marriage/sexual union. Thai 'รับ...มาเป็นภรรยาของตน' (take...as one's wife) makes the marriage explicit per uW."
         }
       ],
