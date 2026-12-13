@@ -440,7 +440,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 **72** ส่วนที่ประชาชนที่เหลือถวาย เป็นทองคำ 20,000 ดาริค เงิน 2,000 มินา และเสื้อสำหรับปุโรหิต 67 ตัว
 
-**73** ดังนั้น บรรดาปุโรหิต คนเลวี คนเฝ้าประตู นักร้อง และผู้รับใช้ประจำพระวิหาร พร้อมกับประชาชนบางส่วน และชนอิสราเอลที่เหลือ ก็ตั้งถิ่นฐานในเมืองของตน เมื่อถึงเดือนที่เจ็ด ชนอิสราเอลก็อยู่ในเมืองของตน
+**73** ดังนั้น บรรดาปุโรหิต คนเลวี คนเฝ้าประตู นักร้อง และผู้รับใช้ประจำพระวิหาร พร้อมกับประชาชนบางส่วน รวมทั้งชนอิสราเอลทั้งปวง ก็ตั้งถิ่นฐานในเมืองของตน เมื่อถึงเดือนที่เจ็ด ชนอิสราเอลก็อยู่ในเมืองของตน
 
 ---
 
@@ -916,7 +916,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/nehemiah_04.json` | `67fac22bd8928a4f3bde9d8eeb0dff9a1397c77837c722c615b2661be94668ce` |
 | `output/translations/nehemiah_05.json` | `0079c73e58cad14fbc159a10e8f6d06ce6a05d2a8c78f91cf8b21d25252e11f4` |
 | `output/translations/nehemiah_06.json` | `6669aa014b9aa9d193d9708fd82e1a3657477cfa9f5d10c3b82c335d4ad52891` |
-| `output/translations/nehemiah_07.json` | `76c602f68064bcb0035546af7a15ad08d7117cc3d79effa2b0dd93a2dd806dc9` |
+| `output/translations/nehemiah_07.json` | `cfb1aced737548eecfa315659692d7ac1cda803f3225f5af766c3eb7de8f7615` |
 | `output/translations/nehemiah_08.json` | `c675e12623aafdd084b2c515e8916f864db2154559e555c02f1090a61edea62c` |
 | `output/translations/nehemiah_09.json` | `0063ba622ef0cc90f726e47ab8ec151fef5b3e733051c6695d6ba72ab23ff0c7` |
 | `output/translations/nehemiah_10.json` | `b9abde70b9d85f1380b4327e41932c2e630d6651ce139535584b16d8bf8637b4` |
