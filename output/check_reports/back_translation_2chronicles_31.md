@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Hezekiah reestablished the divisions of the priests and Levites, each division according to its duty, both priests and Levites, for burnt offerings and peace offerings, to minister, to give thanks, and to praise at the gates of the dwelling of the LORD.
   - BSB:  Hezekiah reestablished the divisions of the priests and Levites—each of them according to their duties as priests or Levites—for the burnt offerings and peace offerings, for ministry, for giving thanks, and for singing praises at the gates of the LORD’s dwelling.
 - **2 Chronicles 31:3** (sim=0.26)
-  - Thai: กษัตริย์ยังทรงกำหนดส่วนของพระองค์จากทรัพย์สินส่วนพระองค์สำหรับเครื่องเผาบูชา คือเครื่องเผาบูชาประจำเช้าและเย็น เครื่องเผาบูชาในวันสะบาโต วันขึ้นค่ำ และเทศกาลตามกำหนด ตามที่เขียนไว้ในธรรมบัญญัติขององค์พระผู้เป็นเจ้า
+  - Thai: กษัตริย์ยังทรงกำหนดส่วนของพระองค์จากทรัพย์สินส่วนพระองค์สำหรับเครื่องเผาบูชา คือเครื่องเผาบูชาประจำเช้าและเย็น เครื่องเผาบูชาในวันสะบาโต วันขึ้นเดือนใหม่ และเทศกาลตามกำหนด ตามที่เขียนไว้ในธรรมบัญญัติขององค์พระผู้เป็นเจ้า
   - Back: The king also appointed his portion from his own possessions for the burnt offerings—the morning and evening burnt offerings, and the burnt offerings for the Sabbaths, New Moons, and appointed feasts—as written in the Law of the LORD.
   - BSB:  The king contributed from his own possessions for the regular morning and evening burnt offerings and for the burnt offerings on the Sabbaths, New Moons, and appointed feasts, as written in the Law of the LORD.
 - **2 Chronicles 31:5** (sim=0.13)

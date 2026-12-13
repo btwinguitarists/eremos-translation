@@ -4177,7 +4177,7 @@ _ถึงหัวหน้านักดนตรี ตามทำนอง
 
 **2** จงเปล่งเสียงเพลง จงตีรำมะนา จงบรรเลงพิณและพิณเขาคู่อันไพเราะ
 
-**3** จงเป่าเขาสัตว์ในวันขึ้นค่ำ และในวันเพ็ญซึ่งเป็นวันเทศกาลของเรา
+**3** จงเป่าเขาสัตว์ในวันขึ้นเดือนใหม่ และในวันเพ็ญซึ่งเป็นวันเทศกาลของเรา
 
 **4** เพราะนี่เป็นกฎเกณฑ์สำหรับอิสราเอล เป็นพระบัญชาของพระเจ้าแห่งยาโคบ
 
@@ -7973,7 +7973,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_78.json` | `abc9a1f20077ca27f970ce81d7e05b750726ae409de60634f93a1390915b4a4a` |
 | `output/translations/psalms_79.json` | `38c01e265ae5c9efa297aeb2dfc0424efc801a4baf50e5752d3a0614cb983ff7` |
 | `output/translations/psalms_80.json` | `ae1697b75ca16c5fb70d7e3fba8acb8d425a8eaad8e11e0552b25b5663c518e7` |
-| `output/translations/psalms_81.json` | `c117f02d4600c899c2c76ecf918cecda403f6fcc897845d3f7000af7a86b781d` |
+| `output/translations/psalms_81.json` | `214057bc0251b8ac7c0a64a26c4b944c75d5f0b9960e4ae98d554dba99a9a931` |
 | `output/translations/psalms_82.json` | `e24834f3c147924fa9e95e613b6d9abe4cdcc31075d17c729e4e61085e53817f` |
 | `output/translations/psalms_83.json` | `966e27eb29bb4b6b6660ac38c0a23450d492ce4e8e81e1b08ac471cdae5a6bb4` |
 | `output/translations/psalms_84.json` | `c2ea6c4fd4af36fbc30b68bdb0bf6cb6567c6c98e6b18e92c5b66c093cb72379` |

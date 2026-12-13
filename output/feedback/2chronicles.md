@@ -3068,7 +3068,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**3** กษัตริย์ยังทรงกำหนดส่วนของพระองค์จากทรัพย์สินส่วนพระองค์สำหรับเครื่องเผาบูชา คือเครื่องเผาบูชาประจำเช้าและเย็น เครื่องเผาบูชาในวันสะบาโต วันขึ้นค่ำ และเทศกาลตามกำหนด ตามที่เขียนไว้ในธรรมบัญญัติขององค์พระผู้เป็นเจ้า
+**3** กษัตริย์ยังทรงกำหนดส่วนของพระองค์จากทรัพย์สินส่วนพระองค์สำหรับเครื่องเผาบูชา คือเครื่องเผาบูชาประจำเช้าและเย็น เครื่องเผาบูชาในวันสะบาโต วันขึ้นเดือนใหม่ และเทศกาลตามกำหนด ตามที่เขียนไว้ในธรรมบัญญัติขององค์พระผู้เป็นเจ้า
 
 > ___
 
@@ -3824,7 +3824,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/2chronicles_28.json` | `985210768f5d4c3f4834e5b8c253c762bdb93a9da1413ebc603d7bdb2b74c337` |
 | `output/translations/2chronicles_29.json` | `4bca26a61b985412d19f42abfb3efaee5257743cd084af2f58b95f1390c50daf` |
 | `output/translations/2chronicles_30.json` | `7d287b795f338f1ecd91bbc209eb1fe54c38db1ff61fb792fdec865a49e8a3bb` |
-| `output/translations/2chronicles_31.json` | `02fd14b9bb0abd8b5fb5b76c50bbb83aba832dbef696211a06504277d9d44bad` |
+| `output/translations/2chronicles_31.json` | `d41b68dfebac517d5d41933f781117e9cf98098b9ff384d34a83ac05a2a4cf3b` |
 | `output/translations/2chronicles_32.json` | `ae168a5429cdc461a4cae6656efd4a514a6476e440df255ca8b51df54570e1d1` |
 | `output/translations/2chronicles_33.json` | `6f65eb3d980f3c3d6f32c09567f2926a8e1cac71a674cf1d14a038b03c01ccf2` |
 | `output/translations/2chronicles_34.json` | `a92ab75ce3568b9810f6620fca1a6de92ff9d968cf664cc299b2a74c8934713f` |

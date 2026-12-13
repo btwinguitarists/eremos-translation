@@ -210,7 +210,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**16** เพราะฉะนั้น อย่าให้ผู้ใดตัดสินพวกท่านในเรื่องการกินหรือการดื่ม หรือในเรื่องเทศกาลหรือวันขึ้นค่ำหรือวันสะบาโต
+**16** เพราะฉะนั้น อย่าให้ผู้ใดตัดสินพวกท่านในเรื่องการกินหรือการดื่ม หรือในเรื่องเทศกาลหรือวันขึ้นเดือนใหม่หรือวันสะบาโต
 
 > ___
 
@@ -431,7 +431,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/colossians_01.json` | `0cd55fcc0494624405d7088cefcaf11a1b51342f6fdcf5acaca2b5db1f85303e` |
-| `output/translations/colossians_02.json` | `b1e33cdaa0181d9eb6ae3925e87e7368bdae92892039698ffb715d5cde79ff18` |
+| `output/translations/colossians_02.json` | `87823a9612e0991aef88cd713f270daa022180eb627a1a70d153074d5bd1deb1` |
 | `output/translations/colossians_03.json` | `d0978484b0a57e06557c498dca45b2485b3708157b49f12299e0c2eff10c575a` |
 | `output/translations/colossians_04.json` | `089462cf12ee81acae9a9746880a07b74ad30699c51549ebe86a3fbbf9538d53` |
 
