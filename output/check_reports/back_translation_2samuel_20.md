@@ -11,8 +11,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **2SA 20:1** (sim=0.25)
-  - Thai: และที่นั่นได้มีชายเบลียัลคนหนึ่งบังเอิญอยู่ ชื่อของเขาคือเชบาบุตรของบิครี คนเบนยามิน และเขาเป่าแตรเขาแกะและพูดว่า “เราไม่มีส่วนในดาวิด และเราไม่มีมรดกในบุตรของเจสซี ทุกคนไปยังเต็นท์ของตน อิสราเอลเอ๋ย”
-  - Back: And there happened to be there a man of Belial whose name was Sheba son of Bichri, a Benjamite. And he blew the ram's horn and said, 'We have no portion in David, and no inheritance in the son of Jesse. Every man to his tents, O Israel!'
+  - Thai: บังเอิญมีชายชั่ว (เบลียัล) คนหนึ่งอยู่ที่นั่น ชื่อของเขาคือเชบาบุตรของบิครี คนเบนยามิน และเขาเป่าแตรเขาแกะและพูดว่า “เราไม่มีส่วนในดาวิด และเราไม่มีมรดกในบุตรของเจสซี ทุกคนไปยังเต็นท์ของตน อิสราเอลเอ๋ย”
+  - Back: And there happened to be there a wicked man (Belial) whose name was Sheba son of Bichri, a Benjamite. And he blew the ram's horn and said, 'We have no portion in David, and no inheritance in the son of Jesse. Every man to his tents, O Israel!'
   - BSB:  Now a worthless man named Sheba son of Bichri, a Benjamite, happened to be there, and he blew the ram’s horn and shouted: “We have no share in David, no inheritance in Jesse’s son. Every man to his tent, O Israel!”
 - **2SA 20:3** (sim=0.08)
   - Thai: และดาวิดเสด็จมาที่บ้านของพระองค์ที่เยรูซาเล็ม และกษัตริย์ทรงเอานางสนมสิบคนที่พระองค์ทรงเหลือไว้เพื่อรักษาวัง และทรงวางพวกนางในบ้านที่มีการเฝ้า และทรงเลี้ยงพวกนาง แต่ไม่ได้ทรงหลับนอนกับพวกนาง และพวกนางอยู่ในที่กักจนถึงวันที่ตาย อยู่อย่างแม่ม่ายทั้งที่สามียังมีชีวิตอยู่
