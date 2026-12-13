@@ -108,7 +108,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **23** เมื่อทรงถูกด่าว่า พระองค์ไม่ทรงด่าตอบ เมื่อทรงทนทุกข์ พระองค์ไม่ทรงข่มขู่ใคร แต่ทรงมอบพระองค์เองไว้กับผู้ที่ทรงพิพากษาอย่างเที่ยงธรรม
 
-**24** พระองค์เองทรงรับเอาบาปของเราไว้ในพระกายของพระองค์บนต้นไม้นั้น เพื่อเราจะตายต่อบาปและมีชีวิตอยู่เพื่อความชอบธรรม “โดยรอยรับบาดเจ็บของพระองค์ ท่านทั้งหลายก็ได้รับการรักษา”
+**24** พระองค์เองทรงรับเอาบาปของเราไว้ในพระกายของพระองค์บนต้นไม้นั้น เพื่อเราจะตายต่อบาปและมีชีวิตอยู่เพื่อความชอบธรรม “โดยรอยแผลของพระองค์ ท่านทั้งหลายก็ได้รับการรักษา”
 
 **25** เพราะ “ท่านเคยเป็นเหมือนแกะที่หลงทาง” แต่บัดนี้ท่านได้กลับมาหาผู้เลี้ยงและผู้ดูแลจิตวิญญาณของท่านทั้งหลาย
 
@@ -243,7 +243,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/1peter_01.json` | `331a0bf905aaddd1f544f040016f5490872dac427974e89ffce283a289b79abc` |
-| `output/translations/1peter_02.json` | `93076ab42cf022d631febba237518fb65ddaed50b1f838fe2a573c0fed5ceaee` |
+| `output/translations/1peter_02.json` | `2773fb124eeb640fdeb60a65f122e9a08a1f519657cc7d93811e8e30e01ce1be` |
 | `output/translations/1peter_03.json` | `ad2ba305ea04dc541e6e243efb96a672e945d6d68bb0836734886295ee13928c` |
 | `output/translations/1peter_04.json` | `4bb573bee67588f1e83733c1769dcc2f141bf2609ed12a36f05b007734d4d452` |
 | `output/translations/1peter_05.json` | `c96cd786e246ed8851ddf973ec638430d3f78b58d7ed2a6c653526e041f4215b` |
