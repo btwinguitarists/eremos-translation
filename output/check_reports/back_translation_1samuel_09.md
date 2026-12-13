@@ -18,9 +18,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: และพวกเขาตื่นแต่เช้า และเป็นไปเหมือนการขึ้นของรุ่งอรุณ และซามูเอลเรียกต่อซาอูลบนหลังคาพูดว่า "จงลุกขึ้นและข้าจะส่งเจ้า" และซาอูลลุกขึ้น และพวกเขาทั้งสองออกไป เขาและซามูเอล สู่ข้างนอก
   - Back: They rose early, and it was as the dawn was coming up — Samuel called to Saul on the roof, saying, 'Arise, and I will send you off.' Saul arose, and they went out — both of them, he and Samuel, outside.
   - BSB:  They got up early in the morning, and just before dawn Samuel called to Saul on the roof, “Get ready, and I will send you on your way!” So Saul got ready, and both he and Samuel went outside together.
-- **1SA 9:27** (sim=0.31)
-  - Thai: พวกเขาลงสู่เขตของเมือง และซามูเอลพูดต่อซาอูลว่า "จงพูดกับคนหนุ่มให้ผ่านไปต่อพระพักตร์ของเรา" — และเขาผ่านไป — "และเจ้าจงยืนเหมือนวันนี้ และข้าจะให้เจ้าได้ยินซึ่งพระวจนะของพระเจ้า"
-  - Back: They were going down at the edge of the city, and Samuel said to Saul, 'Speak to the young man and let him pass on before us — and he passed on — and you stand as today, and I will let you hear the word of God.'
+- **1SA 9:27** (sim=0.30)
+  - Thai: พวกเขาลงสู่เขตของเมือง และซามูเอลพูดต่อซาอูลว่า "จงพูดกับคนหนุ่มให้เดินล่วงหน้าเราไป" — และเขาก็เดินล่วงหน้าไป — "และเจ้าจงหยุดอยู่ตรงนี้สักครู่ และข้าจะให้เจ้าได้ยินซึ่งพระวจนะของพระเจ้า"
+  - Back: They were going down at the edge of the city, and Samuel said to Saul, 'Speak to the young man and let him pass on before us — and he passed on — and you stop here for a moment, and I will let you hear the word of God.'
   - BSB:  As they were going down to the edge of the city, Samuel said to Saul, “Tell the servant to go on ahead of us, but you stay for a while, and I will reveal to you the word of God.” So the servant went on.
 
 ## Acceptable
