@@ -18,6 +18,12 @@
         }
       ],
       "notes": "ความแตกต่างของการนับข้อ: MT ดนล 6:1 = อังกฤษ/BSB 5:31 (ดาริอัสรับราชอาณาจักร) และตลอดบท MT 6:N = อังกฤษ 6:(N-1) ฉบับเอเรโมสยึดการนับ MT; ช่อง bsb_english ถูกแก้ให้ตรง ควรลงทะเบียนใน versification_map.json ที่การตรวจท้ายเล่ม"
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:1",
+      "english_ref": "Daniel 5:31",
+      "bsb_ref": "Daniel 5:31",
+      "diverges": true
     }
   },
   {
@@ -39,6 +45,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:2",
+      "english_ref": "Daniel 6:1",
+      "bsb_ref": "Daniel 6:1",
+      "diverges": true
     }
   },
   {
@@ -60,6 +72,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:3",
+      "english_ref": "Daniel 6:2",
+      "bsb_ref": "Daniel 6:2",
+      "diverges": true
     }
   },
   {
@@ -86,6 +104,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:4",
+      "english_ref": "Daniel 6:3",
+      "bsb_ref": "Daniel 6:3",
+      "diverges": true
     }
   },
   {
@@ -112,6 +136,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:5",
+      "english_ref": "Daniel 6:4",
+      "bsb_ref": "Daniel 6:4",
+      "diverges": true
     }
   },
   {
@@ -133,6 +163,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:6",
+      "english_ref": "Daniel 6:5",
+      "bsb_ref": "Daniel 6:5",
+      "diverges": true
     }
   },
   {
@@ -154,6 +190,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:7",
+      "english_ref": "Daniel 6:6",
+      "bsb_ref": "Daniel 6:6",
+      "diverges": true
     }
   },
   {
@@ -164,7 +206,7 @@
     "aramaic": "אִתְיָעַ֜טוּ כֹּ֣ל׀סָרְכֵ֣י מַלְכוּתָ֗א סִגְנַיָּ֤א וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ הַדָּֽבְרַיָּ֣א וּפַחֲוָתָ֔א לְקַיָּמָ֤ה קְיָם֙ מַלְכָּ֔א וּלְתַקָּפָ֖ה אֱסָ֑ר דִּ֣י כָל־דִּֽי־יִבְעֵ֣ה בָ֠עוּ מִן־כָּל־אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד־יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְגֹ֖ב אַרְיָוָתָֽא׃",
     "bsb_english": "All the royal administrators, prefects, satraps, advisers, and governors have agreed that the king should establish an ordinance and enforce a decree that for thirty days anyone who petitions any god or man except you, O king, will be thrown into the den of lions.",
     "translation": {
-      "thai": "บรรดาข้าราชการของราชอาณาจักร ทั้งข้าหลวง สมุหเทศาภิบาล ที่ปรึกษา และผู้ว่าราชการ ได้ปรึกษาพร้อมใจกันว่า ขอกษัตริย์ทรงออกพระราชกฤษฎีกาและตราข้อห้ามว่า ผู้ใดที่ทูลขอต่อเทพเจ้าหรือมนุษย์ผู้ใดภายในสามสิบวัน นอกจากต่อฝ่าพระบาท ข้าแต่กษัตริย์ ผู้นั้นจะต้องถูกโยนลงในถ้ำสิงโต",
+      "thai": "ผู้อำนวยการทุกคนของราชอาณาจักร ตลอดจนข้าหลวง สมุหเทศาภิบาล ที่ปรึกษา และผู้ว่าราชการ ได้ปรึกษาพร้อมใจกันว่า ขอกษัตริย์ทรงออกพระราชกฤษฎีกาและตราข้อห้ามว่า ผู้ใดที่ทูลขอต่อเทพเจ้าหรือมนุษย์ผู้ใดภายในสามสิบวัน นอกจากต่อฝ่าพระบาท ข้าแต่กษัตริย์ ผู้นั้นจะต้องถูกโยนลงในถ้ำสิงโต",
       "thai_literal": null,
       "thai_summary": "ศัตรูหลอกให้กษัตริย์ออกกฤษฎีกาห้ามทูลขอต่อผู้ใดนอกจากกษัตริย์เป็นเวลาสามสิบวัน",
       "key_decisions": [
@@ -185,6 +227,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:8",
+      "english_ref": "Daniel 6:7",
+      "bsb_ref": "Daniel 6:7",
+      "diverges": true
     }
   },
   {
@@ -206,6 +254,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:9",
+      "english_ref": "Daniel 6:8",
+      "bsb_ref": "Daniel 6:8",
+      "diverges": true
     }
   },
   {
@@ -227,6 +281,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:10",
+      "english_ref": "Daniel 6:9",
+      "bsb_ref": "Daniel 6:9",
+      "diverges": true
     }
   },
   {
@@ -258,6 +318,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:11",
+      "english_ref": "Daniel 6:10",
+      "bsb_ref": "Daniel 6:10",
+      "diverges": true
     }
   },
   {
@@ -284,6 +350,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:12",
+      "english_ref": "Daniel 6:11",
+      "bsb_ref": "Daniel 6:11",
+      "diverges": true
     }
   },
   {
@@ -310,6 +382,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:13",
+      "english_ref": "Daniel 6:12",
+      "bsb_ref": "Daniel 6:12",
+      "diverges": true
     }
   },
   {
@@ -336,6 +414,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:14",
+      "english_ref": "Daniel 6:13",
+      "bsb_ref": "Daniel 6:13",
+      "diverges": true
     }
   },
   {
@@ -362,6 +446,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:15",
+      "english_ref": "Daniel 6:14",
+      "bsb_ref": "Daniel 6:14",
+      "diverges": true
     }
   },
   {
@@ -388,6 +478,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:16",
+      "english_ref": "Daniel 6:15",
+      "bsb_ref": "Daniel 6:15",
+      "diverges": true
     }
   },
   {
@@ -414,6 +510,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:17",
+      "english_ref": "Daniel 6:16",
+      "bsb_ref": "Daniel 6:16",
+      "diverges": true
     }
   },
   {
@@ -440,6 +542,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:18",
+      "english_ref": "Daniel 6:17",
+      "bsb_ref": "Daniel 6:17",
+      "diverges": true
     }
   },
   {
@@ -466,6 +574,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:19",
+      "english_ref": "Daniel 6:18",
+      "bsb_ref": "Daniel 6:18",
+      "diverges": true
     }
   },
   {
@@ -476,14 +590,14 @@
     "aramaic": "בֵּאדַ֣יִן מַלְכָּ֔א בִּשְׁפַּרְפָּרָ֖א יְק֣וּם בְּנָגְהָ֑א וּבְהִ֨תְבְּהָלָ֔ה לְגֻבָּ֥א דִֽי־אַרְיָוָתָ֖א אֲזַֽל׃",
     "bsb_english": "At the first light of dawn, the king got up and hurried to the den of lions.",
     "translation": {
-      "thai": "พอรุ่งสาง กษัตริย์ก็ทรงตื่นบรรทมแต่เช้าตรู่ และรีบเสด็จไปยังถ้ำสิงโตด้วยความกระวนกระวาย",
+      "thai": "พอรุ่งสาง กษัตริย์ก็ทรงลุกขึ้นแต่เช้าตรู่ และรีบเสด็จไปยังถ้ำสิงโตด้วยความกระวนกระวาย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "hebrew": "בִּשְׁפַּרְפָּרָא יְקוּם בְּנָגְהָא",
-          "rendering": "พอรุ่งสาง กษัตริย์ก็ทรงตื่นบรรทมแต่เช้าตรู่",
-          "rationale": "שְׁפַרְפָּרָא (รุ่งอรุณ) — กษัตริย์ทรงตื่นแต่เช้าตรู่ด้วยความร้อนใจ"
+          "rendering": "พอรุ่งสาง กษัตริย์ก็ทรงลุกขึ้นแต่เช้าตรู่",
+          "rationale": "שְׁפַרְפָּרָא (รุ่งอรุณ) — กษัตริย์ทรงลุกขึ้นแต่เช้าตรู่ด้วยความร้อนใจ"
         },
         {
           "hebrew": "לְגֻבָּא דִי־אַרְיָוָתָא אֲזַל",
@@ -492,6 +606,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:20",
+      "english_ref": "Daniel 6:19",
+      "bsb_ref": "Daniel 6:19",
+      "diverges": true
     }
   },
   {
@@ -518,6 +638,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:21",
+      "english_ref": "Daniel 6:20",
+      "bsb_ref": "Daniel 6:20",
+      "diverges": true
     }
   },
   {
@@ -539,6 +665,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:22",
+      "english_ref": "Daniel 6:21",
+      "bsb_ref": "Daniel 6:21",
+      "diverges": true
     }
   },
   {
@@ -570,6 +702,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:23",
+      "english_ref": "Daniel 6:22",
+      "bsb_ref": "Daniel 6:22",
+      "diverges": true
     }
   },
   {
@@ -596,6 +734,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:24",
+      "english_ref": "Daniel 6:23",
+      "bsb_ref": "Daniel 6:23",
+      "diverges": true
     }
   },
   {
@@ -622,6 +766,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:25",
+      "english_ref": "Daniel 6:24",
+      "bsb_ref": "Daniel 6:24",
+      "diverges": true
     }
   },
   {
@@ -643,6 +793,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:26",
+      "english_ref": "Daniel 6:25",
+      "bsb_ref": "Daniel 6:25",
+      "diverges": true
     }
   },
   {
@@ -674,6 +830,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:27",
+      "english_ref": "Daniel 6:26",
+      "bsb_ref": "Daniel 6:26",
+      "diverges": true
     }
   },
   {
@@ -705,6 +867,12 @@
         }
       ],
       "notes": null
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:28",
+      "english_ref": "Daniel 6:27",
+      "bsb_ref": "Daniel 6:27",
+      "diverges": true
     }
   },
   {
@@ -731,6 +899,12 @@
         }
       ],
       "notes": "ความแตกต่างของการนับข้อ: MT ดนล 6:29 = อังกฤษ/BSB 6:28 (ข้อสุดท้ายของบท)"
+    },
+    "versification": {
+      "mt_ref": "Daniel 6:29",
+      "english_ref": "Daniel 6:28",
+      "bsb_ref": "Daniel 6:28",
+      "diverges": true
     }
   }
 ]
