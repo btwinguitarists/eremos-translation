@@ -5,8 +5,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 - Verses checked: 23
 - Missing back-translations: **0**
 - Flagged (low similarity AND no rationale): **0**
-- Low similarity but with rationale: 6
-- Acceptable similarity: 17
+- Low similarity but with rationale: 5
+- Acceptable similarity: 18
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
@@ -22,10 +22,6 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Thai: เพื่อยึดของและริบของปล้น เพื่อตวัดมือของเจ้าต่อสู้ที่ร้างซึ่งกลับมีคนอาศัย และต่อสู้ชนชาติที่ถูกรวบรวมมาจากบรรดาประชาชาติ ผู้ได้สะสมฝูงสัตว์และทรัพย์สมบัติ และอาศัยอยู่ที่ใจกลางแผ่นดิน
   - Back: to seize spoil and plunder loot, to turn your hand against ruins that are inhabited again, and against a people gathered from the nations, who have amassed livestock and possessions, and who live at the center of the land.
   - BSB:  in order to seize the spoil and carry off the plunder, to turn a hand against the desolate places now inhabited and against a people gathered from the nations, who have acquired livestock and possessions and who live at the center of the land.’
-- **Ezekiel 38:13** (sim=0.34)
-  - Thai: เชบา เดดาน และพ่อค้าแห่งทารชิชพร้อมกับบรรดาพ่อค้าหนุ่มผู้กล้าทั้งสิ้นของเมืองจะกล่าวแก่เจ้าว่า ‘เจ้ามาเพื่อยึดของหรือ เจ้าระดมหมู่กองของเจ้ามาเพื่อริบของปล้น เพื่อขนเงินและทอง เพื่อเอาฝูงสัตว์และทรัพย์สมบัติ เพื่อยึดของมากมายมหาศาลหรือ’
-  - Back: Sheba, Dedan, and the merchants of Tarshish with all its bold young traders will say to you, 'Have you come to seize spoil? Have you mustered your hordes to plunder loot, to carry off silver and gold, to take livestock and possessions, to seize vast spoil?'
-  - BSB:  Sheba and Dedan and the merchants of Tarshish with all its villages will ask, ‘Have you come to capture the plunder? Have you assembled your hordes to carry away loot, to make off with silver and gold, to take cattle and goods, to seize great spoil?’
 - **Ezekiel 38:16** (sim=0.06)
   - Thai: เจ้าจะยกขึ้นมาต่อสู้อิสราเอลประชากรของเรา ดุจเมฆที่ปกคลุมแผ่นดิน กอกเอ๋ย เหตุการณ์นี้จะเกิดขึ้นในยุคสุดท้าย เมื่อเรานำเจ้ามาต่อสู้แผ่นดินของเรา เพื่อบรรดาประชาชาติจะรู้จักเรา ในเวลาที่เราสำแดงความบริสุทธิ์ของเราผ่านทางเจ้าต่อหน้าต่อตาพวกเขา
   - Back: You will go up to attack my people Israel like a cloud covering the land. O Gog, this will happen in the last days, when I bring you against my land, so that the nations may know me when I show my holiness through you before their eyes.
@@ -37,4 +33,4 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## Acceptable
 
-17 verses passed the similarity threshold without issue.
+18 verses passed the similarity threshold without issue.
