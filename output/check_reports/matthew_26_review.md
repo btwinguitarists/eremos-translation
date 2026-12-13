@@ -6,11 +6,13 @@
 | TNBT structural comparison | ✅ clean | [tnbt_comparison_matthew_26.md](tnbt_comparison_matthew_26.md) |
 | OT citation acknowledgment | ✅ clean | [ot_citations_matthew_26.md](ot_citations_matthew_26.md) |
 | Synoptic parallels | ✅ clean | [parallel_passages.md](parallel_passages.md) |
-| Back-translation | ✅ clean | [(skipped)]((skipped)) |
+| Back-translation | ✅ clean | [back_translation_matthew_26.md](back_translation_matthew_26.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_matthew_26.md](summary_coverage_matthew_26.md) |
 | Claim consistency (hallucination) | ✅ clean | [claim_consistency_matthew_26.md](claim_consistency_matthew_26.md) |
 | Greek-field integrity | ✅ clean | [greek_field_integrity_matthew_26.md](greek_field_integrity_matthew_26.md) |
 | Phrase consistency (corpus-wide) | ✅ clean | [phrase_consistency.md](phrase_consistency.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_matthew_26.md](uw_wording_matthew_26.md) |
+| NT honorifics (royal register) | ✅ clean | [nt_honorifics_matthew_26.md](nt_honorifics_matthew_26.md) |
 
 ## Ship criterion
 

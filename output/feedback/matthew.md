@@ -274,7 +274,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** พลั่วฝัดข้าวอยู่ในพระหัตถ์ของพระองค์แล้ว พระองค์จะทรงชำระลานนวดข้าวของพระองค์ให้สะอาด และจะทรงรวบรวมข้าวสาลีของพระองค์เข้าในยุ้งฉาง ส่วนฟางลีบนั้นพระองค์จะทรงเผาด้วยไฟที่ไม่รู้ดับ
+**12** พลั่วฝัดข้าวอยู่ในพระหัตถ์ของพระองค์แล้ว พระองค์จะทรงชำระลานนวดข้าวของพระองค์ให้สะอาด และจะทรงรวบรวมข้าวสาลีของพระองค์เข้าในยุ้งฉาง ส่วนฟางลีบนั้นพระองค์จะทรงเผาด้วยไฟที่ไม่รู้ดับ”
 
 > ___
 
@@ -1646,7 +1646,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**49** แล้วพระองค์ทรงยื่นพระหัตถ์ไปยังสาวกของพระองค์ ตรัสว่า ‘ดูเถิด นี่คือมารดาของเราและพวกพี่น้องของเรา
+**49** แล้วพระองค์ทรงยื่นพระหัตถ์ไปยังสาวกของพระองค์ ตรัสว่า “ดูเถิด นี่คือมารดาของเราและพวกพี่น้องของเรา
 
 > ___
 
@@ -2846,7 +2846,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**5** “จงบอกกับธิดาแห่งศิโยนว่า ดูเถิด กษัตริย์ของเจ้ากำลังเสด็จมาหาเจ้า ด้วยพระทัยอ่อนสุภาพ ทรงประทับบนแม่ลา และบนลูกลา คือลูกของสัตว์ใช้งาน”
+**5** “จงบอกกับธิดาแห่งศิโยนว่า ดูเถิด กษัตริย์ของเจ้ากำลังเสด็จมาหาเจ้า ด้วยพระทัยอ่อนสุภาพ ทรงประทับบนลา และบนลูกลา คือลูกของสัตว์ใช้งาน”
 
 > ___
 
@@ -2862,7 +2862,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**9** ฝูงชนที่เดินนำหน้าและที่ตามเสด็จมาต่างร้องว่า “โฮซันนาแด่บุตรของดาวิด จงสรรเสริญผู้ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้า โฮซันนาในที่สูงสุด”
+**9** ฝูงชนที่เดินนำหน้าและที่ตามเสด็จมาต่างร้องว่า “โฮซันนาแด่บุตรของดาวิด ขอให้ผู้ที่มาในพระนามขององค์พระผู้เป็นเจ้าได้รับพระพร โฮซันนาในที่สูงสุด”
 
 > ___
 
@@ -2958,7 +2958,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**33** จงฟังคำอุปมาอีกเรื่องหนึ่ง มีเจ้าของที่ดินคนหนึ่งปลูกสวนองุ่น ก่อกำแพงล้อมรอบ ขุดบ่อย่ำองุ่นในสวน และสร้างหอคอย แล้วให้คนเช่าสวนเช่า จากนั้นก็เดินทางไปต่างถิ่น
+**33** “จงฟังคำอุปมาอีกเรื่องหนึ่ง มีเจ้าของที่ดินคนหนึ่งปลูกสวนองุ่น ก่อกำแพงล้อมรอบ ขุดบ่อย่ำองุ่นในสวน และสร้างหอคอย แล้วให้คนเช่าสวนเช่า จากนั้นก็เดินทางไปต่างถิ่น
 
 > ___
 
@@ -3298,7 +3298,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**25** วิบัติแก่พวกท่าน พวกธรรมาจารย์และพวกฟาริสี คนหน้าซื่อใจคด เพราะพวกท่านชำระภายนอกของถ้วยและจาน แต่ภายในเต็มไปด้วยความโลภและความเหลือเฟือ
+**25** วิบัติแก่พวกท่าน พวกธรรมาจารย์และพวกฟาริสี คนหน้าซื่อใจคด เพราะพวกท่านชำระภายนอกของถ้วยและจาน แต่ภายในเต็มไปด้วยความโลภและการขาดการควบคุมตนเอง
 
 > ___
 
@@ -3330,7 +3330,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**33** เจ้าพวกงู เจ้าพวกเชื้อสายงูพิษ พวกท่านจะหนีให้พ้นจากการพิพากษาในนรกได้อย่างไร?
+**33** เจ้าพวกงู เจ้าพวกเชื้อสายงูพิษ พวกท่านจะหนีให้พ้นจากการถูกพิพากษาให้ตกนรกได้อย่างไร?
 
 > ___
 
@@ -3622,7 +3622,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**14** เพราะ [อาณาจักรสวรรค์] ก็เปรียบเหมือนชายคนหนึ่งที่กำลังจะเดินทางไปต่างแดน ได้เรียกทาสของตนมา และมอบทรัพย์สินของตนไว้กับพวกเขา
+**14** “เพราะ [อาณาจักรสวรรค์] ก็เปรียบเหมือนชายคนหนึ่งที่กำลังจะเดินทางไปต่างแดน ได้เรียกทาสของตนมา และมอบทรัพย์สินของตนไว้กับพวกเขา
 
 > ___
 
@@ -3778,7 +3778,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**6** ขณะที่พระเยซูประทับอยู่ที่หมู่บ้านเบธานีในบ้านของซีโมนคนที่เคยเป็นโรคเรื้อน
+**6** ขณะที่พระเยซูประทับอยู่ที่หมู่บ้านเบธานีในบ้านของซีโมนคนโรคเรื้อน
 
 > ___
 
@@ -3866,7 +3866,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**28** เพราะนี่เป็นโลหิตแห่งพันธสัญญาของเรา ที่หลั่งออกเพื่อคนเป็นอันมากให้ได้รับการยกโทษบาป
+**28** เพราะนี่เป็นโลหิตของเราแห่งพันธสัญญา ที่หลั่งออกเพื่อคนเป็นอันมากให้ได้รับการยกโทษบาป
 
 > ___
 
@@ -4158,7 +4158,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**25** ประชาชนทั้งสิ้นตอบว่า “ให้โลหิตของเขาตกอยู่บนเราและบนลูกหลานของเรา”
+**25** ประชาชนทั้งสิ้นตอบว่า “ให้โลหิตของเขาตกอยู่บนเราและบนลูกของเรา”
 
 > ___
 
@@ -4420,7 +4420,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/matthew_01.json` | `8fce10eb35cd7feceb5e531446701eb55f6cda97bcd3de3ff5eba581657ed8e2` |
 | `output/translations/matthew_02.json` | `cd08cda55a9c6eda9cc4c4a4fa01046e1126e5fcf0d712638d0fe9bd0ccffe49` |
-| `output/translations/matthew_03.json` | `eb3442a15d65fc225d02070f1bfc1dba4a5a95d059530b7e9aead6e441539efe` |
+| `output/translations/matthew_03.json` | `e30a6ea7e4633e8573ef09410dc633b3ae1cddc2e3ceb00be8f9e7ee48a40a38` |
 | `output/translations/matthew_04.json` | `dbe7be7b8f2419c9e557c36d0db3e0b797905fb5a00d12b2654b2877f1ddcae8` |
 | `output/translations/matthew_05.json` | `924d5fd9bfae4f73d173f2436cc320ea5bf84b2f0fd46d6012bc8a572ed226e3` |
 | `output/translations/matthew_06.json` | `b9be25e83c9961c10cb1aa2c721b8ba44f376d689a04f73b9fa444ac21d6db8e` |
@@ -4429,7 +4429,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_09.json` | `75a92406c6e13d1b502ee832ab45a7f202ef05a2152ef589b97fee330ddf4b74` |
 | `output/translations/matthew_10.json` | `3a5adf332a9ba584eb9fef8c0abbb39196e7f2d34b2088bb21e4356c869c87a6` |
 | `output/translations/matthew_11.json` | `4c92b30b02cd5a537a017327849d3da99d06bf9ab63eef33f9bec850c68b1cc0` |
-| `output/translations/matthew_12.json` | `5f2c29ea2291fa2ebb00f54de616a61db32d2d570669b48ab85154a127fd02ff` |
+| `output/translations/matthew_12.json` | `0366702d91975dbd2a9e7f81515197d3f7159f4464c78ae215ce173eaac582d3` |
 | `output/translations/matthew_13.json` | `d859a7a899b2802830c6955d5b12904bcc5503f8eeba45f08d89ee4e0b536b11` |
 | `output/translations/matthew_14.json` | `059b4e087b649eb0dee68f637515172f18c7de9519ddc618206fb6ffcb2e62da` |
 | `output/translations/matthew_15.json` | `2893d9ff9c5fc673d0034e4bdf034a886c2b6d6a94839bffb30e99e9b93942bf` |
@@ -4438,12 +4438,12 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_18.json` | `64c5a57dfe5c91ed2024f1393b642d4c181ee82918be84beead6dd9b2a40c501` |
 | `output/translations/matthew_19.json` | `5944e6bfb70717181edf4a33c52480e46e3eac39f8dc750fd618f400e4fca8bb` |
 | `output/translations/matthew_20.json` | `0dde68b2451b9619dd546406519f247c0135648a5ad04cba97f2f506c4472663` |
-| `output/translations/matthew_21.json` | `3a3173c6859efb09561b1122da306ec8f6ffd79d6ec566352f4b1b4a0ba00b9d` |
+| `output/translations/matthew_21.json` | `dece58b6bf6ff2a791e6656d50d3ccd0800811c50400dc4f100fea52656c4831` |
 | `output/translations/matthew_22.json` | `012da069542eeec37b7c3aa02e0fcd20a09c1995113b82a213feb5f6cb6e1b42` |
-| `output/translations/matthew_23.json` | `5e1d7d90e1db2c82e23f4ea18ed3f5517d5cbc8c52d0f12c6152f97b6c6210f3` |
+| `output/translations/matthew_23.json` | `4c80a7887e90d3cfc88b4ced0875fcb0c0b37b947bfee37225f42e3453b2e497` |
 | `output/translations/matthew_24.json` | `f7d3ae6c9af6c0398ccf5b3b3f1979c13fd1046af56ec6e9ec71796615948685` |
-| `output/translations/matthew_25.json` | `349a0a55ec3adbafd5c0aa40ecc2f10394050e1b1237d14287613dee6c22b4f6` |
-| `output/translations/matthew_26.json` | `d4aae1cfd129168927958ea2498c9499206a6ae0b0811f2b36eef24a000940cc` |
-| `output/translations/matthew_27.json` | `29fe12d373764abecadd3679872c2781eb794bd273dec9851819ec82497429ac` |
+| `output/translations/matthew_25.json` | `6273559db030ae694e2691eec9392749e48f5e345188954db8025e1128a60df2` |
+| `output/translations/matthew_26.json` | `922bbe1736256216dc49b0906413def6381c889e1bede32b4de6def835cfee9e` |
+| `output/translations/matthew_27.json` | `03c7970144e7bc59e1bce5ef1f1c474a3be7e9d5f64495c99dc604ab784d276e` |
 | `output/translations/matthew_28.json` | `f732de530d338cc7bf80820858e91000f17b667d7e647b92e34e8ba6f468a33e` |
 

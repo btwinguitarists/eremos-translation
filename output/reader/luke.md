@@ -2800,7 +2800,7 @@ _This reader edition shows the Thai translation and the contextual summary (บ�
 
 **37** เมื่อพระองค์เสด็จใกล้ทางลงจากภูเขามะกอกเทศ บรรดาสาวกทั้งหมดเริ่มเปล่งเสียงดังสรรเสริญพระเจ้าด้วยความยินดี เพราะการอัศจรรย์ทั้งหมดที่พวกเขาได้เห็น
 
-**38** พวกเขากล่าวว่า “ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าทรงพระเจริญ ขอสันติสุขจงมีในสวรรค์ และขอพระสิริจงมีในที่สูงสุด”
+**38** พวกเขากล่าวว่า “ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าได้รับพระพร ขอสันติสุขจงมีในสวรรค์ และขอพระสิริจงมีในที่สูงสุด”
 
 > _บริบท: เสียงโห่ร้องของสาวกอ้างสดุดี 118:26 — บทเพลงสดุดีฮาลเลลที่ร้องในเทศกาลปัสกา พระเยซูเสด็จเข้ากรุงเยรูซาเล็มในฐานะพระเมสสิยาห์ตามคำพยากรณ์ของเศคาริยาห์ 9:9 (กษัตริย์เสด็จมาอย่างถ่อมพระองค์บนหลังลา) สาวกแทรกคำว่า “กษัตริย์” เข้าไปในคำอ้างจากสดุดี ทำให้ชัดเจนว่าพวกเขาเข้าใจว่าพระเยซูคือพระเมสสิยาห์-กษัตริย์แห่งเชื้อสายของดาวิด_
 
@@ -3648,7 +3648,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_16.json` | `cc0c85da49de3b3597c5908a2a8322ea850213d8680539f96a322af4d086e663` |
 | `output/translations/luke_17.json` | `ffd3dadc947ec357e97417fb45809420ff43be73f6ebe13cfb06b8b8e0443a7e` |
 | `output/translations/luke_18.json` | `ff95059f8a8b7b966abb7df551a1f026008ecb898e4569c18b37f8ff8f9fefdf` |
-| `output/translations/luke_19.json` | `436ad54b52fc0248967ddb8c03737b445f63896b3727780fae2e3a84530ab88d` |
+| `output/translations/luke_19.json` | `9ba38cb1aabcf0a8b9a8e36fbaf13cace0b0b6ff7a656ca1b7b621d2277a233c` |
 | `output/translations/luke_20.json` | `7e3fe2b1894882e519ecb0efcabe9ad720cca0c1517bf8a45ebdde735384c2fc` |
 | `output/translations/luke_21.json` | `23b0733128fb12be4faedb0dd17b8ab37dfdd75c04dca6b3a3d953e660f76a48` |
 | `output/translations/luke_22.json` | `896d029b85dc0971478fc87bf519b7baa6872e9be751b15973b36d4d9612ef73` |

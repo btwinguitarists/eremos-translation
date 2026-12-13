@@ -4218,12 +4218,12 @@
       "occurrences_count": 1
     },
     "Εὐλογημένος ὁ ἐρχόμενος βασιλεὺς ἐν ὀνόματι κυρίου": {
-      "primary_thai": "ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าทรงพระเจริญ",
+      "primary_thai": "ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าได้รับพระพร",
       "all_renderings": {
-        "ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าทรงพระเจริญ": [
+        "ขอให้กษัตริย์ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้าได้รับพระพร": [
           {
             "verse": "Luke 19:38",
-            "rationale": "Direct quotation from Ps 118:26 LXX: Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου — but Luke INSERTS βασιλεύς between ἐρχόμενος and ἐν ὀνόματι. This is Luke's editorial Christological emphasis: the coming-one is THE KING. Thai ขอให้...ทรงพระเจริญ renders Εὐλογημένος (perf-pass-ptc 'blessed') as the Thai royal-benediction 'may (the king) live long / may he be exalted.' ἐν ὀνόματι κυρίου 'in the name of the Lord' → ในพระนามขององค์พระผู้เป็นเจ้า. Per uW figs-metonymy ὀνόματι = authority — but the formal quotation-form preserves 'name' literally; the authority-sense is carried contextually."
+            "rationale": "Luke explicitly names the king in the Psalm 118:26 blessing. Keep the royal verb of coming and the same blessing as in Luke 13:35."
           }
         ]
       },
@@ -4236,18 +4236,16 @@
           {
             "verse": "Luke 13:35",
             "rationale": "The first half of Psalm 117:26 LXX gives the words blessing the one who comes in the Lord’s name. Luke does not quote the entire psalm verse."
+          },
+          {
+            "verse": "Matthew 21:9",
+            "rationale": "The passive blessing of Psalm 118:26 is repeated in Matthew 23:39. Retain the recipient of blessing and both surrounding acclamations."
           }
         ],
         "‘ขอให้ผู้ที่มาในพระนามขององค์พระผู้เป็นเจ้าได้รับพระพร’": [
           {
             "verse": "Mark 11:9",
             "rationale": "DIRECT OT CITATION of Ps 118:26 (LXX 117:26) — verbatim match. Per established Markan quotation convention (see nt_ot_citations.json, especially Mark 7:6, 8:18), OT citations are enclosed in guillemets ‘ ’ to mark the quoted-scripture layer. Εὐλογημένος perf.-pass. ptc. → Thai passive-benedictory 'ขอให้...ได้รับพระพร' (the divine-agent passive: God is the implicit blesser, per uW TN). κυρίου (anarthrous) = YHWH in LXX Ps 117:26 → องค์พระผู้เป็นเจ้า (RULES.md §4 standard for YHWH-bearing κύριος)."
-          }
-        ],
-        "จงสรรเสริญผู้ที่เสด็จมาในพระนามขององค์พระผู้เป็นเจ้า": [
-          {
-            "verse": "Matthew 21:9",
-            "rationale": "DIRECT CITATION of Ps 118:26 LXX verbatim (ὁ ἐρχόμενος ἐν ὀνόματι κυρίου). εὐλογημένος perf-pass-ptcp \"blessed-is\"; per uW figs-activepassive could be translated as \"may God bless\" or \"God has blessed\". Thai จงสรรเสริญ (let-praise/may-he-be-praised) captures petitionary-acclamation. ἐν ὀνόματι κυρίου per uW figs-metonymy \"in the authority of the Lord\" — but Thai preserves the Hebrew-idiomatic ในพระนาม (in the name). κυρίου = YHWH in the original Hallel-context; Thai องค์พระผู้เป็นเจ้า (established LXX-YHWH-render per RULES.md §4)."
           }
         ]
       },
@@ -15288,12 +15286,12 @@
       "occurrences_count": 1
     },
     "Σίμωνος τοῦ λεπροῦ": {
-      "primary_thai": "ซีโมนคนที่เคยเป็นโรคเรื้อน",
+      "primary_thai": "ซีโมนคนโรคเรื้อน",
       "all_renderings": {
-        "ซีโมนคนที่เคยเป็นโรคเรื้อน": [
+        "ซีโมนคนโรคเรื้อน": [
           {
             "verse": "Matthew 26:6",
-            "rationale": "Matching Mark 14:3's rendering. The epithet likely implies Simon had been healed (uW option 1); a leper would have been ritually quarantined from dinner hosting"
+            "rationale": "The epithet identifies Simon. Recovery is possible but the narrative only names the house."
           }
         ]
       },
@@ -19628,12 +19626,12 @@
       "occurrences_count": 1
     },
     "Τὸ αἷμα αὐτοῦ ἐφ’ἡμᾶς καὶ ἐπὶ τὰ τέκνα ἡμῶν": {
-      "primary_thai": "ให้โลหิตของเขาตกอยู่บนเราและบนลูกหลานของเรา",
+      "primary_thai": "ให้โลหิตของเขาตกอยู่บนเราและบนลูกของเรา",
       "all_renderings": {
-        "ให้โลหิตของเขาตกอยู่บนเราและบนลูกหลานของเรา": [
+        "ให้โลหิตของเขาตกอยู่บนเราและบนลูกของเรา": [
           {
             "verse": "Matthew 27:25",
-            "rationale": "Per uW figs-idiom: blood-on-us = accept-responsibility. Thai ให้โลหิต...ตกอยู่บน preserves the OT idiom (cf. 2 Sam 1:16; Acts 18:6 the inverse). τέκνα → ลูกหลาน (descendants — uW figs-metaphor option 2)"
+            "rationale": "Per uW figs-idiom: blood-on-us = accept-responsibility. Thai ให้โลหิต...ตกอยู่บน preserves the OT idiom (cf. 2 Sam 1:16; Acts 18:6 the inverse). τέκνα → ลูก (the children of the speakers)"
           }
         ]
       },
@@ -106354,12 +106352,12 @@
       "occurrences_count": 1
     },
     "πῶς φύγητε ἀπὸ τῆς κρίσεως τῆς γεέννης": {
-      "primary_thai": "พวกท่านจะหนีให้พ้นจากการพิพากษาในนรกได้อย่างไร",
+      "primary_thai": "พวกท่านจะหนีให้พ้นจากการถูกพิพากษาให้ตกนรกได้อย่างไร",
       "all_renderings": {
-        "พวกท่านจะหนีให้พ้นจากการพิพากษาในนรกได้อย่างไร": [
+        "พวกท่านจะหนีให้พ้นจากการถูกพิพากษาให้ตกนรกได้อย่างไร": [
           {
             "verse": "Matthew 23:33",
-            "rationale": "Per uW figs-rquestion, rebuke-question expecting 'you-cannot-escape'. Per uW figs-possession, κρίσεως τῆς γεέννης = judgment-in/at-Gehenna. Per uW figs-abstractnouns, κρίσις → การพิพากษา (the-judging/sentencing). γέεννα → นรก (third-occurrence in chapter, established consistently). Thai หนีให้พ้น...ได้อย่างไร (how-will-they-flee-out-completely-from) preserves the rhetorical-impossibility."
+            "rationale": "The rebuke asks how they can escape being sentenced to Gehenna. Compare 5:22."
           }
         ]
       },
@@ -125826,9 +125824,9 @@
       "occurrences_count": 1
     },
     "τὸ αἷμά μου τῆς διαθήκης": {
-      "primary_thai": "โลหิตแห่งพันธสัญญาของเรา",
+      "primary_thai": "โลหิตของเราแห่งพันธสัญญา",
       "all_renderings": {
-        "โลหิตแห่งพันธสัญญาของเรา": [
+        "โลหิตของเราแห่งพันธสัญญา": [
           {
             "verse": "Matthew 26:28",
             "rationale": "Non-negotiable pairing: αἷμα=โลหิต, διαθήκη=พันธสัญญา (RULES.md §4). 'My' (μου) attaches to 'blood' in the Greek word order — matches Mark 14:24 rendering"
@@ -171022,12 +171020,12 @@
       "occurrences_count": 1
     },
     "ἐν τῇ οἰκίᾳ Σίμωνος τοῦ λεπροῦ": {
-      "primary_thai": "ในบ้านของซีโมนคนที่เคยเป็นโรคเรื้อน",
+      "primary_thai": "ในบ้านของซีโมนคนโรคเรื้อน",
       "all_renderings": {
-        "ในบ้านของซีโมนคนที่เคยเป็นโรคเรื้อน": [
+        "ในบ้านของซีโมนคนโรคเรื้อน": [
           {
             "verse": "Mark 14:3",
-            "rationale": "Σίμων ὁ λεπρός — per uW TN figs-explicit, three options: (1) formerly a leper but healed; (2) owned the house but did not live there (current leper); (3) nickname only. Since active lepers could not legally host meals under Levitical law (Lev 13:45–46), option (1) is strongly preferred — Simon was healed, perhaps by Jesus himself. Thai คนที่เคยเป็น ('who-formerly-had-been') makes the completed-past explicit. DIFFERENT Simon from Peter (Mark 1:16) and Simon the Canaanean (Mark 3:18)."
+            "rationale": "The epithet identifies Simon. Recovery is possible but the narrative only names the house."
           }
         ]
       },
@@ -180030,12 +180028,12 @@
       "occurrences_count": 1
     },
     "ἐπιβεβηκὼς ἐπὶ ὄνον καὶ ἐπὶ πῶλον υἱὸν ὑποζυγίου": {
-      "primary_thai": "ทรงประทับบนแม่ลา และบนลูกลา คือลูกของสัตว์ใช้งาน",
+      "primary_thai": "ทรงประทับบนลา และบนลูกลา คือลูกของสัตว์ใช้งาน",
       "all_renderings": {
-        "ทรงประทับบนแม่ลา และบนลูกลา คือลูกของสัตว์ใช้งาน": [
+        "ทรงประทับบนลา และบนลูกลา คือลูกของสัตว์ใช้งาน": [
           {
             "verse": "Matthew 21:5",
-            "rationale": "ἐπιβαίνω perf-act-ptcp \"having-mounted/riding-upon\". Zech-quote follows LXX closely but preserves Hebrew-poetic-parallelism (one animal described two ways). υἱὸν ὑποζυγίου \"son of a beast-of-burden\" = foal-of-a-work-animal per uW figs-idiom/translate-unknown. ὑποζύγιος (2x NT: here, 2 Pet 2:16) = beast-of-burden, usually donkey. Thai สัตว์ใช้งาน (work-animal) captures semantic-domain. Per uW figs-extrainfo: possible to refer to one OR two animals — Thai uses AND-construction matching Matthew's narrative (v.2 mentions two) while the poetic-parallelism of the Zech-original refers to one."
+            "rationale": "The repeated preposition and conjunction are retained. Generic ลา permits poetic restatement without identifying the mother as a separate mount."
           }
         ]
       },
@@ -191440,12 +191438,12 @@
       "occurrences_count": 1
     },
     "ἔσωθεν δὲ γέμουσιν ἐξ ἁρπαγῆς καὶ ἀκρασίας": {
-      "primary_thai": "แต่ภายในเต็มไปด้วยความโลภและความเหลือเฟือ",
+      "primary_thai": "แต่ภายในเต็มไปด้วยความโลภและการขาดการควบคุมตนเอง",
       "all_renderings": {
-        "แต่ภายในเต็มไปด้วยความโลภและความเหลือเฟือ": [
+        "แต่ภายในเต็มไปด้วยความโลภและการขาดการควบคุมตนเอง": [
           {
             "verse": "Matthew 23:25",
-            "rationale": "Per uW figs-abstractnouns + figs-metaphor (option-1: figurative cup/plate are-full-of-greed). ἁρπαγή (3x NT) = robbery/greed/plunder → ความโลภ (greed/avarice). ἀκρασία (2x NT) = lack-of-self-control/intemperance → ความเหลือเฟือ (intemperance/excess) — chosen for the moral-excess-without-restraint sense. ภายในเต็มไปด้วย (inside is-full-of) preserves γέμω-γέμω-completely-full."
+            "rationale": "The image contrasts outward cleanliness with greed and lack of self-control inside. Compare 1 Corinthians 7:5."
           }
         ]
       },

@@ -2256,7 +2256,7 @@ _วลี "และการอดอาหาร" (καὶ νηστείᾳ) �
 
 > ___
 
-**3** ขณะที่พระองค์ประทับอยู่ที่เบธานีในบ้านของซีโมนคนที่เคยเป็นโรคเรื้อน ในระหว่างที่ทรงเอนพระกายเสวย มีหญิงคนหนึ่งถือผอบหินอาลาบาสเตอร์ซึ่งบรรจุน้ำหอมนารดาแท้อันมีค่าสูงเข้ามา นางทุบผอบนั้นแล้วเทน้ำหอมลงบนพระเศียรของพระองค์
+**3** ขณะที่พระองค์ประทับอยู่ที่เบธานีในบ้านของซีโมนคนโรคเรื้อน ในระหว่างที่ทรงเอนพระกายเสวย มีหญิงคนหนึ่งถือผอบหินอาลาบาสเตอร์ซึ่งบรรจุน้ำหอมนารดาแท้อันมีค่าสูงเข้ามา นางทุบผอบนั้นแล้วเทน้ำหอมลงบนพระเศียรของพระองค์
 
 > ___
 
@@ -2829,7 +2829,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/mark_11.json` | `533aea876ae4895da5f7a3d3b539b330a6414af99e96797c79b80ce5aefbfc26` |
 | `output/translations/mark_12.json` | `e2786306529a8a6f4cfebd7e4dc381a4a9ccb02d02850eb26c492950027e260c` |
 | `output/translations/mark_13.json` | `e80528a18454386d5f1807ba13356c0fe7676d33bf8fb7f6b691f037b4100381` |
-| `output/translations/mark_14.json` | `7715e66f71091154ead0d335192721714c2e4684bce17230bf3051c067f8a279` |
+| `output/translations/mark_14.json` | `365feb9b9c3182621315cbb0706a6dbd194e371dea126b99ceeb8eba762c56fe` |
 | `output/translations/mark_15.json` | `8307a845d5d900c9bae8320c5b1ec0d84071a4e3d03f8b0f1787a0f32eb32c98` |
 | `output/translations/mark_16.json` | `3bc95793542eec8eeca373e30bd09d50399a58227229b3d43f53ec014212cb8e` |
 

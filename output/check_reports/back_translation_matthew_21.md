@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: When he royally-entered the temple-precincts, while royally-teaching, the chief-priests and the elders of the people came-to-the-royal-presence, elevatedly-saying, 'By what authority do you do these things? Who gave you this authority?'
   - BSB:  When Jesus returned to the temple courts and began to teach, the chief priests and elders of the people came up to Him. "By what authority are You doing these things?" they asked. "And who gave You this authority?"
 - **Matthew 21:33** (sim=0.13)
-  - Thai: จงฟังคำอุปมาอีกเรื่องหนึ่ง มีเจ้าของที่ดินคนหนึ่งปลูกสวนองุ่น ก่อกำแพงล้อมรอบ ขุดบ่อย่ำองุ่นในสวน และสร้างหอคอย แล้วให้คนเช่าสวนเช่า จากนั้นก็เดินทางไปต่างถิ่น
+  - Thai: “จงฟังคำอุปมาอีกเรื่องหนึ่ง มีเจ้าของที่ดินคนหนึ่งปลูกสวนองุ่น ก่อกำแพงล้อมรอบ ขุดบ่อย่ำองุ่นในสวน และสร้างหอคอย แล้วให้คนเช่าสวนเช่า จากนั้นก็เดินทางไปต่างถิ่น
   - Back: Listen to another parable. There was a certain landowner who planted a vineyard, built a wall around, dug a grape-press in the garden, and built a tower. Then he rented-it-out to tenant-farmers, and afterward traveled away to a foreign-region.
   - BSB:  Listen to another parable: There was a landowner who planted a vineyard. He put a wall around it, dug a winepress in it, and built a tower. Then he rented it out to some tenants and went away on a journey.
 
