@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The man said to me, 'Son of man, look with your eyes, hear with your ears, and pay attention to everything I am about to show you, for you have been brought here in order to see these things. Report everything you see to the house of Israel.'
   - BSB:  “Son of man,” he said to me, “look with your eyes, hear with your ears, and pay attention to everything I am going to show you, for that is why you have been brought here. Report to the house of Israel everything you see.”
 - **Ezekiel 40:16** (sim=0.32)
-  - Thai: ห้องยามและเสาประตูมีหน้าต่างบานเกล็ดอยู่โดยรอบด้านในของหอประตู มุขก็มีหน้าต่างอยู่โดยรอบด้านในเช่นกัน และที่เสาประตูมีรูปต้นอินทผลัมประดับอยู่
+  - Thai: ห้องยามและเสาประตูมีหน้าต่างขอบเฉียงอยู่โดยรอบด้านในของหอประตู มุขก็มีหน้าต่างอยู่โดยรอบด้านในเช่นกัน และที่เสาประตูมีรูปต้นอินทผลัมประดับอยู่
   - Back: The gate chambers and the gateposts had beveled windows all around the inside of the gateway; the porticoes also had windows all around on the inside; and on the gateposts were carved palm trees.
   - BSB:  The gate chambers and their side pillars had beveled windows all around the inside of the gateway. The porticos also had windows all around on the inside. Each side pillar was decorated with palm trees.
 
