@@ -728,7 +728,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 ## บทที่ 13
 
-**1** ทุกชีวิตจงยอมจำนนต่ออำนาจปกครองที่อยู่เหนือ เพราะไม่มีอำนาจใดเว้นแต่จากพระเจ้า — และอำนาจที่ดำรงอยู่ก็ได้รับการแต่งตั้งจากพระเจ้า
+**1** ทุกชีวิตจงยอมอยู่ใต้อำนาจของผู้ปกครอง เพราะไม่มีอำนาจใดเว้นแต่จากพระเจ้า — และอำนาจที่ดำรงอยู่ก็ได้รับการแต่งตั้งจากพระเจ้า
 
 **2** ฉะนั้น ผู้ที่ต่อต้านอำนาจ ก็ต่อต้านสิ่งที่พระเจ้าทรงตั้งขึ้น และผู้ที่ต่อต้านจะนำการพิพากษามาสู่ตนเอง
 
@@ -736,7 +736,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **4** เพราะเขาเป็นผู้รับใช้ของพระเจ้าเพื่อความดีของท่าน แต่ถ้าท่านทำสิ่งที่ชั่ว จงกลัว เพราะเขาไม่ได้ถือดาบไว้เปล่าๆ เพราะเขาเป็นผู้รับใช้ของพระเจ้า — เป็นผู้แก้แค้นเพื่อนำพระพิโรธมาสู่ผู้กระทำชั่ว
 
-**5** เพราะฉะนั้น จึงจำเป็นต้องยอมจำนน — ไม่เพียงเพราะพระพิโรธ แต่ยังเพราะจิตสำนึกด้วย
+**5** เพราะฉะนั้น จึงจำเป็นต้องยอมอยู่ใต้อำนาจนั้น — ไม่เพียงเพราะพระพิโรธ แต่ยังเพราะจิตสำนึกด้วย
 
 **6** เพราะเหตุนี้พวกท่านจึงเสียภาษีด้วย — เพราะพวกเขาเป็นข้าราชการของพระเจ้า ผู้อุทิศตนในกิจการนี้เอง
 
@@ -944,17 +944,17 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/romans_01.json` | `731721893e3f14d4b7756d8fc5bbc77b513016de0c977bb8f12e23ee1d082bac` |
 | `output/translations/romans_02.json` | `3c3f1a39e916fd4792337ce5547f322c41c3b88052f20ffac4624440d57ea86b` |
-| `output/translations/romans_03.json` | `35fce7571b1dc2b5c9c4b580d50ea878289a41ed61f33aece661a9dc83951f41` |
+| `output/translations/romans_03.json` | `0afb2cd4b7086160604d53ad42b62ab2276ec12f69f1bb8389293e8af63e5e9e` |
 | `output/translations/romans_04.json` | `80bb5583efcf3e77d296f4178e22e57d910f04631a2acf9e38137baf231137ef` |
 | `output/translations/romans_05.json` | `4368d126f17a341b3bb1c6b195102c738ddf8c7d9964e220b68d17cd98cb738f` |
 | `output/translations/romans_06.json` | `4a5e3248255aab0ec8047ea0d7993334c98f8c6c674279f21eab1a21bab279d9` |
 | `output/translations/romans_07.json` | `68b7bca3aeef2116a30d779b196df6ed3bc89de7f761d1e79a9131d44aa715d8` |
-| `output/translations/romans_08.json` | `f4690198ddc7b7bdafb94ed37f546257917822b10eda0993b81fb9c7db87a525` |
+| `output/translations/romans_08.json` | `98cbfaaa8659b6f1255648b676e5e080cf151457ed420832c4210ea35e720193` |
 | `output/translations/romans_09.json` | `b9bad28f879b52c138ffe3294d0f86356192c55086d8490ee834a3a1d578f8e3` |
 | `output/translations/romans_10.json` | `7dcdbc2b064c9c42026f5282a7c943d6da053a399502c083b97825d1c35e370e` |
-| `output/translations/romans_11.json` | `06bd59fa3423f2e5ba2eb8ae1ce4743681ace220d4f666bff76b947c083d266c` |
+| `output/translations/romans_11.json` | `6abc186270442585c40b56c8dea02c167e59c74808ef1dc25ca01b980aa6a7a6` |
 | `output/translations/romans_12.json` | `c992eb7cb54d9cbb26775dc88747551787fea13a7ae90b928853d2620a0a4025` |
-| `output/translations/romans_13.json` | `50326c111d3937e45399a5c4af076ae434a2b133d64791a39f928720d126d87b` |
+| `output/translations/romans_13.json` | `638fcd8c449de62d71569900151dbb10869e2d9e20c114692a7c9997a8134243` |
 | `output/translations/romans_14.json` | `9838cd78c82cfbcb02e00a4942dda1887cef57348f84edb05c2c19c8140900dc` |
 | `output/translations/romans_15.json` | `a9f774a3df69a76d98a22b61f227c144468557c6c01e228949e44df397e687f0` |
 | `output/translations/romans_16.json` | `6861cbbf22f3722129fad6d890801520185e578f596eda4c6b19ad7e26fcb49f` |
