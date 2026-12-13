@@ -51,7 +51,7 @@
     "greek": "μιμνῄσκεσθε τῶν δεσμίων ὡς συνδεδεμένοι,τῶν κακουχουμένων ὡς καὶ αὐτοὶ ὄντες ἐν σώματι.",
     "bsb_english": "Remember those in prison as if you were bound with them, and those who are mistreated as if you were suffering with them.",
     "translation": {
-      "thai": "จงระลึกถึงผู้ที่ถูกจองจำเสมือนพวกท่านถูกจองจำร่วมกับพวกเขา และผู้ที่ถูกทารุณกรรมเสมือนพวกท่านเองก็มีกายอยู่เช่นกัน",
+      "thai": "จงระลึกถึงผู้ที่ถูกจองจำเสมือนพวกท่านถูกจองจำร่วมกับพวกเขา และจงระลึกถึงผู้ที่ถูกทารุณกรรม เพราะพวกท่านเองก็มีร่างกายเช่นกัน",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -62,8 +62,8 @@
         },
         {
           "greek": "τῶν κακουχουμένων ὡς καὶ αὐτοὶ ὄντες ἐν σώματι",
-          "thai": "และผู้ที่ถูกทารุณกรรมเสมือนพวกท่านเองก็มีกายอยู่เช่นกัน",
-          "rationale": "κακουχέω present-passive-participle → ผู้ที่ถูกทารุณกรรม (consistency 11:37). ‘ἐν σώματι’ ‘in-body’ → มีกายอยู่ (Thai keeps the body-as-flesh-physicality; uW alternate ‘also-being-in-the-body / sharing-bodily-condition’)."
+          "thai": "และจงระลึกถึงผู้ที่ถูกทารุณกรรม เพราะพวกท่านเองก็มีร่างกายเช่นกัน",
+          "rationale": "The readers themselves live in bodies and can suffer mistreatment. This is the basis of the second appeal."
         }
       ],
       "notes": "HAPAX συνδέομαι (only NT). Compassion-for-prisoners and-mistreated extends-from HEB 10:34 (already showed-such-compassion)."
@@ -266,14 +266,14 @@
     "greek": "ὧν γὰρ εἰσφέρεται ζῴων τὸ αἷμα περὶ ἁμαρτίας εἰς τὰ ἅγια διὰ τοῦ ἀρχιερέως,τούτων τὰ σώματα κατακαίεται ἔξω τῆς παρεμβολῆς·",
     "bsb_english": "Although the high priest brings the blood of animals into the Holy Place as a sacrifice for sin, the bodies are burned outside the camp.",
     "translation": {
-      "thai": "เพราะโลหิตของสัตว์ที่ถูกนำเข้าไปในอภิสุทธิสถานโดยมหาปุโรหิตเพื่อบาปนั้น ร่างกายของสัตว์เหล่านั้นจะถูกเผานอกค่าย",
+      "thai": "เพราะเมื่อมหาปุโรหิตนำโลหิตสัตว์เข้าไปในอภิสุทธิสถานเพื่อไถ่บาป ร่างกายของสัตว์เหล่านั้นจะถูกเผานอกค่าย",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "ὧν γὰρ εἰσφέρεται ζῴων τὸ αἷμα περὶ ἁμαρτίας εἰς τὰ ἅγια διὰ τοῦ ἀρχιερέως",
-          "thai": "เพราะโลหิตของสัตว์ที่ถูกนำเข้าไปในอภิสุทธิสถานโดยมหาปุโรหิตเพื่อบาปนั้น",
-          "rationale": "Leviticus 16:27 supplies the picture: the high priest has taken the blood into the inner sanctuary and the carcasses are burned outside the camp. อภิสุทธิสถาน identifies the inner room, as at Hebrews 9:25."
+          "thai": "เพราะเมื่อมหาปุโรหิตนำโลหิตสัตว์เข้าไปในอภิสุทธิสถานเพื่อไถ่บาป",
+          "rationale": "The high priest brings the blood for sin into the sanctuary. The next clause locates the bodies outside the camp."
         },
         {
           "greek": "τούτων τὰ σώματα κατακαίεται ἔξω τῆς παρεμβολῆς",
@@ -406,14 +406,14 @@
     "greek": "Πείθεσθε τοῖς ἡγουμένοις ὑμῶν καὶ ὑπείκετε,αὐτοὶ γὰρ ἀγρυπνοῦσιν ὑπὲρ τῶν ψυχῶν ὑμῶν ὡς λόγον ἀποδώσοντες,ἵνα μετὰ χαρᾶς τοῦτο ποιῶσιν καὶ μὴ στενάζοντες,ἀλυσιτελὲς γὰρ ὑμῖν τοῦτο.",
     "bsb_english": "Obey your leaders and submit to them, for they watch over your souls as those who must give an account. To this end, allow them to lead with joy and not with grief, for that would be of no advantage to you.",
     "translation": {
-      "thai": "จงเชื่อฟังบรรดาผู้นำของพวกท่าน และจงยอมจำนนต่อพวกเขา เพราะพวกเขาเฝ้าดูแลจิตวิญญาณของพวกท่านในฐานะผู้ที่จะต้องให้คำตอบ จงทำให้พวกเขาทำสิ่งนี้ด้วยความยินดี ไม่ใช่ด้วยการคร่ำครวญ เพราะการคร่ำครวญนั้นจะไม่เป็นประโยชน์แก่พวกท่าน",
+      "thai": "จงเชื่อฟังบรรดาผู้นำของพวกท่าน และจงยอมอยู่ใต้การนำของพวกเขา เพราะพวกเขาเฝ้าดูแลจิตวิญญาณของพวกท่านในฐานะผู้ที่จะต้องให้คำตอบ เพื่อพวกเขาจะได้ทำสิ่งนี้ด้วยความยินดี ไม่ใช่ด้วยการคร่ำครวญ เพราะการคร่ำครวญนั้นจะไม่เป็นประโยชน์แก่พวกท่าน",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
         {
           "greek": "Πείθεσθε τοῖς ἡγουμένοις ὑμῶν καὶ ὑπείκετε",
-          "thai": "จงเชื่อฟังบรรดาผู้นำของพวกท่าน และจงยอมจำนนต่อพวกเขา",
-          "rationale": "πείθω present-passive-imperative-2pl → จงเชื่อฟัง. HAPAX ὑπείκω (only-here NT — ‘to-yield / submit’) → จงยอมจำนน. ἡγέομαι (consistency v.7, v.24)."
+          "thai": "จงเชื่อฟังบรรดาผู้นำของพวกท่าน และจงยอมอยู่ใต้การนำของพวกเขา",
+          "rationale": "The second imperative calls for yielding to the leaders, alongside obedience. They must give an account of their care."
         },
         {
           "greek": "αὐτοὶ γὰρ ἀγρυπνοῦσιν ὑπὲρ τῶν ψυχῶν ὑμῶν",
@@ -427,8 +427,8 @@
         },
         {
           "greek": "ἵνα μετὰ χαρᾶς τοῦτο ποιῶσιν καὶ μὴ στενάζοντες, ἀλυσιτελὲς γὰρ ὑμῖν τοῦτο",
-          "thai": "จงทำให้พวกเขาทำสิ่งนี้ด้วยความยินดี ไม่ใช่ด้วยการคร่ำครวญ เพราะการคร่ำครวญนั้นจะไม่เป็นประโยชน์แก่พวกท่าน",
-          "rationale": "στενάζω present-active-participle → คร่ำครวญ. HAPAX ἀλυσιτελής (only-here NT — ‘unprofitable / disadvantageous’) → ไม่เป็นประโยชน์."
+          "thai": "เพื่อพวกเขาจะได้ทำสิ่งนี้ด้วยความยินดี ไม่ใช่ด้วยการคร่ำครวญ เพราะการคร่ำครวญนั้นจะไม่เป็นประโยชน์แก่พวกท่าน",
+          "rationale": "The purpose is that the leaders may watch over the community with joy. Groaning would bring no benefit to the readers."
         }
       ],
       "notes": "TWO HAPAXES in v.17 (ὑπείκω, ἀλυσιτελής). Second of three references-to-leaders (vv.7, 17, 24)."
@@ -496,7 +496,7 @@
     "greek": "Ὁ δὲ θεὸς τῆς εἰρήνης,ὁ ἀναγαγὼν ἐκ νεκρῶν τὸν ποιμένα τῶν προβάτων τὸν μέγαν ἐν αἵματι διαθήκης αἰωνίου,τὸν κύριον ἡμῶν Ἰησοῦν,",
     "bsb_english": "Now may the God of peace, who through the blood of the eternal covenant brought back from the dead our Lord Jesus, that great Shepherd of the sheep,",
     "translation": {
-      "thai": "ขอพระเจ้าแห่งสันติสุข ผู้ทรงนำองค์พระผู้เป็นเจ้าของเรา คือพระเยซู ผู้เป็นผู้เลี้ยงแกะใหญ่ ออกมาจากความตายโดยพระโลหิตแห่งพันธสัญญานิรันดร์",
+      "thai": "ขอพระเจ้าแห่งสันติสุข ผู้ทรงนำองค์พระผู้เป็นเจ้าของเรา คือพระเยซู ผู้ทรงเป็นผู้เลี้ยงแกะที่ยิ่งใหญ่ ออกมาจากความตายโดยพระโลหิตแห่งพันธสัญญานิรันดร์",
       "thai_literal": null,
       "thai_summary": "ข้อ 20-21 เป็นคำอวยพรปิดท้ายของผู้เขียน อ้างถึง อิสยาห์ 63:11 (พระเจ้าผู้ทรงนำชนชาติของพระองค์ออกมาเหมือนฝูงแกะ) และ เศคาริยาห์ 9:11 (พันธสัญญาด้วยโลหิต) — รวบยอดธีมของ ฮีบรู ทั้งหมด — พระเยซูในฐานะมหาปุโรหิต + พระเมษบาล + ผู้กลางของพันธสัญญาใหม่",
       "key_decisions": [
@@ -507,8 +507,8 @@
         },
         {
           "greek": "ὁ ἀναγαγὼν ἐκ νεκρῶν τὸν ποιμένα τῶν προβάτων τὸν μέγαν",
-          "thai": "ผู้ทรงนำ ... ออกมาจากความตาย ... ผู้เป็นผู้เลี้ยงแกะใหญ่",
-          "rationale": "The great shepherd is the Lord Jesus. ผู้เลี้ยงแกะใหญ่ follows the project’s stated precedent for this verse. Compare ผู้เลี้ยงแกะที่ดี in John 10:11 and พระผู้เลี้ยงใหญ่ in 1 Peter 5:4."
+          "thai": "ผู้ทรงนำ ... ออกมาจากความตาย ... ผู้ทรงเป็นผู้เลี้ยงแกะที่ยิ่งใหญ่",
+          "rationale": "The adjective great describes the shepherd, Jesus. Compare the distinct chief shepherd title in 1 Peter 5:4."
         },
         {
           "greek": "ἐν αἵματι διαθήκης αἰωνίου, τὸν κύριον ἡμῶν Ἰησοῦν",
