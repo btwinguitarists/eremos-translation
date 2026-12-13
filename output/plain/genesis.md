@@ -1077,7 +1077,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 **15** พระเจ้าตรัสกับอับราฮัมว่า “ส่วนซารายภรรยาของเจ้า เจ้าจะไม่เรียกชื่อนางว่าซารายอีก แต่นางจะมีชื่อว่าซาราห์
 
-**16** เราจะอวยพรนาง จะให้นางคลอดบุตรชายให้แก่เจ้า เราจะอวยพรนาง และนางจะเป็นมารดาของชนชาติทั้งหลาย กษัตริย์ของประชาชนจะมาจากนาง
+**16** เราจะอวยพรนาง จะให้นางคลอดบุตรชายให้แก่เจ้า เราจะอวยพรนาง และนางจะเป็นมารดาของชนชาติทั้งหลาย กษัตริย์ของประชาชนจะมาจากนาง”
 
 **17** อับราฮัมก็หมอบกราบลงและหัวเราะ เขาคิดในใจว่า “ชายอายุ 100 ปีจะมีบุตรได้หรือ? ซาราห์อายุ 90 ปีจะคลอดบุตรได้หรือ?”
 
@@ -1470,7 +1470,7 @@ _אֵל עוֹלָם (เอลโอลาม) ในข้อ 33 เป็น�
 
 **21** คือ อูสบุตรหัวปี และบูสน้องชายของเขา และเคมูเอลบิดาของอารัม
 
-**22** และเคเสด ฮาโซ ปิลดาช ยิดลาฟ และเบธูเอล
+**22** และเคเสด ฮาโซ ปิลดาช ยิดลาฟ และเบธูเอล”
 
 **23** และเบธูเอลเป็นบิดาของเรเบคาห์ ทั้งแปดคนนี้มิลคาห์ได้คลอดให้แก่นาโฮร์น้องชายของอับราฮัม
 
@@ -2303,7 +2303,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 **41** ข้าพเจ้าอยู่ในบ้านของท่านมายี่สิบปีแล้ว — สิบสี่ปีเพื่อบุตรสาวสองคนของท่าน และหกปีเพื่อฝูงสัตว์ของท่าน — และท่านได้เปลี่ยนค่าจ้างของข้าพเจ้าสิบครั้ง
 
-**42** ถ้าพระเจ้าของบิดาของข้าพเจ้า — พระเจ้าของอับราฮัมและความเกรงกลัวของอิสอัค — ไม่ทรงสถิตกับข้าพเจ้า บัดนี้ท่านคงส่งข้าพเจ้าไปมือเปล่าแล้ว แต่พระเจ้าทรงเห็นความทุกข์ของข้าพเจ้าและการตรากตรำของมือของข้าพเจ้า และทรงตัดสินเมื่อคืนนี้
+**42** ถ้าพระเจ้าของบิดาของข้าพเจ้า — พระเจ้าของอับราฮัมและความเกรงกลัวของอิสอัค — ไม่ทรงสถิตกับข้าพเจ้า บัดนี้ท่านคงส่งข้าพเจ้าไปมือเปล่าแล้ว แต่พระเจ้าทรงเห็นความทุกข์ของข้าพเจ้าและการตรากตรำของมือของข้าพเจ้า และทรงตัดสินเมื่อคืนนี้”
 
 **43** ลาบันตอบยาโคบว่า “บุตรสาวเหล่านี้คือบุตรสาวของข้าพเจ้า บุตรเหล่านี้คือบุตรของข้าพเจ้า ฝูงสัตว์เหล่านี้คือฝูงสัตว์ของข้าพเจ้า ทุกสิ่งที่ท่านเห็นเป็นของข้าพเจ้า แต่ข้าพเจ้าจะทำอะไรได้ในวันนี้กับบุตรสาวของข้าพเจ้าเหล่านี้ หรือกับบุตรของพวกนางที่พวกนางได้คลอด?
 
@@ -3859,12 +3859,12 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_14.json` | `a12b7cbb0ebaedf486155a678e31f9cb2303aeb85f76cf3d4581a888f03e9c35` |
 | `output/translations/genesis_15.json` | `0974289e12df8a019e3f23765196e7f0cbf6f0ebc38e59ccf4b00cfd60f5a513` |
 | `output/translations/genesis_16.json` | `50bd10c018eb92201011b4abe3cdffba071aff6e74994cb057ffc6d1f4c51c2b` |
-| `output/translations/genesis_17.json` | `e1223da305adab1b393155a86eecae96991c388640b28fe2d7c52ba92b9a9a03` |
+| `output/translations/genesis_17.json` | `2eeb905e991275987f92b8f4fdb775bd7ad8cf7f0638a727017d9c3c42ce7771` |
 | `output/translations/genesis_18.json` | `72f6ff1f20f9c20f2daa28bc037f50ca9e1f8f8d5996ef913d3c3501801be016` |
 | `output/translations/genesis_19.json` | `4b17e9706cd57f0ad9ea2d8c99509c38dd86740858868a45f163da704a097f6c` |
 | `output/translations/genesis_20.json` | `464b7eef4bb7f5657ec386873b203d8d1b5df9c9607fca8a923de606766a3f93` |
 | `output/translations/genesis_21.json` | `d1bdfba5d950ed0b121be5cb5114dbd495ea3d4306e988fb435e24f093cba6e6` |
-| `output/translations/genesis_22.json` | `02bc03a0e5b7ec011f58cdd5911cf9549633f5a1d50cdfc0834dd31974902d7d` |
+| `output/translations/genesis_22.json` | `c3c443392c6628a18c3264d2b66ed08af4029ea6151b34e65af231dde5368c20` |
 | `output/translations/genesis_23.json` | `002a9c94449e3d6ddf2ce20caa07fce314ffc9efc286c5cd24c353c916c3a2a7` |
 | `output/translations/genesis_24.json` | `9b748b6dc1919703913536e6935774fdc52810f3d41a72fd9c24a60bdac42ea2` |
 | `output/translations/genesis_25.json` | `ee9c57879142bf91400fb4564ec17360ff4e24e9ba8fd327ab028d27abdded6a` |
@@ -3873,7 +3873,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/genesis_28.json` | `74f89ed6cfe872e4a85a9c516e9d27a6dcc1aa442742b5cfd5ae04c87f618d7a` |
 | `output/translations/genesis_29.json` | `3ba9b0992ab4630fd192992e5f48a7ba9a4060bf095128933ab8cc23653aa32d` |
 | `output/translations/genesis_30.json` | `e945680b5a17f36e32ae5b51e4800e96572de491c49a313a4086359a51f7fe9c` |
-| `output/translations/genesis_31.json` | `f40725c9eba751026df2a71244b75050b2f30af09dae44d27d7f3b41184253ba` |
+| `output/translations/genesis_31.json` | `cc15c5d1de381be3e4a05933dd281f95192dc7cc6fd761e548fa3b27177ec9f3` |
 | `output/translations/genesis_32.json` | `e00c11257d4db5bac508a368130e8c85abd6121ce54ba0348523e54b351c5196` |
 | `output/translations/genesis_33.json` | `00abf556eb7457ab41d5f8a6c484c38184a0dc48d73764ed661caeba88a93049` |
 | `output/translations/genesis_34.json` | `8ef423c66e3e0802ffca389e498bfc8dc8caa4c0309810062574f7da75766bc4` |

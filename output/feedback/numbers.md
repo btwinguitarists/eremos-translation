@@ -1924,7 +1924,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**20** แต่เป็นเดือนหนึ่งเต็ม จนกว่ามันจะออกมาจากจมูกของพวกเจ้า และเป็นที่น่าขยะแขยงแก่พวกเจ้า เพราะพวกเจ้าได้ปฏิเสธองค์พระผู้เป็นเจ้าผู้ทรงอยู่ในท่ามกลางพวกเจ้า และร้องไห้ต่อพระพักตร์พระองค์ว่า ‘ทำไมพวกเราจึงออกจากอียิปต์?’”
+**20** แต่เป็นเดือนหนึ่งเต็ม จนกว่ามันจะออกมาจากจมูกของพวกเจ้า และเป็นที่น่าขยะแขยงแก่พวกเจ้า เพราะพวกเจ้าได้ปฏิเสธองค์พระผู้เป็นเจ้าผู้ทรงอยู่ในท่ามกลางพวกเจ้า และร้องไห้ต่อพระพักตร์พระองค์ว่า “ทำไมพวกเราจึงออกจากอียิปต์?”’”
 
 > ___
 
@@ -2359,7 +2359,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**35** เรา องค์พระผู้เป็นเจ้า ได้กล่าวแล้ว เราจะทำสิ่งเหล่านี้แก่ชุมชนชั่วร้ายนี้ทั้งหมดที่รวมตัวต่อต้านเรา พวกเขาจะมีจุดจบในถิ่นทุรกันดารนี้ และจะตายที่นั่น”
+**35** เรา องค์พระผู้เป็นเจ้า ได้กล่าวแล้ว เราจะทำสิ่งเหล่านี้แก่ชุมชนชั่วร้ายนี้ทั้งหมดที่รวมตัวต่อต้านเรา พวกเขาจะมีจุดจบในถิ่นทุรกันดารนี้ และจะตายที่นั่น’”
 
 > ___
 
@@ -5670,10 +5670,10 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/numbers_08.json` | `9c0b40b9789ae9eb306a29aae6dce48867ecd45fd6c3958abcf4fbb1da9321b1` |
 | `output/translations/numbers_09.json` | `416f287a0b9aec6ef0d339f142259f5d62500c7445e739223e13d564b1ae7f9f` |
 | `output/translations/numbers_10.json` | `c3faf912296855373ccd2fdb8e2e265fb7135d1209743f3bef9b15f1ab62dd02` |
-| `output/translations/numbers_11.json` | `a24dfa66bfe381457c8c065274acfd4434e57f42807e85d76d5f238472b5f8d6` |
+| `output/translations/numbers_11.json` | `6c76050234a283b4521f9e64688523efc71d91e83fe4fb8229040e5724c2dffd` |
 | `output/translations/numbers_12.json` | `9b7f568547fb12b1ebf63c7382f9b8d764262370c7692adc709038c1a5f92d4d` |
 | `output/translations/numbers_13.json` | `5dc946cf9a420ef7fd60ba6b7aa836845f38988d4746c32c7cc5eeac977709e6` |
-| `output/translations/numbers_14.json` | `0e59d73402b1203f139ae6c7dcea688569ef6747049c23f1eb423daac3be352d` |
+| `output/translations/numbers_14.json` | `ae5783a737ebcd15b5c68f7000c1a94bc56215aa2931e3dbeb890ae909eb017b` |
 | `output/translations/numbers_15.json` | `c27ab5e0c07d0ad0bff081fd021e41da9ef40b171d22fb93b8debfa855ff05bf` |
 | `output/translations/numbers_16.json` | `5966ca2d7c74765f1c8639521bd1cf3c691cd4aa7c21bc58bbadc6fbb37fac7c` |
 | `output/translations/numbers_17.json` | `78d8ba0e5aa3494be192a4cf07c324ef15b3ca063e24e2b04d2f4f69dc587438` |
