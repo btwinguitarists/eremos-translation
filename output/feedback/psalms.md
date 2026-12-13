@@ -12925,7 +12925,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_86.json` | `9152d96cf834e306be44541ae93a6c72b06dbb060c6cfe8e54a2850733dbcf08` |
 | `output/translations/psalms_87.json` | `26d4895436f1dd057850e13989039d36eeab74a0aa6ec4f0bd0d208cfdc26055` |
 | `output/translations/psalms_88.json` | `6826b32fdbd4f499cfb2abf526bc1bf3730339a7c23ad524f9cc2d4c0ad3efc3` |
-| `output/translations/psalms_89.json` | `e4f0324ebac2917bc41cc7c7171de3af8fd1bcac72466d359e31afb4f7c2551e` |
+| `output/translations/psalms_89.json` | `51f054938c6b5760b4da3f7103208903185d89ca4d85b88b01f6ef142c83d6fa` |
 | `output/translations/psalms_90.json` | `30c7cf8695962e3496c7307b009801766d7435ff8afc3892f8790d6ac2b59345` |
 | `output/translations/psalms_91.json` | `f6bf66dd4097c7c439437c7ae27673ebb7554eb42ac99a9f39535e3205ad419e` |
 | `output/translations/psalms_92.json` | `9d9eee53799baed658a54c26e85e76994e7f56a413b0b6f731a44e38382a2e1b` |
@@ -12940,12 +12940,12 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_101.json` | `b41f0bb870d41d3c6dba8566f48a8c7753cc6b424c731c4c485d42607093ff21` |
 | `output/translations/psalms_102.json` | `35ef1ec45bf48c96d81756aa50c754318ad9fe6d73176c19eaea632cf9154ac0` |
 | `output/translations/psalms_103.json` | `d6f5fc38890a54faa9e4b3ff9c4188b05238d36e877a0d021693b7ff3b48e1e4` |
-| `output/translations/psalms_104.json` | `3222616c651ef595f3c1ecc5220bbbc7e57faf0cefc2f5db563aaf0377d68e69` |
-| `output/translations/psalms_105.json` | `bfa580fb49fec27f405d796b8c8f79fe86fb05cf9cf37341517b24d937e9a0a0` |
-| `output/translations/psalms_106.json` | `aae77b65df2ddcb102bbf4cadceed90f798f8eedbd84ba695a7017b87b95a77a` |
-| `output/translations/psalms_107.json` | `cc3096442bed42f2508e834105fedcc8cb9bcaf7c77cbe66679bdbebd5b75027` |
+| `output/translations/psalms_104.json` | `9f1b41067a81cc4ed48164b94afe1469b19824cf57a53dc3dddc54b3db7e36e2` |
+| `output/translations/psalms_105.json` | `034dc81606ce977baf02e0307efbb40fa5e957616aa99ea009fe8976d574dbc1` |
+| `output/translations/psalms_106.json` | `67730e28a099a890c3510b06af54711a72c91c01bb0949efa2aaa9ad5d62572b` |
+| `output/translations/psalms_107.json` | `018bab43347bc41d912c33a26f74092934f677513f0e05aff3f7c5fb8559aa9c` |
 | `output/translations/psalms_108.json` | `a4581c6515dbebcacda2f6015b2223a64bf8593537043b681bfe0add7c9562d6` |
-| `output/translations/psalms_109.json` | `d759837457a4780ce2372643871605b62684e4960c6833246152823ecdfeb83d` |
+| `output/translations/psalms_109.json` | `e3a534e26d3fbc2a0ba9a759dc821b1b27850b082a672032bd842815f8e5ccc8` |
 | `output/translations/psalms_110.json` | `a21af3c5c93cd897e5f6ea743d0c5bad58fcfe753ec06f77ea3122696c18047a` |
 | `output/translations/psalms_111.json` | `4ef8a1e522ae65836fb94a5f99b8a941461b3a3247def0e5734081444e8ba764` |
 | `output/translations/psalms_112.json` | `b1c2fa1629191172e8e0b9d8c86e81a781037f23a786f78b8ce71c8afc60121e` |
@@ -12954,8 +12954,8 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_115.json` | `69fa571ad7183b50fdd47f500119cfb3322969de3c24cc1828e09d1cb681db97` |
 | `output/translations/psalms_116.json` | `f4b9f907959d8c6d77f6ff71294bf15eb7ea1614b320eb293aa88c827dd9e47e` |
 | `output/translations/psalms_117.json` | `c55c3b2febdc116b2bdffa68832c54b375bcc613767dca07efa30b44eb4476f7` |
-| `output/translations/psalms_118.json` | `0aee249c208cc7f9bca4ff6b78e8f28bc3d3c17a72899a64ec28327eb0c4c6e1` |
-| `output/translations/psalms_119.json` | `4e7ad67982a715a7d26d61c23ed5dcc971840fa9faad2f8b9bdfa8bd52a0e5bc` |
+| `output/translations/psalms_118.json` | `988b4216732fb1238a2447bf352f7a7ec88493b9ac3b454033f89eff59dde1f3` |
+| `output/translations/psalms_119.json` | `616ae9578843eaab8b6fb7632e6e36111ca56b2fd0e5aee401c921720eb9d92e` |
 | `output/translations/psalms_120.json` | `aa1b367703f8f394a9c0458ee378cdd2a039499f60290cedec997dfa8217a08e` |
 | `output/translations/psalms_121.json` | `e364f8f4b38bb9761c55aefe7e092d80b6957514c01f5f61beb0c71527ad0d0a` |
 | `output/translations/psalms_122.json` | `3b241828f1173a299bf1e009546b1efa4fc8367da39e4d11ccc5b5c68eacc09c` |
