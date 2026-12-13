@@ -11,7 +11,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **2SA 18:2** (sim=0.02)
-  - Thai: และดาวิดส่งประชาชนออกไป หนึ่งในสามในมือของโยอาบ และหนึ่งในสามในมือของอาบีชัยบุตรของเซรุยาห์ น้องของโยอาบ และหนึ่งในสามในมือของอิททัยชาวกัท และกษัตริย์พูดต่อประชาชนว่า “ข้าจะออกไปกับพวกเจ้าด้วยแน่นอน”
+  - Thai: และดาวิดส่งประชาชนออกไป หนึ่งในสามในมือของโยอาบ และหนึ่งในสามในมือของอาบีชัยบุตรของเซรุยาห์ พี่น้องของโยอาบ และหนึ่งในสามในมือของอิททัยชาวกัท และกษัตริย์พูดต่อประชาชนว่า “ข้าจะออกไปกับพวกเจ้าด้วยแน่นอน”
   - Back: And David sent out the people — a third under the hand of Joab, and a third under the hand of Abishai son of Zeruiah, brother of Joab, and a third under the hand of Ittai the Gittite. And the king said to the people, 'I will surely go out, I also, with you.'
   - BSB:  He sent out the troops, a third under Joab, a third under Joab’s brother Abishai son of Zeruiah, and a third under Ittai the Gittite. And the king said to the troops, “I will surely march out with you as well.”
 - **2SA 18:9** (sim=0.32)
