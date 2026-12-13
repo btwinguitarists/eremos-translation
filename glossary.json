@@ -55829,6 +55829,18 @@
       },
       "occurrences_count": 1
     },
+    "καὶ οὐκ Ἰουδαϊκῶς ζῇς": {
+      "primary_thai": "และไม่ใช่อย่างชาวยิว",
+      "all_renderings": {
+        "และไม่ใช่อย่างชาวยิว": [
+          {
+            "verse": "Galatians 2:14",
+            "rationale": "Ἰουδαϊκῶς (HAPAX) = adverb 'in a Jewish manner / like a Jew.' Negated with οὐκ. The Greek triplet ἐθνικῶς ... Ἰουδαϊκῶς ... ἰουδαΐζειν (three rare adverbs/verbs of ethno-religious comportment) constitutes a uniquely-loaded vocabulary for the line of dispute. Thai preserves the 'อย่างคนต่างชาติ ... อย่างชาวยิว' parallelism."
+          }
+        ]
+      },
+      "occurrences_count": 1
+    },
     "καὶ οὐκ ὄψεσθε": {
       "primary_thai": "แต่จะไม่ได้เห็น",
       "all_renderings": {
@@ -55860,18 +55872,6 @@
           {
             "verse": "Matthew 7:29",
             "rationale": "Negative-contrast per uW figs-ellipsis 'not-as-their-scribes-taught-them.' γραμματεύς → พวกธรรมาจารย์ (scribe — established Matt 5:20, Mark-passim Thai-biblical-standard 'teachers-of-righteousness'). Thai literary-negation 'หา...ไม่' (not-at-all — emphatic-literary-negative). NEW GLOSSARY: γραμματεύς → ธรรมาจารย์."
-          }
-        ]
-      },
-      "occurrences_count": 1
-    },
-    "καὶ οὐχὶ Ἰουδαϊκῶς ζῇς": {
-      "primary_thai": "และไม่ใช่อย่างชาวยิว",
-      "all_renderings": {
-        "และไม่ใช่อย่างชาวยิว": [
-          {
-            "verse": "Galatians 2:14",
-            "rationale": "Ἰουδαϊκῶς (HAPAX) = adverb 'in a Jewish manner / like a Jew.' Negated with οὐχί (emphatic). The Greek triplet ἐθνικῶς ... Ἰουδαϊκῶς ... ἰουδαΐζειν (three rare adverbs/verbs of ethno-religious comportment) constitutes a uniquely-loaded vocabulary for the line of dispute. Thai preserves the 'อย่างคนต่างชาติ ... อย่างชาวยิว' parallelism."
           }
         ]
       },
@@ -149609,6 +149609,18 @@
       },
       "occurrences_count": 1
     },
+    "ἀπὸ θεοῦ πατρὸς καὶ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ": {
+      "primary_thai": "จากพระเจ้าพระบิดา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้าของเรา",
+      "all_renderings": {
+        "จากพระเจ้าพระบิดา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้าของเรา": [
+          {
+            "verse": "Galatians 1:3",
+            "rationale": "One preposition governs both sources of grace and peace. Thai repeats จาก and places the title Lord after the name."
+          }
+        ]
+      },
+      "occurrences_count": 1
+    },
     "ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ": {
       "primary_thai": "จากพระเจ้าพระบิดาของเรา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้า",
       "all_renderings": {
@@ -149620,14 +149632,10 @@
           {
             "verse": "2 Corinthians 1:2",
             "rationale": "Repeating ἀπό in Thai ('จาก...และจาก...') makes the dual source explicit; preserves the binitarian-grammar that puts κύριος Ἰησοῦς Χριστός in syntactic parallel with God-the-Father (a Pauline christological feature). κύριος → องค์พระผู้เป็นเจ้า (corpus lock for Christ-title)."
-          },
-          {
-            "verse": "Galatians 1:3",
-            "rationale": "Single ἀπό governs both nouns — God and Christ as joint source of grace and peace, a high-Christology marker. Thai repeats จาก for clarity. องค์พระผู้เป็นเจ้า = Lord (the standard Thai Christian rendering for Christ as κύριος, with full honorific weight). Word order in Thai placed after the name (พระเยซูคริสต์องค์พระผู้เป็นเจ้า) follows established Thai Christian convention for 'the Lord Jesus Christ.'"
           }
         ]
       },
-      "occurrences_count": 3
+      "occurrences_count": 2
     },
     "ἀπὸ θεοῦ ἐλήλυθας διδάσκαλος": {
       "primary_thai": "ท่านเป็นอาจารย์ที่มาจากพระเจ้า",
@@ -202179,7 +202187,7 @@
           },
           {
             "verse": "Galatians 1:3",
-            "rationale": "The stored Greek has ἡμῶν after πατρός. The Thai therefore reads พระเจ้าพระบิดาของเรา, as in the order printed by Westcott–Hort and NA28. Published SBLGNT, Tregelles and Robinson–Pierpont put the possessive after κυρίου, giving ‘our Lord.’"
+            "rationale": "SBLGNT places ἡμῶν after κυρίου, giving ‘our Lord.’ Westcott–Hort and NA28 have ‘our Father.’"
           }
         ]
       },
@@ -216831,13 +216839,13 @@
       },
       "occurrences_count": 1
     },
-    "ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκεν τὸν κατὰ πνεῦμα": {
+    "ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκε τὸν κατὰ πνεῦμα": {
       "primary_thai": "บุตรผู้บังเกิดตามเนื้อหนังได้ข่มเหงบุตรผู้บังเกิดตามพระวิญญาณ",
       "all_renderings": {
         "บุตรผู้บังเกิดตามเนื้อหนังได้ข่มเหงบุตรผู้บังเกิดตามพระวิญญาณ": [
           {
             "verse": "Galatians 4:29",
-            "rationale": "In Genesis 21:9 the Hebrew describes Hagar’s son with מְצַחֵק and leaves the object unstated. Greek Genesis says he was playing with Isaac. Galatians uses ἐδίωκεν, ‘persecuted,’ and expressly identifies the one born according to the Spirit as the object. Paul's comparison extends to his readers' situation; the passage does not identify a particular interpretive tradition as its source."
+            "rationale": "In Genesis 21:9 the Hebrew describes Hagar’s son with מְצַחֵק and leaves the object unstated. Greek Genesis says he was playing with Isaac. Galatians uses ἐδίωκε, ‘persecuted,’ and expressly identifies the one born according to the Spirit as the object. Paul's comparison extends to his readers' situation; the passage does not identify a particular interpretive tradition as its source."
           }
         ]
       },

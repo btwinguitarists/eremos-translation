@@ -3,7 +3,7 @@
 - Rule violations: **0**
 - Undocumented multi-renderings: **0**
 - Documented multi-renderings: 475
-- Consistent single renderings: 18790
+- Consistent single renderings: 18791
 
 ## ✅ Documented multi-renderings (contextual variance)
 
@@ -485,4 +485,4 @@
 
 ## ✅ Single-rendering lemmas
 
-18790 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.
+18791 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.

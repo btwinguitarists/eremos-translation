@@ -12,7 +12,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **2** และพี่น้องทุกคนที่อยู่กับข้าพเจ้า เรียน คริสตจักรทั้งหลายในแคว้นกาลาเทีย
 
-**3** ขอพระคุณและสันติสุขจากพระเจ้าพระบิดาของเรา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้า จงดำรงอยู่กับท่านทั้งหลาย
+**3** ขอพระคุณและสันติสุขจากพระเจ้าพระบิดา และจากพระเยซูคริสต์องค์พระผู้เป็นเจ้าของเรา จงดำรงอยู่กับท่านทั้งหลาย
 
 **4** ผู้ทรงสละพระองค์เองเพื่อบาปทั้งหลายของเรา เพื่อทรงช่วยเราให้พ้นจากยุคชั่วร้ายในปัจจุบัน ตามพระประสงค์ของพระเจ้าและพระบิดาของเรา
 
@@ -334,10 +334,10 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/galatians_01.json` | `d3d9f22894c39c2f43fd8a6e75823342daa89391cd35a39a411b6090b6688583` |
-| `output/translations/galatians_02.json` | `8af726c9545f70b6237e627ec84eb1e930e58007f100a3c61b5e47e22685009d` |
+| `output/translations/galatians_01.json` | `50105d9a4398a9c0ffe5e2dde69bf5a31f240d39102c06fb3c34cff3ba619f9d` |
+| `output/translations/galatians_02.json` | `1110b5dfa4b4179323d6fb395ef9b3aa3ba2832ffe061d5a48436b274d7c987a` |
 | `output/translations/galatians_03.json` | `da14bbdedc5e5667185e451d13b1a757feb4772feacba74099502b697c1e4009` |
-| `output/translations/galatians_04.json` | `2a4c3f6389dd63525fdae29be12c1fdb3b141ba392a500889221ba28f5724249` |
+| `output/translations/galatians_04.json` | `4c58cdeafb0b5558305968bd862628d1b0317119d1d9eb0273df3d2c4a3091a5` |
 | `output/translations/galatians_05.json` | `d407d71ac2b2038169ab5dc1343ead724a97af91c3092717bc0a50edf3c0f61a` |
 | `output/translations/galatians_06.json` | `217de85380dbf205f9ea643a863650fc65491a47f8b0939f2f735c753ca1b0eb` |
 
