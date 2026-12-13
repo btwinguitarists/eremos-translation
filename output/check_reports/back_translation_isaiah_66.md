@@ -19,8 +19,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: So I also will choose harsh punishment for them and bring upon them what they dread, because when I called, no one answered; when I spoke, no one listened. They did what was evil in my eyes and chose what I did not delight in."
   - BSB:  So I will choose their punishment and I will bring terror upon them, because I called and no one answered, I spoke and no one listened. But they did evil in My sight and chose that in which I did not delight.”
 - **Isaiah 66:5** (sim=0.34)
-  - Thai: จงฟังพระวจนะขององค์พระผู้เป็นเจ้าเถิด เจ้าทั้งหลายผู้ตัวสั่นเพราะพระวจนะของพระองค์ “พี่น้องของเจ้าที่เกลียดชังเจ้า และขับไล่เจ้าออกไปเพราะนามของเรา ได้กล่าวว่า ‘ขอให้องค์พระผู้เป็นเจ้าได้รับเกียรติเถิด เพื่อเราจะได้เห็นความยินดีของพวกเจ้า!’ แต่พวกเขาเองต่างหากที่จะต้องอับอาย
-  - Back: Hear the word of the LORD, you who tremble at his word: "Your brothers who hate you and cast you out because of my name have said, 'Let the LORD be glorified, that we may see your joy!' But it is they who will be put to shame.
+  - Thai: จงฟังพระวจนะขององค์พระผู้เป็นเจ้าเถิด เจ้าทั้งหลายผู้ตัวสั่นเพราะพระวจนะของพระองค์ “พี่น้องของเจ้าที่เกลียดชังเจ้า และขับไล่เจ้าออกไปเพราะนามของเรา ได้กล่าวว่า ‘ขอให้องค์พระผู้เป็นเจ้าได้รับเกียรติเถิด เพื่อเราจะได้เห็นความยินดีของพวกเจ้า!’ แต่พวกเขาเองต่างหากที่จะต้องอับอาย”
+  - Back: Hear the word of the LORD, you who tremble at his word: "Your brothers who hate you and cast you out because of my name have said, 'Let the LORD be glorified, that we may see your joy!' But it is they who will be put to shame."
   - BSB:  You who tremble at His word, hear the word of the LORD: “Your brothers who hate you and exclude you because of My name have said, ‘Let the LORD be glorified that we may see your joy!’ But they will be put to shame.”
 - **Isaiah 66:19** (sim=0.29)
   - Thai: เราจะตั้งหมายสำคัญท่ามกลางพวกเขา และเราจะส่งผู้รอดชีวิตบางคนจากพวกเขาไปยังประชาชาติทั้งหลาย ไปยังทารชิช ปูล และลูดผู้โก่งคันธนู ไปยังทูบัลและยาวาน ไปยังหมู่เกาะไกลโพ้นที่ยังไม่เคยได้ยินกิตติศัพท์ของเรา หรือเห็นศักดิ์ศรีของเรา และพวกเขาจะประกาศศักดิ์ศรีของเราท่ามกลางประชาชาติทั้งหลาย
