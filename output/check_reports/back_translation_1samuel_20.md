@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: So may the LORD do to Jonathan and so may He add, if evil pleases my father against you and I do not uncover your ear and send you away, and you go in peace. And may the LORD be with you, as He has been with my father.
   - BSB:  But if my father intends to bring evil on you, then may the LORD punish me, and ever so severely, if I do not tell you and send you on your way in safety. May the LORD be with you, just as He has been with my father.
 - **1SA 20:21** (sim=0.28)
-  - Thai: และดูเถิด ข้าจะส่งเด็กหนุ่มและพูดว่า ‘จงไปหาลูกธนู’ ถ้าข้าพูดต่อเด็กหนุ่มอย่างชัดเจนว่า ‘ดูเถิด ลูกธนูอยู่ทางข้างของเจ้าและทางนี้ จงเอามาเถิด’ เจ้าจงมา เพราะองค์พระผู้เป็นเจ้าทรงพระชนม์อยู่ มันปลอดภัยสำหรับเจ้าและไม่มีอันตราย
+  - Thai: และดูเถิด ข้าจะส่งเด็กหนุ่มและพูดว่า ‘จงไปหาลูกธนู’ ถ้าข้าพูดต่อเด็กหนุ่มอย่างชัดเจนว่า ‘ดูเถิด ลูกธนูอยู่ทางข้างของเจ้าและทางนี้ จงเอามาเถิด’ เจ้าจงมา ข้าขอสาบานว่า ตราบใดที่องค์พระผู้เป็นเจ้าทรงพระชนม์อยู่ เจ้าปลอดภัย ไม่มีอันตราย
   - Back: And behold, I will send the boy, Go, find the arrows. If I expressly say to the boy, Behold, the arrows are on this side of you, take them and come, for there is peace for you and no danger, as the LORD lives.
   - BSB:  Then I will send a boy and say, ‘Go, find the arrows!’ Now, if I expressly say to him, ‘Look, the arrows are on this side of you; bring them,’ then come, because as surely as the LORD lives, it is safe for you, and there is no danger.
 - **1SA 20:29** (sim=0.04)
