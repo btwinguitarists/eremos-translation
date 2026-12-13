@@ -131,7 +131,7 @@
     "greek": "μὴ βαστάζετε βαλλάντιον,μὴ πήραν,μὴ ὑποδήματα,καὶ μηδένα κατὰ τὴν ὁδὸν ἀσπάσησθε.",
     "bsb_english": "Carry no purse or bag or sandals. Do not greet anyone along the road.",
     "translation": {
-      "thai": "อย่านำถุงเงิน ย่าม หรือรองเท้าสำรองไป และอย่าทักทายผู้ใดตามระหว่างทาง",
+      "thai": "อย่านำถุงเงิน ย่าม หรือรองเท้าไป และอย่าทักทายผู้ใดตามระหว่างทาง",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -147,8 +147,8 @@
         },
         {
           "greek": "ὑποδήματα",
-          "thai": "รองเท้าสำรอง",
-          "rationale": "ὑπόδημα 'sandal.' Per uW figs-metonymy: the sandals stand for extra-equipment-beyond-essentials. Jesus isn't saying disciples go barefoot — Mark 6:9 'wear sandals.' Thai 'รองเท้าสำรอง' makes the spare/extra sense explicit (per uW alternate: 'extra clothes')."
+          "thai": "รองเท้า",
+          "rationale": "Luke prohibits carrying sandals. Mark 6:9 discusses wearing sandals."
         },
         {
           "greek": "μηδένα κατὰ τὴν ὁδὸν ἀσπάσησθε",
@@ -371,7 +371,7 @@
     "greek": "λέγω ὑμῖν ὅτι Σοδόμοις ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀνεκτότερον ἔσται ἢ τῇ πόλει ἐκείνῃ.",
     "bsb_english": "I tell you, it will be more bearable on that day for Sodom than for that town.",
     "translation": {
-      "thai": "เราบอกพวกท่านว่า ในวันนั้น โสโดมจะทนรับโทษได้มากกว่าเมืองนั้นเสียอีก",
+      "thai": "เราบอกพวกท่านว่า ในวันนั้น โสโดมจะได้รับโทษที่ทนได้ง่ายกว่าเมืองนั้นเสียอีก",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -382,8 +382,8 @@
         },
         {
           "greek": "Σοδόμοις...ἀνεκτότερον ἔσται ἢ τῇ πόλει ἐκείνῃ",
-          "thai": "โสโดมจะทนรับโทษได้มากกว่าเมืองนั้นเสียอีก",
-          "rationale": "ἀνεκτότερον compar 'more-bearable.' Σόδομα → โสโดม. Per uW figs-metonymy + figs-explicit: Sodom = its people + paradigm for severe-judgment (Gen 19). Thai 'ทนรับโทษได้มากกว่า...เสียอีก' preserves the comparative-judgment force."
+          "thai": "โสโดมจะได้รับโทษที่ทนได้ง่ายกว่าเมืองนั้นเสียอีก",
+          "rationale": "The comparison concerns the relative severity of judgment, as in Matthew 10:15."
         }
       ],
       "notes": "Sodom is the OT paradigm for exemplary-divine-judgment (Gen 19; cited Deut 29:23, Isa 1:9, Jer 49:18, Lam 4:6, Amos 4:11, 2 Pet 2:6, Jude 7). The eschatological 'day' = final judgment (Mal 4:1 'the day is coming, burning like an oven'). The rhetorical logic: reject the kingdom-messengers = worse than Sodom's famous wickedness. This is theologically weighty — the measure of judgment is keyed to the measure of revelation received."
@@ -436,7 +436,7 @@
     "greek": "πλὴν Τύρῳ καὶ Σιδῶνι ἀνεκτότερον ἔσται ἐν τῇ κρίσει ἢ ὑμῖν.",
     "bsb_english": "But it will be more bearable for Tyre and Sidon at the judgment than for you.",
     "translation": {
-      "thai": "อย่างไรก็ตาม ในการพิพากษา ไทระและไซดอนจะทนรับโทษได้มากกว่าพวกเจ้า",
+      "thai": "อย่างไรก็ตาม ในการพิพากษา ไทระและไซดอนจะได้รับโทษที่ทนได้ง่ายกว่าพวกเจ้า",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -447,8 +447,8 @@
         },
         {
           "greek": "ἀνεκτότερον ἔσται...ἢ ὑμῖν",
-          "thai": "จะทนรับโทษได้มากกว่าพวกเจ้า",
-          "rationale": "Parallels v.12 — matching rendering consistency. ὑμῖν dative — now plural since Chorazin+Bethsaida are addressed together. Per uW figs-youdual: dual 'you.'"
+          "thai": "จะได้รับโทษที่ทนได้ง่ายกว่าพวกเจ้า",
+          "rationale": "Use the same comparative of tolerability as v12."
         }
       ],
       "notes": "Parallels Matt 11:22. The judgment-logic is cumulative: revelation received + rejection = graver accountability. Rabbinic principle: greater light, greater responsibility (cf. Amos 3:2 'you only have I known of all the families of the earth, therefore I will punish you'). Luke consistently drives the measure-for-measure principle."
@@ -631,14 +631,14 @@
     "greek": "πλὴν ἐν τούτῳ μὴ χαίρετε ὅτι τὰ πνεύματα ὑμῖν ὑποτάσσεται,χαίρετε δὲ ὅτι τὰ ὀνόματα ὑμῶν ἐγγέγραπται ἐν τοῖς οὐρανοῖς.",
     "bsb_english": "Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.\"",
     "translation": {
-      "thai": "อย่างไรก็ตาม อย่ายินดีเพียงเพราะผีอยู่ใต้บังคับของพวกท่าน แต่จงยินดีที่ชื่อของพวกท่านได้รับการจารึกไว้ในสวรรค์",
+      "thai": "อย่างไรก็ตาม อย่ายินดีที่ผีอยู่ใต้บังคับของพวกท่าน แต่จงยินดีที่ชื่อของพวกท่านได้รับการจารึกไว้ในสวรรค์”",
       "thai_literal": null,
       "thai_summary": "พระเยซูทรงเปลี่ยนทิศทางความยินดีของสาวก ไม่ให้เน้นฤทธานุภาพในการรับใช้ แต่ให้เน้นความรอดนิรันดร์ของตนเอง ภาพ “ชื่อที่ถูกจารึกในฟ้าสวรรค์” มีรากมาจากพระคัมภีร์เดิม (อพยพ 32:32, ดาเนียล 12:1, มาลาคี 3:16) ที่พระเจ้าทรงมีบันทึกของผู้ที่เป็นของพระองค์ ภาพนี้ปรากฏเด่นในพระธรรมวิวรณ์ในรูปของ “หนังสือแห่งชีวิต”",
       "key_decisions": [
         {
           "greek": "ἐν τούτῳ μὴ χαίρετε...χαίρετε δὲ",
-          "thai": "อย่ายินดีเพียงเพราะ...แต่จงยินดีที่",
-          "rationale": "Per uW figs-hyperbole: not literal 'don't rejoice at all' but 'rejoice more at the other.' Thai 'อย่า...เพียงเพราะ...แต่จงยินดีที่' softens to comparative-contrast."
+          "thai": "อย่ายินดีที่...แต่จงยินดีที่",
+          "rationale": "Preserve the negative command followed by the positive imperative. Their joy in v17 explains the contrast."
         },
         {
           "greek": "τὰ πνεύματα ὑμῖν ὑποτάσσεται",

@@ -2,8 +2,8 @@
 
 - Rule violations: **0**
 - Undocumented multi-renderings: **0**
-- Documented multi-renderings: 478
-- Consistent single renderings: 18787
+- Documented multi-renderings: 477
+- Consistent single renderings: 18788
 
 ## ✅ Documented multi-renderings (contextual variance)
 
@@ -471,7 +471,6 @@
 - **Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου** — คำทักทายนี้เป็นลายมือของข้าพเจ้าเอง — เปาโล (1x), คำทักทายนี้เขียนด้วยมือของข้าพเจ้าเอง — เปาโล (1x)
 - **Ὃν ἂν φιλήσω αὐτός ἐστιν** — ผู้ที่ข้าพเจ้าจูบคือผู้นั้น (1x), ผู้ใดที่ข้าพเจ้าจูบ ผู้นั้นแหละคือคนนั้น (1x)
 - **ὑμεῖς δὲ λέγετε** — แต่พวกท่านกลับสอนว่า (1x), แต่พวกท่านกลับกล่าวว่า (1x)
-- **ὑποδήματα** — รองเท้าสำรอง (1x), รองเท้า (1x)
 - **ὑποκριταί** — คนหน้าซื่อใจคดเอ๋ย (1x), เจ้าพวกคนหน้าซื่อใจคด (1x)
 - **ὑπὸ τὸν μόδιον** — ใต้ถัง (2x), ถังครอบไว้ (1x)
 - **ὕστερον** — ภายหลัง (1x), ในที่สุด (1x)
@@ -488,4 +487,4 @@
 
 ## ✅ Single-rendering lemmas
 
-18787 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.
+18788 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.

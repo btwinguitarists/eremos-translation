@@ -1414,7 +1414,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**22** แต่เราบอกพวกเจ้าว่า ในวันพิพากษา ไทระและไซดอนจะทนได้มากกว่าพวกเจ้า
+**22** แต่เราบอกพวกเจ้าว่า ในวันพิพากษา ไทระและไซดอนจะได้รับโทษที่ทนได้ง่ายกว่าพวกเจ้า
 
 > ___
 
@@ -1422,7 +1422,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**24** แต่เราบอกพวกเจ้าว่า ในวันพิพากษา แผ่นดินโสโดมจะทนได้มากกว่าเจ้า”
+**24** แต่เราบอกพวกเจ้าว่า ในวันพิพากษา แผ่นดินโสโดมจะได้รับโทษที่ทนได้ง่ายกว่าเจ้า”
 
 > ___
 
@@ -4428,7 +4428,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_08.json` | `2e960561185109225d8e6795cf3a9c4fc47b25d5267f50b691d86021f5fb2dc0` |
 | `output/translations/matthew_09.json` | `75a92406c6e13d1b502ee832ab45a7f202ef05a2152ef589b97fee330ddf4b74` |
 | `output/translations/matthew_10.json` | `3a5adf332a9ba584eb9fef8c0abbb39196e7f2d34b2088bb21e4356c869c87a6` |
-| `output/translations/matthew_11.json` | `4c92b30b02cd5a537a017327849d3da99d06bf9ab63eef33f9bec850c68b1cc0` |
+| `output/translations/matthew_11.json` | `32afdf17714b3b061b833f58c1f0810ae4c5b259cf74b4d9abb6b1b147d71439` |
 | `output/translations/matthew_12.json` | `0366702d91975dbd2a9e7f81515197d3f7159f4464c78ae215ce173eaac582d3` |
 | `output/translations/matthew_13.json` | `d859a7a899b2802830c6955d5b12904bcc5503f8eeba45f08d89ee4e0b536b11` |
 | `output/translations/matthew_14.json` | `059b4e087b649eb0dee68f637515172f18c7de9519ddc618206fb6ffcb2e62da` |
