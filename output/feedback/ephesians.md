@@ -74,7 +74,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** เพื่อให้เราผู้ได้หวังในพระคริสต์ก่อน เป็นที่สรรเสริญพระสิริของพระองค์
+**12** เพื่อให้เราผู้ได้หวังในพระคริสต์ก่อน เป็นเหตุให้มีการสรรเสริญพระสิริของพระองค์
 
 > ___
 
@@ -110,7 +110,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**21** เหนือผู้ครอง ผู้ทรงอำนาจ ผู้ทรงสิทธิ และผู้ทรงเดชานุภาพทั้งปวง รวมทั้งทุกพระนามที่ถูกระบุชื่อ ไม่เพียงในยุคนี้เท่านั้น แต่ในยุคที่จะมาถึงด้วย
+**21** เหนือผู้ครอง ผู้ทรงอำนาจ ผู้ทรงสิทธิ และผู้ทรงเดชานุภาพทั้งปวง รวมทั้งทุกนามที่มีผู้เอ่ยถึง ไม่เพียงในยุคนี้เท่านั้น แต่ในยุคที่จะมาถึงด้วย
 
 > ___
 
@@ -146,7 +146,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**6** และทรงให้เราเป็นขึ้นมาร่วมกับพระคริสต์ และทรงให้เราประทับร่วมกับพระองค์ในสวรรคสถานในพระเยซูคริสต์
+**6** และทรงให้เราเป็นขึ้นมาร่วมกับพระคริสต์ และทรงให้เรานั่งร่วมกับพระองค์ในสวรรคสถานในพระเยซูคริสต์
 
 > ___
 
@@ -162,7 +162,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**10** เพราะเราเป็นผลงานของพระองค์ ทรงสร้างขึ้นในพระเยซูคริสต์เพื่อการดี ซึ่งพระเจ้าทรงเตรียมไว้ล่วงหน้าเพื่อให้เราดำเนินชีวิตอยู่ในการดีเหล่านั้น
+**10** เพราะเราเป็นผลงานของพระองค์ เราถูกสร้างขึ้นในพระเยซูคริสต์เพื่อการดี ซึ่งพระเจ้าทรงเตรียมไว้ล่วงหน้าเพื่อให้เราดำเนินชีวิตอยู่ในการดีเหล่านั้น
 
 > ___
 
@@ -254,7 +254,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**10** เพื่อบัดนี้ ผ่านทางคริสตจักร ปัญญาอันหลากหลายของพระเจ้าจะได้ถูกประจักษ์แก่ผู้ครองและผู้ทรงอำนาจในสวรรคสถาน
+**10** เพื่อบัดนี้ ผ่านทางคริสตจักร ปัญญาอันหลากหลายของพระเจ้าจะได้ประจักษ์แก่ผู้ครองและผู้ทรงอำนาจในสวรรคสถาน
 
 > ___
 
@@ -282,7 +282,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**17** เพื่อพระคริสต์จะทรงสถิตในจิตใจของพวกท่านโดยทางความเชื่อ และเพื่อพวกท่านจะหยั่งรากและตั้งมั่นในความรัก
+**17** เพื่อพระคริสต์จะทรงสถิตในจิตใจของพวกท่านโดยทางความเชื่อ โดยที่พวกท่านหยั่งรากและตั้งมั่นในความรักแล้ว
 
 > ___
 
@@ -678,9 +678,9 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/ephesians_01.json` | `8b6d968b30752939679935d4bb5182b8b0ebc55cbd5fe6887600a08f23ae394d` |
-| `output/translations/ephesians_02.json` | `484bf9d88d77eb6c12de1c22bbd6a316d6f8276ef057296510ae1305e2daf1c4` |
-| `output/translations/ephesians_03.json` | `ac6f933eccf9e91c5ab9c4cf892f80609040ae3a042c129dafa92f1ea401bd76` |
+| `output/translations/ephesians_01.json` | `e9cca7f751d057474a86f15ac4900a751042285efa627a066976445c249d6334` |
+| `output/translations/ephesians_02.json` | `85a2094e9a4d72e68c48cdcf3dec06a34583c0709f677b3dd6456558f62852d4` |
+| `output/translations/ephesians_03.json` | `64cdc9bc0643b41de9555acf5ad4112dfb784007eef87a6716ad3d6fdec025ef` |
 | `output/translations/ephesians_04.json` | `d4820ec17091d715fdeb41e5c97e60b5a8d65dee07b01e6e2de6b94885381c7f` |
 | `output/translations/ephesians_05.json` | `2cc4622b83ad3c94f86194c766bc3c8b1df286d47b9be6e2b23e465b2c2abaae` |
 | `output/translations/ephesians_06.json` | `39e4aa8aeeefb8f90c25461d37f03546ec29069cf89282126d9b6498f6ad62cc` |
