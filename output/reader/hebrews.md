@@ -803,6 +803,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/hebrews_09.json` | `69ca5b65325f4ca3127234a790d5eccb6728bcf2a77ebcb04b63d08d9f0f7359` |
 | `output/translations/hebrews_10.json` | `d8c0afe16405d12fbaec4736277755d2d1e57bc8f6997c556a48f464a53b90c4` |
 | `output/translations/hebrews_11.json` | `d741792740b22c154bcabc8628fb9f5dd700ede77692c1081b061ab42a927b32` |
-| `output/translations/hebrews_12.json` | `5a70fa7a91d441dc82d75f4686361ae6b746cf59a2765281cad89d38b76dc246` |
+| `output/translations/hebrews_12.json` | `69824ac711555303eb020df1255c7dd41649408dcd706478aaad4aaaebdda898` |
 | `output/translations/hebrews_13.json` | `37913d4f96f12d70bbf6419ede52220eadf1a1f1517f31c5a303adb8b20b7008` |
 

@@ -19,7 +19,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: The one who overcomes, We will make him a pillar in the temple of Our God. And he will not go outside again. And We will write the name of Our God upon him, and the name of the city of Our God, namely the new Jerusalem, that is coming down from heaven from Our God, and Our new name
   - BSB:  The one who overcomes I will make a pillar in the temple of My God, and he will never again leave it. Upon him I will write the name of My God, and the name of the city of My God (the new Jerusalem that comes down out of heaven from My God), and My new name.
 - **Revelation 3:18** (sim=0.32)
-  - Thai: เราแนะนำเจ้าให้ซื้อทองคำที่ถูกหลอมด้วยไฟจากเรา เพื่อเจ้าจะมั่งคั่ง และซื้อเสื้อผ้าขาวเพื่อเจ้าจะได้สวมและความน่าอายของการเปลือยกายของเจ้าจะไม่ปรากฏ และซื้อยาทาตา เพื่อทาตาของเจ้าให้มองเห็น
+  - Thai: เราแนะนำเจ้าให้ซื้อจากเรา ทั้งทองคำที่ถูกหลอมด้วยไฟ เพื่อเจ้าจะมั่งคั่ง เสื้อผ้าขาวเพื่อเจ้าจะได้สวมและความน่าอายของการเปลือยกายของเจ้าจะไม่ปรากฏ และยาทาตา เพื่อทาตาของเจ้าให้มองเห็น
   - Back: We counsel you to buy from Us gold that has been refined by fire, so that you may be rich, and white garments so that you may be clothed and the shame of your nakedness will not be exposed, and eye-salve to anoint your eyes so that you may see
   - BSB:  I counsel you to buy from Me gold refined by fire so that you may become rich, white garments so that you may be clothed and your shameful nakedness not exposed, and salve to anoint your eyes so that you may see.
 
