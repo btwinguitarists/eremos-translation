@@ -6,7 +6,7 @@
     "greek": "Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν;οὐκ ἐντεῦθεν,ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;",
     "bsb_english": "What causes conflicts and quarrels among you? Don’t they come from the passions at war within you?",
     "translation": {
-      "thai": "การวิวาทและการทะเลาะในหมู่พวกท่านมาจากที่ใด มิใช่มาจากความใคร่ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
+      "thai": "การวิวาทและการทะเลาะในหมู่พวกท่านมาจากที่ใด มิใช่มาจากความเพลิดเพลินต่าง ๆ ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -17,8 +17,8 @@
         },
         {
           "greek": "οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν",
-          "thai": "มิใช่มาจากความใคร่ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
-          "rationale": "Per uW figs-rquestion: rhetorical-question expects-affirmative-answer. Render ‘มิใช่มา ... หรือ.’ Per uW figs-personification + figs-metaphor: ἡδοναί στρατευόμεναι ‘pleasures-warring’ as if living-army. ἡδονή → ความใคร่ corpus parallels JAS 4:3, TIT 3:3 (James 1:14 uses the related noun ἐπιθυμία). στρατεύομαι → ทำสงคราม — preserves the war-imagery (transfers naturally to Thai)."
+          "thai": "มิใช่มาจากความเพลิดเพลินต่าง ๆ ของท่าน ที่ทำสงครามอยู่ในอวัยวะของท่านเองหรือ",
+          "rationale": "The pleasures are pictured as waging war within the readers. Verse 3 repeats the same noun."
         }
       ],
       "notes": "Opens ch.4 with the diagnosis: conflicts-among-believers stem from internal-warring-desires. The πόλεμος-στρατεύομαι war-vocabulary creates a battlefield-of-the-soul image."
@@ -71,7 +71,7 @@
     "greek": "αἰτεῖτε καὶ οὐ λαμβάνετε,διότι κακῶς αἰτεῖσθε,ἵνα ἐν ταῖς ἡδοναῖς ὑμῶν δαπανήσητε.",
     "bsb_english": "And when you do ask, you do not receive, because you ask with wrong motives, that you may squander it on your pleasures.",
     "translation": {
-      "thai": "ท่านทูลขอแต่ไม่ได้รับ เพราะท่านทูลขอด้วยเจตนาที่ผิด เพื่อจะใช้ตามความใคร่ของท่านเอง",
+      "thai": "ท่านทูลขอแต่ไม่ได้รับ เพราะท่านทูลขอด้วยเจตนาที่ผิด เพื่อจะนำไปใช้จ่ายหาความเพลิดเพลินให้ตนเอง",
       "thai_literal": null,
       "thai_summary": null,
       "key_decisions": [
@@ -87,8 +87,8 @@
         },
         {
           "greek": "ἵνα ἐν ταῖς ἡδοναῖς ὑμῶν δαπανήσητε",
-          "thai": "เพื่อจะใช้ตามความใคร่ของท่านเอง",
-          "rationale": "Per uW figs-metaphor: δαπανάω ‘spend / squander’ — render ‘ใช้’ preserves the using-up-resources sense; transfers naturally to Thai. The purpose-clause makes the wrong-motive explicit."
+          "thai": "เพื่อจะนำไปใช้จ่ายหาความเพลิดเพลินให้ตนเอง",
+          "rationale": "They intend to spend what they ask for on their own pleasures. Compare verse 1."
         }
       ],
       "notes": "Wrong-motive-prayer diagnosis. The progression (ask-with-wrong-motive → not-receive) mirrors v.2 (not-ask-at-all → not-have)."
