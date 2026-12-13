@@ -50,7 +50,7 @@ _This reader edition shows the Thai translation and the contextual summary (บ�
 
 > _บริบท: ซาโลมอนเสร็จสิ้นการนมัสการที่กิเบโอนแล้วกลับมาปกครองที่เยรูซาเล็ม เริ่มต้นรัชกาลด้วยสติปัญญาที่ได้รับจากพระเจ้า_
 
-**14** ซาโลมอนทรงสะสมรถม้าศึกและพลม้า พระองค์ทรงมีรถม้าศึกหนึ่งพันสี่ร้อยคัน และม้าหนึ่งหมื่นสองพันตัว ซึ่งทรงให้ประจำอยู่ตามเมืองรถม้าศึก และอยู่กับกษัตริย์ที่เยรูซาเล็ม
+**14** ซาโลมอนทรงสะสมรถม้าศึกและพลม้า พระองค์ทรงมีรถม้าศึกหนึ่งพันสี่ร้อยคัน และพลม้าหนึ่งหมื่นสองพันคน ซึ่งทรงให้ประจำอยู่ตามเมืองรถม้าศึก และอยู่กับกษัตริย์ที่เยรูซาเล็ม
 
 **15** กษัตริย์ทรงทำให้เงินและทองในเยรูซาเล็มมีมากมายดั่งก้อนหิน และทรงทำให้ไม้ซีดาร์มีมากมายดั่งต้นมะเดื่อที่ที่ราบเชิงเขา
 
@@ -673,7 +673,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > _บริบท: คำแนะนำของชายหนุ่มกลับยั่วยุให้ใช้ความรุนแรงยิ่งขึ้น — ‘แมงป่อง’ คือแส้ที่มีปลายแหลมคมทำให้เจ็บปวดสาหัส_
 
-**12** หลังจากสามวัน เยโรโบอัมและประชาชนทั้งหมดก็กลับมาหาเรโหโบอัม ตามที่กษัตริย์ตรัสว่า “จงกลับมาหาเราในวันที่สาม”
+**12** ในวันที่สาม เยโรโบอัมและประชาชนทั้งหมดก็กลับมาหาเรโหโบอัม ตามที่กษัตริย์ตรัสว่า “จงกลับมาหาเราในวันที่สาม”
 
 **13** กษัตริย์ตรัสตอบประชาชนอย่างแข็งกระด้าง กษัตริย์เรโหโบอัมทรงปฏิเสธคำแนะนำที่ผู้อาวุโสถวาย
 
@@ -2648,7 +2648,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/2chronicles_01.json` | `accd35373f417e24e3b0fbdcac5bfeb6f6128bed6a4bb183679f25832051719a` |
+| `output/translations/2chronicles_01.json` | `4a17158aa9602b6ca9b17d956ae539c7ef8a848beee1c5b945c10cc87c7fa439` |
 | `output/translations/2chronicles_02.json` | `96b4fd43800a38e6e65385be21f17cb2ad12f7432ba2a14ec801ee2c763a2f8a` |
 | `output/translations/2chronicles_03.json` | `ec9c9364e41c786a820ac457c77b6b00942226647ce3bf31b3de680f5390d538` |
 | `output/translations/2chronicles_04.json` | `5251559ae56c8c34229345e7803d0a6aec38e8adb864132fc3ec08e12affbca9` |
@@ -2657,7 +2657,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/2chronicles_07.json` | `0519dcc7845d664fa10153dadfbace52b0a96f0b433eba0d72e7e212f79da565` |
 | `output/translations/2chronicles_08.json` | `37c4cd6d791d8324424f626c5b3a9ad5ceae6d46c247c12f12afac99e3e34e2c` |
 | `output/translations/2chronicles_09.json` | `6e0159841085b5a4bd0bed9d95c1105e2885807a2c9ab17822d5abd26ed81208` |
-| `output/translations/2chronicles_10.json` | `58370d4ed4e168f4867f07e720a408e8f8b3669e6af0426ebe6467b37ce767a0` |
+| `output/translations/2chronicles_10.json` | `8a789f31f14bcc4acfca694803bdf2466e4a0499561570d0f6384f1e90be30d6` |
 | `output/translations/2chronicles_11.json` | `988562d0e7b2105bd2be7a0f6ccc33381635ea137465f1f6d19ef0b2db088bd5` |
 | `output/translations/2chronicles_12.json` | `b80fc1a09b6e25e14954e139e32d660110e8db6dcc35de19168bb266237cde96` |
 | `output/translations/2chronicles_13.json` | `255c7807b4796a02e936b50b2cc7f756da3b2c5b38a1f7356cb0ebccede18dd9` |
