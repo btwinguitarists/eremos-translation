@@ -386,7 +386,7 @@
     "greek": "καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν,ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν·",
     "bsb_english": "And forgive us our debts, as we also have forgiven our debtors.",
     "translation": {
-      "thai": "และขอทรงยกหนี้ของข้าพระองค์ทั้งหลาย เหมือนที่ข้าพระองค์ทั้งหลายยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย",
+      "thai": "และขอทรงยกหนี้ของข้าพระองค์ทั้งหลาย เหมือนที่ข้าพระองค์ทั้งหลายได้ยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย",
       "thai_literal": "และ ขอทรงยกให้ แก่เรา หนี้ ของเรา เหมือน และ เรา ได้ยก แก่ ผู้เป็นหนี้ ของเรา",
       "thai_summary": "คำขอที่ห้า พระเยซูทรงเลือกใช้ภาพเปรียบเทียบทางการเงิน ‘หนี้’ (ὀφείλημα) แทนคำว่า ‘บาป’ (ซึ่งลูก 11:4 ใช้ ‘ἁμαρτίας’) คำนี้เป็นสำนวนอราเมอิกที่ใช้ในสมัยนั้นสำหรับบาป — เป็นภาระที่ติดค้างพระเจ้าและเพื่อนมนุษย์ การให้อภัยของพระเจ้าเชื่อมโยงกับการให้อภัยของเราต่อผู้อื่น — ไม่ใช่ในฐานะเงื่อนไขในการได้รับพระเมตตา แต่เป็นผลธรรมชาติของใจที่ได้รับการให้อภัย ข้อนี้เป็นข้อเดียวในบทอธิษฐานที่พระเยซูทรงเน้นย้ำหลังจากนั้น (ข้อ 14-15)",
       "key_decisions": [
@@ -397,8 +397,8 @@
         },
         {
           "greek": "ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν",
-          "thai": "เหมือนที่ข้าพระองค์ทั้งหลายยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย",
-          "rationale": "Per uW figs-metaphor + figs-possession: ὀφειλέτης 'debtor' preserving-metaphor → ผู้ที่เป็นหนี้ (one-who-is-a-debtor). ἀφήκαμεν aorist-perfective 'we-have-forgiven' (completed past-action relative to prayer-moment). Thai 'ยก' past-tense from context. TEXTUAL VARIANT: Some MSS read ἀφίεμεν present 'as we also forgive' (broader tradition influence — Lord's Prayer liturgical-forms vary present/past globally). SBLGNT reads ἀφήκαμεν aorist, which we follow. Note-only (not bracketed) since the verb-tense doesn't change meaning substantially in Thai rendering. NEW GLOSSARY: ὀφειλέτης → ผู้ที่เป็นหนี้."
+          "thai": "เหมือนที่ข้าพระองค์ทั้งหลายได้ยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย",
+          "rationale": "Per uW figs-metaphor + figs-possession: ὀφειλέτης 'debtor' preserving-metaphor → ผู้ที่เป็นหนี้ (one-who-is-a-debtor). ἀφήκαμεν aorist-perfective 'we-have-forgiven' (completed past-action relative to prayer-moment). Thai ได้ยก makes the prior act explicit. TEXTUAL VARIANT: Some MSS read ἀφίεμεν present 'as we also forgive' (broader tradition influence — Lord's Prayer liturgical-forms vary present/past globally). SBLGNT reads ἀφήκαμεν aorist, which we follow. Note-only (not bracketed) since the verb-tense doesn't change meaning substantially in Thai rendering. NEW GLOSSARY: ὀφειλέτης → ผู้ที่เป็นหนี้."
         }
       ],
       "notes": "5th petition. Matthew's financial-metaphor 'debts' (ὀφειλήμα) vs Luke's direct 'sins' (ἁμαρτίας) — Matthew's is closer to Aramaic ḥōbā which means both 'debt' and 'sin.' Dead Sea Scrolls + rabbinic-literature use debt-metaphor for sin extensively. Jesus expands conditionality in vv.14-15 (explicit-expansion of THIS petition, not others). OT background: Deut 15 Sabbatical-year debt-release (שְׁמִטָּה shemittah); Lev 25 Jubilee (restoration-of-possessions); Pss 32, 51, 130 (divine forgiveness of transgressions). Added to nt_ot_citations.json: MAT 6:12 thematic_allusion PSA 32:1-5 + LEV 19:18 LXX (divine-forgiveness-linked-to-neighbor-love). NEW GLOSSARY: ὀφείλημα → หนี้; ὀφειλέτης → ผู้ที่เป็นหนี้."
@@ -771,9 +771,9 @@
     "greek": "Διὰ τοῦτο λέγω ὑμῖν·μὴ μεριμνᾶτε τῇ ψυχῇ ὑμῶν τί φάγητε,μηδὲ τῷ σώματι ὑμῶν τί ἐνδύσησθε·οὐχὶ ἡ ψυχὴ πλεῖόν ἐστι τῆς τροφῆς καὶ τὸ σῶμα τοῦ ἐνδύματος;",
     "bsb_english": "Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. Is not life more than food, and the body more than clothes?",
     "translation": {
-      "thai": "เหตุฉะนั้น เราบอกพวกท่านว่า อย่ากังวลถึงชีวิตของพวกท่านว่าจะเอาอะไรกินหรือดื่ม หรือถึงร่างกายของพวกท่านว่าจะเอาอะไรนุ่งห่ม ชีวิตสำคัญยิ่งกว่าอาหาร และร่างกายสำคัญยิ่งกว่าเสื้อผ้ามิใช่หรือ?",
+      "thai": "เหตุฉะนั้น เราบอกพวกท่านว่า อย่ากังวลถึงชีวิตของพวกท่านว่าจะเอาอะไรกิน[หรือดื่ม] หรือถึงร่างกายของพวกท่านว่าจะเอาอะไรนุ่งห่ม ชีวิตสำคัญยิ่งกว่าอาหาร และร่างกายสำคัญยิ่งกว่าเสื้อผ้ามิใช่หรือ?",
       "thai_literal": "เพราะ สิ่งนี้ เราบอก แก่พวกท่าน อย่ากังวล พวกท่าน แก่ชีวิต ของพวกท่าน อะไร พวกท่านจะกิน และไม่ แก่ร่างกาย ของพวกท่าน อะไร พวกท่านจะสวม ไม่ ชีวิต สำคัญกว่า คือ จากอาหาร และ ร่างกาย จากเสื้อผ้า",
-      "thai_summary": "คำสั่ง ‘อย่ากังวล’ ในข้อ 25-34 เกิดขึ้น 6 ครั้งในบทนี้ (ข้อ 25, 27, 28, 31, 34 สองครั้ง) พระเยซูทรงสร้างข้อโต้แย้งโดยใช้การเปรียบเทียบ ‘ก-และ-ยิ่งกว่านั้น’ (qal wa-homer) — จากสิ่งเล็กไปสิ่งใหญ่ ถ้าพระเจ้าทรงดูแลนก ดอกไม้ และแม้กระทั่งหญ้าในทุ่ง พระองค์จะทรงดูแลลูกของพระองค์มากกว่านั้นมากเท่าใด การเตือนนี้ไม่ใช่การประณามการวางแผนหรือทำงาน แต่การกังวล — ความกลัวที่กัดกร่อนที่มาจากการขาดความเชื่อในการดูแลของพระบิดา",
+      "thai_summary": "คำในวงเล็บเหลี่ยมมีในต้นฉบับบางฉบับ แต่ไม่มีในข้อความหลักของ SBLGNT ส่วนข้อ 31 กล่าวถึงการดื่มโดยตรง คำสั่ง ‘อย่ากังวล’ ในข้อ 25-34 เกิดขึ้น 6 ครั้งในบทนี้ (ข้อ 25, 27, 28, 31, 34 สองครั้ง) พระเยซูทรงสร้างข้อโต้แย้งโดยใช้การเปรียบเทียบ ‘ก-และ-ยิ่งกว่านั้น’ (qal wa-homer) — จากสิ่งเล็กไปสิ่งใหญ่ ถ้าพระเจ้าทรงดูแลนก ดอกไม้ และแม้กระทั่งหญ้าในทุ่ง พระองค์จะทรงดูแลลูกของพระองค์มากกว่านั้นมากเท่าใด การเตือนนี้ไม่ใช่การประณามการวางแผนหรือทำงาน แต่การกังวล — ความกลัวที่กัดกร่อนที่มาจากการขาดความเชื่อในการดูแลของพระบิดา",
       "key_decisions": [
         {
           "greek": "Διὰ τοῦτο λέγω ὑμῖν",
@@ -787,8 +787,8 @@
         },
         {
           "greek": "ἢ τί πίητε",
-          "thai": "หรือดื่ม",
-          "rationale": "TEXTUAL NOTE: SBLGNT includes 'or what you might drink' (ἢ τί πίητε). Byzantine + some MSS OMIT. Per uW: we follow SBLGNT which includes. No bracket needed since SBLGNT retention + mainstream-tradition also likely includes. Thai 'หรือดื่ม' (or drink) compactly includes in the worry-list."
+          "thai": "[หรือดื่ม]",
+          "rationale": "SBLGNT omits the phrase after φάγητε. Its apparatus records ἢ τί πίητε in WH, Treg and NA28. Mark the short addition with brackets. Drinking is explicit in verse 31."
         },
         {
           "greek": "μηδὲ τῷ σώματι ὑμῶν τί ἐνδύσησθε",
@@ -976,7 +976,7 @@
           "rationale": "Per uW figs-exclusive: 'we' here (disciples excluding Jesus) — deliberative-subjunctives enumerate worry-content. Thai 'เรา' (we, disciples' 'we' — not royal-Jesus 'เรา'; contextually-disambiguated by quoting-hypothetical-worriers). Inner-quotes ‘ ’ for direct-speech-within-Jesus's-speech per convention."
         }
       ],
-      "notes": "Quoted-worry-speech illustrates what-NOT-to-dwell-on. Inner ‘ ’ quote-marks per nested-speech convention. Three-item list mirrors v.25 structure (food/drink/clothing). NO HAPAX."
+      "notes": "Quoted-worry-speech illustrates what-NOT-to-dwell-on. Inner ‘ ’ quote-marks per nested-speech convention. All three items occur here. In v.25 the drinking phrase is a variant. NO HAPAX."
     }
   },
   {

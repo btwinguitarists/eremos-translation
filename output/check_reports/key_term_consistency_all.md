@@ -2,8 +2,8 @@
 
 - Rule violations: **0**
 - Undocumented multi-renderings: **0**
-- Documented multi-renderings: 479
-- Consistent single renderings: 18786
+- Documented multi-renderings: 478
+- Consistent single renderings: 18787
 
 ## ✅ Documented multi-renderings (contextual variance)
 
@@ -237,7 +237,6 @@
 - **σώφρονας** — มีสติสัมปชัญญะ (1x), ให้มีสติสัมปชัญญะ (1x)
 - **τάραχος οὐκ ὀλίγος** — วุ่นวายกันเป็นการใหญ่ (1x), ความวุ่นวายที่ไม่น้อย (1x)
 - **τί ὑμῖν δοκεῖ** — พวกท่านคิดเห็นอย่างไร (1x), พวกท่านเห็นเป็นอย่างไร (1x)
-- **τίς ὑπέδειξεν ὑμῖν φυγεῖν ἀπὸ τῆς μελλούσης ὀργῆς** — ใครเตือนเจ้าให้หนีจากพระพิโรธที่จะมาถึง (1x), ใครเตือนเจ้าให้หนีจากพระพิโรธที่จะมาเทียบมาถึง (1x)
 - **τοὺς ἀνθρώπους** — คน (1x), คนทั้งหลาย (1x)
 - **τοὺς ἀσπασμοὺς ἐν ταῖς ἀγοραῖς** — การทักทายในตลาด (1x), ให้คนทักทายคารวะตนในที่ตลาด (1x)
 - **τοῖς ἕνδεκα** — สาวกสิบเอ็ดคน (1x), สิบเอ็ดคนนั้น (1x)
@@ -489,4 +488,4 @@
 
 ## ✅ Single-rendering lemmas
 
-18786 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.
+18787 lemmas each translated consistently across every occurrence. See `glossary.json` for the full list.

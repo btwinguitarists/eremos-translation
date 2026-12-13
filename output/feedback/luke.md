@@ -4728,7 +4728,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/luke_01.json` | `9ff9d9bc687b99d72cec3a6269f124afa9775360730d032b64b7f09c786dfe11` |
 | `output/translations/luke_02.json` | `aebbb1777b934db2ce408b61316615be71e29990fac195ea59e0a95245f9d684` |
-| `output/translations/luke_03.json` | `c6642bb07943df7f1dd3213451579d38f004905b09f7ca9facd8911ddbe52d57` |
+| `output/translations/luke_03.json` | `d61cf098f4e6342fdf6c9cb2fa5d75ac7277b94c597a89297f13ca1fb0bfad63` |
 | `output/translations/luke_04.json` | `eb218cf3afcd1992572062ada848438c96ce293b45fa37498f0d01b7f6b965df` |
 | `output/translations/luke_05.json` | `c6117db99abeb2a8838711dae580989b44087f505870ad708cf10e7fa634c321` |
 | `output/translations/luke_06.json` | `57668f7eac9f79af91a06635227b02f77e841d01712453b9984c7a9f64e7b02a` |
@@ -4740,14 +4740,14 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_12.json` | `394a1fee5b3db9001f046a94d8465c42937d5c456886f500a8c4c4816ef0a3c4` |
 | `output/translations/luke_13.json` | `01ce27008c40b82ac9176d1dc0cb593407fc8403f3ea0b0763c8dcd8b1740c6f` |
 | `output/translations/luke_14.json` | `a9f2aef8ac8bb76e634fc07b7c10a68aad936b9802f9d9f01d11caa613e1d2e7` |
-| `output/translations/luke_15.json` | `eb09d1a3915ef5e44e634799a23498fec5a9df06b4c468758d8e9dd8aca10f14` |
+| `output/translations/luke_15.json` | `14d6437d576fc6bb624491afc32b71520ba4c46d399533474bba5ef98611fc4c` |
 | `output/translations/luke_16.json` | `cc0c85da49de3b3597c5908a2a8322ea850213d8680539f96a322af4d086e663` |
 | `output/translations/luke_17.json` | `ffd3dadc947ec357e97417fb45809420ff43be73f6ebe13cfb06b8b8e0443a7e` |
 | `output/translations/luke_18.json` | `ff95059f8a8b7b966abb7df551a1f026008ecb898e4569c18b37f8ff8f9fefdf` |
 | `output/translations/luke_19.json` | `436ad54b52fc0248967ddb8c03737b445f63896b3727780fae2e3a84530ab88d` |
 | `output/translations/luke_20.json` | `c5e85be460823e2b5acd9380e54f9535197bf2fda6a523cf79cbb9f446da86ca` |
 | `output/translations/luke_21.json` | `23b0733128fb12be4faedb0dd17b8ab37dfdd75c04dca6b3a3d953e660f76a48` |
-| `output/translations/luke_22.json` | `8b078a9beda22bbf4bf3f1b84cdecb6e5c92dda1213ca6b0091ac9689379ecf0` |
-| `output/translations/luke_23.json` | `18f6f9bb2b75233b21009e56758985563070689dd972e09cc5883e2de00b0634` |
+| `output/translations/luke_22.json` | `896d029b85dc0971478fc87bf519b7baa6872e9be751b15973b36d4d9612ef73` |
+| `output/translations/luke_23.json` | `b3ef76c9b458f7993f65ee0f5cfcd77be1f54ef68f3684095d20a5fec5dc4b4a` |
 | `output/translations/luke_24.json` | `a9d3243dab523eee552b2e84a139723e8d7e417361cf1dd5e6c17d924c2b1a7a` |
 

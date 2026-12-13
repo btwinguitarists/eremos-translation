@@ -254,7 +254,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**7** เมื่อเห็นพวกฟาริสีและพวกสะดูสีหลายคนมาเพื่อรับบัพติศมาของท่าน ท่านก็กล่าวแก่พวกเขาว่า “เจ้าพวกเชื้อสายงูพิษ ใครเตือนเจ้าให้หนีจากพระพิโรธที่จะมาเทียบมาถึง?
+**7** เมื่อเห็นพวกฟาริสีและพวกสะดูสีหลายคนมาเพื่อรับบัพติศมาของท่าน ท่านก็กล่าวแก่พวกเขาว่า “เจ้าพวกเชื้อสายงูพิษ ใครเตือนเจ้าให้หนีจากพระพิโรธที่จะมาถึง?
 
 > ___
 
@@ -490,7 +490,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**22** แต่เราบอกพวกท่านว่า ผู้ใดโกรธเคืองพี่น้องของตน [โดยไม่มีเหตุ] ผู้นั้นจะต้องถูกพิพากษา และผู้ใดกล่าวกับพี่น้องของตนว่า ‘ราคา’ ผู้นั้นจะต้องถูกสภาแซนเฮดรินพิพากษา และผู้ใดกล่าวว่า ‘เจ้าคนโง่’ ผู้นั้นจะต้องถูกส่งลงสู่ไฟนรก
+**22** แต่เราบอกพวกท่านว่า ผู้ใดโกรธเคืองพี่น้องของตน [โดยไม่มีเหตุ] ผู้นั้นจะต้องถูกพิพากษา และผู้ใดกล่าวกับพี่น้องของตนว่า ‘เจ้าคนสมองกลวง’ ผู้นั้นจะต้องถูกสภาแซนเฮดรินพิพากษา และผู้ใดกล่าวว่า ‘เจ้าคนโง่’ ผู้นั้นจะต้องถูกส่งลงสู่ไฟนรก
 
 > ___
 
@@ -646,7 +646,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** และขอทรงยกหนี้ของข้าพระองค์ทั้งหลาย เหมือนที่ข้าพระองค์ทั้งหลายยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย
+**12** และขอทรงยกหนี้ของข้าพระองค์ทั้งหลาย เหมือนที่ข้าพระองค์ทั้งหลายได้ยกหนี้ให้แก่ผู้ที่เป็นหนี้ข้าพระองค์ทั้งหลาย
 
 > ___
 
@@ -698,7 +698,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**25** เหตุฉะนั้น เราบอกพวกท่านว่า อย่ากังวลถึงชีวิตของพวกท่านว่าจะเอาอะไรกินหรือดื่ม หรือถึงร่างกายของพวกท่านว่าจะเอาอะไรนุ่งห่ม ชีวิตสำคัญยิ่งกว่าอาหาร และร่างกายสำคัญยิ่งกว่าเสื้อผ้ามิใช่หรือ?
+**25** เหตุฉะนั้น เราบอกพวกท่านว่า อย่ากังวลถึงชีวิตของพวกท่านว่าจะเอาอะไรกิน[หรือดื่ม] หรือถึงร่างกายของพวกท่านว่าจะเอาอะไรนุ่งห่ม ชีวิตสำคัญยิ่งกว่าอาหาร และร่างกายสำคัญยิ่งกว่าเสื้อผ้ามิใช่หรือ?
 
 > ___
 
@@ -790,7 +790,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**13** จงเข้าไปทางประตูแคบ เพราะประตูนั้นกว้างและทางนั้นกว้างขวางซึ่งนำไปสู่ความพินาศ และมีคนเป็นอันมากที่เข้าทางนั้น
+**13** จงเข้าไปทางประตูแคบ เพราะประตูที่นำไปสู่ความพินาศนั้นกว้าง และทางที่นำไปสู่ความพินาศก็กว้างขวาง และมีคนเป็นอันมากที่เข้าทางนั้น
 
 > ___
 
@@ -4420,11 +4420,11 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/matthew_01.json` | `8fce10eb35cd7feceb5e531446701eb55f6cda97bcd3de3ff5eba581657ed8e2` |
 | `output/translations/matthew_02.json` | `cd08cda55a9c6eda9cc4c4a4fa01046e1126e5fcf0d712638d0fe9bd0ccffe49` |
-| `output/translations/matthew_03.json` | `fcce748ea7d2c5a251519aa4054e0d122289bf0d6c21e2caa546dd4fa579f478` |
+| `output/translations/matthew_03.json` | `eb3442a15d65fc225d02070f1bfc1dba4a5a95d059530b7e9aead6e441539efe` |
 | `output/translations/matthew_04.json` | `451576192fbc40180874c0365461912b89524a997ac9fcbbf1417df8545a4e48` |
-| `output/translations/matthew_05.json` | `c596f2320438ca155f19f57f0ee85724bd86192f18dd1b1fa0787b11e6ccd020` |
-| `output/translations/matthew_06.json` | `148b3048582410e60f208ecdbadc887f8ade7bb3a4a74b67ecb383295a2ef695` |
-| `output/translations/matthew_07.json` | `7874f72a88d4b07ff7986d247b869f97b1d06bab5a559afa76c37a1cfe6729ca` |
+| `output/translations/matthew_05.json` | `924d5fd9bfae4f73d173f2436cc320ea5bf84b2f0fd46d6012bc8a572ed226e3` |
+| `output/translations/matthew_06.json` | `b9be25e83c9961c10cb1aa2c721b8ba44f376d689a04f73b9fa444ac21d6db8e` |
+| `output/translations/matthew_07.json` | `d6cfb339904854105146f5f10ed36a892ce2ab99b58afda9ea28359c681d5a6c` |
 | `output/translations/matthew_08.json` | `723894704f845d99dd8c2a33f9d69645ade59719f6b039560f475218ecd6b998` |
 | `output/translations/matthew_09.json` | `3e2ad74da07f4da0538c82ec64c92a0a75aeaee98b509c1b3d8eab22c51102c8` |
 | `output/translations/matthew_10.json` | `832ea04d31216f97a2a29c73d925ea019b27a84498e2f04d4e211613c2bc2327` |
