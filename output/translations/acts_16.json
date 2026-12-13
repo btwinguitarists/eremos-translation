@@ -486,9 +486,9 @@
     "greek": "Ἐγένετο δὲ πορευομένων ἡμῶν εἰς τὴν προσευχὴν παιδίσκην τινὰ ἔχουσαν πνεῦμα πύθωνα ὑπαντῆσαι ἡμῖν, ἥτις ἐργασίαν πολλὴν παρεῖχεν τοῖς κυρίοις αὐτῆς μαντευομένη·",
     "bsb_english": "One day as we were going to the place of prayer, we were met by a slave girl with a spirit of divination, who earned a large income for her masters by fortune-telling.",
     "translation": {
-      "thai": "วันหนึ่งขณะที่เรากำลังไปยังสถานที่อธิษฐาน มีทาสสาวคนหนึ่งซึ่งมีวิญญาณ [ปิธอน — เทพงูแห่งคำพยากรณ์ของพวกกรีกโบราณ] เข้ามาพบเรา นางได้สร้างผลกำไรเป็นจำนวนมากให้แก่นายของนางด้วยการทำนายดวง",
+      "thai": "วันหนึ่งขณะที่เรากำลังไปยังสถานที่อธิษฐาน มีทาสสาวคนหนึ่งซึ่งมีวิญญาณที่ทำให้นางทำนายได้ เข้ามาพบเรา นางได้สร้างผลกำไรเป็นจำนวนมากให้แก่นายของนางด้วยการทำนายดวง",
       "thai_literal": "และเกิดขึ้นว่าขณะที่เรากำลังเดินทางไปยังสถานที่อธิษฐาน ทาสสาวคนหนึ่งที่มีวิญญาณปิธอนพบเราเข้า ซึ่งนางได้นำมาซึ่งผลกำไรมากมายให้นายของนางโดยการทำนาย",
-      "thai_summary": "“วิญญาณปิธอน” (πνεῦμα πύθωνα) อ้างถึงงูศักดิ์สิทธิ์ของอพอลโลที่เฝ้าเทวสถานเดลฟี — ในตำนานกรีก อพอลโลฆ่างูปิธอนและตั้งคำพยากรณ์เดลฟีบนซากของมัน คนที่มีวิญญาณปิธอนจึงเชื่อกันว่าเป็นผู้ที่ได้รับการดลใจจากอพอลโล สามารถพยากรณ์อนาคตได้ ในความเป็นจริงทางพระคัมภีร์ นี่คือวิญญาณชั่วร้าย-ทำนาย (ตามที่ลูกาแสดงในข้อ 18 ที่เปาโลขับวิญญาณนี้ออก “ในพระนามของพระเยซูคริสต์”) ทาสสาวเป็นเหยื่อสองชั้น — ทั้งของวิญญาณชั่วร้ายและของระบบทาสที่หาผลประโยชน์จากเธอ เปาโลจะปลดปล่อยเธอจากทั้งสองสิ่ง",
+      "thai_summary": "ภาษากรีกเรียกวิญญาณนี้ว่า “ปิธอน” ลูกาเล่าว่าทาสสาวคนนี้ทำนายและทำเงินให้นายของนาง ต่อมาเปาโลสั่งให้วิญญาณออกจากนางในพระนามของพระเยซูคริสต์ (ข้อ 18)",
       "key_decisions": [
         {
           "greek": "πορευομένων ἡμῶν εἰς τὴν προσευχὴν",
@@ -497,8 +497,8 @@
         },
         {
           "greek": "παιδίσκην τινὰ ἔχουσαν πνεῦμα πύθωνα",
-          "thai": "ทาสสาวคนหนึ่งซึ่งมีวิญญาณ [ปิธอน — เทพงูแห่งคำพยากรณ์ของพวกกรีกโบราณ]",
-          "rationale": "**HAPAX**: πύθων (the Pythian-spirit; NT-hapax-as-pagan-deity-name). Per uW figs-metonymy + translate-names: Python in Greek myth = the serpent at Delphi killed by Apollo; the spirit that inspired Delphic-oracle-prophets was called πύθων-spirit. This was a real demonic spirit, not the actual god. Thai approach: bracket-explanation '[ปิธอน — เทพงูแห่งคำพยากรณ์ของพวกกรีกโบราณ]' (Python — the snake-god of prophecy of the ancient Greeks) — supplies the cultural-religious context Thai readers won't have. 'วิญญาณ' (not 'พระวิญญาณ') because this is a demonic spirit, not divine — no honorific register per RULES §3 demons-no-honorifics. παιδίσκη → ทาสสาว (slave-girl, fem.) — locked from MAT 26:69, MRK 14:66, 14:69 etc. The Lukan slave-status detail is important for the v.19 economic-exploitation theme."
+          "thai": "ทาสสาวคนหนึ่งซึ่งมีวิญญาณที่ทำให้นางทำนายได้",
+          "rationale": "วิญญาณที่ทำให้นางทำนายได้ conveys the function of πνεῦμα πύθωνα in the account. The literal retains the Greek designation."
         },
         {
           "greek": "ἐργασίαν πολλὴν παρεῖχεν τοῖς κυρίοις αὐτῆς",
@@ -986,9 +986,9 @@
     "greek": "καὶ παραλαβὼν αὐτοὺς ἐν ἐκείνῃ τῇ ὥρᾳ τῆς νυκτὸς ἔλουσεν ἀπὸ τῶν πληγῶν, καὶ ἐβαπτίσθη αὐτὸς καὶ οἱ αὐτοῦ πάντες παραχρῆμα,",
     "bsb_english": "At that hour of the night, the jailer took them and washed their wounds. And without delay, he and all his household were baptized.",
     "translation": {
-      "thai": "ในเวลาดึกของคืนนั้นเอง ผู้คุมก็พาทั้งสองไปล้างแผลที่ถูกเฆี่ยน แล้วผู้คุมและทุกคนในครัวเรือนของเขาก็รับบัพติศมาในทันที",
-      "thai_literal": "และเมื่อพาพวกเขาไปในเวลานั้นของคืน ก็ล้างพวกเขาจากบาดแผล และตัวเขาเองและทุกคนของเขาก็ได้รับบัพติศมาในทันที",
-      "thai_summary": "การล้างแผลและการรับบัพติศมาในข้อนี้แสดงให้เห็นการเปลี่ยนแปลงสองทาง — ผู้คุมที่เคยขังเปาโลและสิลาสในห้องชั้นในของคุก บัดนี้ดูแลรักษาบาดแผลของพวกเขา และพวกเขาก็ได้ให้บัพติศมาแก่ผู้คุมและครัวเรือนของเขา การล้างแผลของผู้คุม (ทาสและฆราวาส) สำหรับนักโทษที่กลายเป็นพี่น้องในความเชื่อสะท้อนภาพ “การล้างเท้าสาวก” ของพระเยซู (ยน. 13) — การกลับคืนสภาพของผู้นำเป็นผู้รับใช้",
+      "thai": "ในเวลาดึกของคืนนั้นเอง ผู้คุมก็พาทั้งสองไปแล้วล้างแผลที่ถูกเฆี่ยนให้พวกเขา แล้วผู้คุมและทุกคนในครัวเรือนของเขาก็รับบัพติศมาในทันที",
+      "thai_literal": "และเมื่อพาพวกเขาไปในเวลานั้นของคืน ก็ล้างบาดแผลให้พวกเขา และตัวเขาเองและทุกคนของเขาก็ได้รับบัพติศมาในทันที",
+      "thai_summary": "ผู้คุมที่เคยขังเปาโลและสิลาสไว้ในคุกชั้นในเป็นคนล้างแผลให้ทั้งสอง แล้วผู้คุมและคนทั้งครัวเรือนก็รับบัพติศมาในทันที",
       "key_decisions": [
         {
           "greek": "ἐν ἐκείνῃ τῇ ὥρᾳ τῆς νυκτὸς",
@@ -998,7 +998,7 @@
         {
           "greek": "ἔλουσεν ἀπὸ τῶν πληγῶν",
           "thai": "ล้างแผลที่ถูกเฆี่ยน",
-          "rationale": "λούω + ἀπό = 'wash off, wash from' — wash the wounds. πληγή = stripe/wound (from v.23 the rod-beating). Thai 'ล้างแผลที่ถูกเฆี่ยน' (washed the wounds-from-flogging) preserves both the action and the source-of-wounds. The role-reversal (jailer-as-caretaker vs prisoner-keeper) is theologically-significant."
+          "rationale": "ล้างแผล ... ให้พวกเขา makes the jailer the one who washes the wounds from the beating."
         },
         {
           "greek": "ἐβαπτίσθη αὐτὸς καὶ οἱ αὐτοῦ πάντες παραχρῆμα",
