@@ -940,7 +940,7 @@ _This reader edition shows the Thai translation and the contextual summary (บ�
 
 **36** หรือพระวจนะของพระเจ้าออกมาจากพวกท่านหรือ? หรือพระวจนะนั้นได้มาถึงเฉพาะพวกท่านเท่านั้นหรือ?
 
-**37** ถ้าผู้ใดถือว่าตนเองเป็นผู้เผยพระวจนะหรือผู้มีจิตวิญญาณ ก็จงยอมรับเถิดว่าสิ่งที่ข้าพเจ้าเขียนถึงพวกท่านนี้มาจากองค์พระผู้เป็นเจ้า
+**37** ถ้าผู้ใดถือว่าตนเองเป็นผู้เผยพระวจนะหรือคนฝ่ายวิญญาณ ก็จงยอมรับเถิดว่าสิ่งที่ข้าพเจ้าเขียนถึงพวกท่านนี้มาจากองค์พระผู้เป็นเจ้า
 
 **38** แต่ถ้าผู้ใดไม่ยอมรับรู้ ผู้นั้นก็จะไม่ได้รับการยอมรับรู้
 
@@ -1157,7 +1157,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/1corinthians_11.json` | `60fd6d2dab2a3225d8918647df875f43ef2d6978cef079d5433829bc31f7ada0` |
 | `output/translations/1corinthians_12.json` | `3c575f1a7564ef82355d2736e760c5641822b18663acb86f7f064142a850a2eb` |
 | `output/translations/1corinthians_13.json` | `cc9ebc6d791a143e3f9b2a2e5740b7c9bb79a5a5eac58be52e3d889cc7cdd834` |
-| `output/translations/1corinthians_14.json` | `f38aa3a87ce556114f1730023381c61524ab59dccb83bbefd87e6e0cb8fb4fcb` |
+| `output/translations/1corinthians_14.json` | `a6136eff53c79c52906e94afad26c106df6e3a0090477b1a44c15879379e9fd4` |
 | `output/translations/1corinthians_15.json` | `70db8889c973b131d84d7c8b74db6f3cd90db475fca8ec80ea0bebdda51c3196` |
 | `output/translations/1corinthians_16.json` | `73009b1bc16bfeeed3fabc63bd591c44a43d7a1c9b2c6cf3f8cd979264f24924` |
 
