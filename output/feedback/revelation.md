@@ -710,7 +710,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**20** ส่วนคนที่เหลือ ที่ไม่ได้ถูกฆ่าจากภัยพิบัติเหล่านี้ ก็ไม่ได้กลับใจจากการกระทำแห่งมือของตน เพื่อพวกเขาจะหยุดบูชาผีมารและรูปเคารพทองคำ เงิน ทองสัมฤทธิ์ หิน และไม้ ซึ่งไม่สามารถเห็นได้ ไม่สามารถได้ยิน ไม่สามารถเดินได้
+**20** ส่วนคนที่เหลือ ที่ไม่ได้ถูกฆ่าจากภัยพิบัติเหล่านี้ ก็ไม่ได้กลับใจจากการกระทำแห่งมือของตน พวกเขายังคงบูชาผีมารและรูปเคารพทองคำ เงิน ทองสัมฤทธิ์ หิน และไม้ ซึ่งไม่สามารถเห็นได้ ไม่สามารถได้ยิน ไม่สามารถเดินได้
 
 > ___
 
@@ -798,15 +798,15 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**8** และศพของพวกเขาจะนอนอยู่บนถนนของเมืองใหญ่ ซึ่งเรียกในเชิงเปรียบเทียบว่าโสโดมและอียิปต์ ที่ที่องค์พระผู้เป็นเจ้าของพวกเขาก็ถูกตรึงด้วย
+**8** และศพของพวกเขาจะนอนอยู่บนถนนของเมืองใหญ่ ซึ่งเรียกในเชิงเปรียบเทียบว่าโสโดมและอียิปต์ ที่ที่องค์พระผู้เป็นเจ้าของพวกเขาก็ถูกตรึงบนไม้กางเขนด้วย
 
 > ___
 
-**9** และจากชนชาติ ทุกเผ่า ทุกภาษา และทุกประชาชาติ จะมองดูศพของพวกเขาเป็นเวลาสามวันครึ่ง และจะไม่ยอมให้ศพของพวกเขาถูกฝังในหลุมศพ
+**9** และผู้คนจากชนชาติ เผ่า ภาษา และประชาชาติต่าง ๆ จะมองดูศพของพวกเขาเป็นเวลาสามวันครึ่ง และจะไม่ยอมให้ศพของพวกเขาถูกฝังในหลุมศพ
 
 > ___
 
-**10** และผู้ที่อาศัยอยู่บนแผ่นดินโลกจะดีใจและสนุกสนานต่อพวกเขา และจะส่งของขวัญให้กันและกัน เพราะผู้เผยพระวจนะสองคนนี้ได้ทรมานบรรดาผู้ที่อาศัยอยู่บนแผ่นดินโลก
+**10** และผู้ที่อาศัยอยู่บนแผ่นดินโลกจะดีใจและเฉลิมฉลองที่พวกเขาตาย และจะส่งของขวัญให้กันและกัน เพราะผู้เผยพระวจนะสองคนนี้ได้ทรมานบรรดาผู้ที่อาศัยอยู่บนแผ่นดินโลก
 
 > ___
 
@@ -858,7 +858,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**3** และมีหมายสำคัญอีกประการหนึ่งปรากฏในสวรรค์ คือ ดูเถิด มังกรใหญ่สีแดงเพลิง มีหัวเจ็ดและเขาสิบ และบนหัวของมันมีมงกุฎเจ็ดอัน
+**3** และมีหมายสำคัญอีกประการหนึ่งปรากฏในสวรรค์ คือ ดูเถิด มังกรใหญ่สีแดงเพลิง มีหัวเจ็ดและเขาสิบ และบนหัวของมันมีมงกุฎกษัตริย์เจ็ดอัน
 
 > ___
 
@@ -890,7 +890,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**11** และพวกเขาได้ชนะมันด้วยพระโลหิตของพระเมษโปดก และด้วยคำพยานของพวกเขา และพวกเขาไม่ได้รักชีวิตของตนแม้จนถึงความตาย
+**11** และพวกเขาได้ชนะมันด้วยพระโลหิตของพระเมษโปดก และด้วยคำพยานของพวกเขา และพวกเขาไม่ได้รักชีวิตของตนจนไม่ยอมตาย
 
 > ___
 
@@ -922,7 +922,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 ## บทที่ 13
 
-**1** และข้าพเจ้าได้เห็นสัตว์ร้ายตัวหนึ่งขึ้นมาจากทะเล มีเขาสิบเขาและหัวเจ็ดหัว และบนเขาของมันมีมงกุฎสิบอัน และบนหัวของมันมีชื่อที่เป็นการดูหมิ่นพระเจ้า
+**1** และข้าพเจ้าได้เห็นสัตว์ร้ายตัวหนึ่งขึ้นมาจากทะเล มีเขาสิบเขาและหัวเจ็ดหัว และบนเขาของมันมีมงกุฎกษัตริย์สิบอัน และบนหัวของมันมีชื่อที่เป็นการดูหมิ่นพระเจ้า
 
 > ___
 
@@ -1426,7 +1426,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** พระเนตรของพระองค์เหมือนเปลวเพลิง และบนพระเศียรของพระองค์มีมงกุฎหลายอัน พระองค์ทรงมีพระนามที่จารึกไว้ ซึ่งไม่มีผู้ใดรู้นอกจากพระองค์
+**12** พระเนตรของพระองค์เหมือนเปลวเพลิง และบนพระเศียรของพระองค์มีมงกุฎกษัตริย์หลายอัน พระองค์ทรงมีพระนามที่จารึกไว้ ซึ่งไม่มีผู้ใดรู้นอกจากพระองค์
 
 > ___
 
@@ -1746,17 +1746,17 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/revelation_06.json` | `0d9f20c450020eb0100d202effbf4a3c6963e4766cbc844c406d8c9174356b1b` |
 | `output/translations/revelation_07.json` | `4c77ef05b67a7c067d6bdfa5adcbbeab3cd125007a2f5f79ffabc1ead460e7b8` |
 | `output/translations/revelation_08.json` | `672577c74e4554ce2583c750cf8e99687ff9f6aab802afd6337bcb14aac604f5` |
-| `output/translations/revelation_09.json` | `5c284fd2ff24776fdae98e70b8d873fb3d0afba4c749330a204995acb7e1c5cd` |
+| `output/translations/revelation_09.json` | `1237fb628a7da41807daa4e5c7e2e2f1159d0ceb1101b2bcdb6f9cab4845fa71` |
 | `output/translations/revelation_10.json` | `628eb3f0341b94af10259a14a4921c4ff99a04d52c8b739adb5552b99b86966a` |
-| `output/translations/revelation_11.json` | `5a462509073406b9ebf025734d4ec0875a55899be68bb25eb46bc924b68b7671` |
-| `output/translations/revelation_12.json` | `c5d3c62e73e90a16009098919d94a25143104d124f2071e55e42ae68edc16f0d` |
-| `output/translations/revelation_13.json` | `3cb53a983927769b73c7a27dc0f76c20386f61ae27875695c6a5445ccb5637d9` |
+| `output/translations/revelation_11.json` | `32aece714c3014fecb5ec5f4ba31ea82b5b97253f0ab4c999330b63abb8dbe23` |
+| `output/translations/revelation_12.json` | `ca047b07e78e58fd307109d91ab50f7f6493b3dadaac52a30cb0b492f7f46fc8` |
+| `output/translations/revelation_13.json` | `cf96b3c1a329498f125d7215312e52cee9ab567f68ddf926ad875a93036a06c9` |
 | `output/translations/revelation_14.json` | `d27c1eb39ae67adc146e6a7b0964bf65436a460cf0d08593f0fb941d6e65eaf8` |
 | `output/translations/revelation_15.json` | `83514d00b08a603488c583efe567f68fb67f9a4cf149ff9a380e058f09c8a743` |
 | `output/translations/revelation_16.json` | `c44994aa2d95ebab5ef3922e0601590cfc8d23d6aeb1fdeaa019a506f3803431` |
 | `output/translations/revelation_17.json` | `0e0859bf2b7e7567d52bea41406695ed92f688ce1fb4b891d54f401c5e15c464` |
 | `output/translations/revelation_18.json` | `e30dac1da7ab620c09d1012a13f55e888b5b0fabe87caad2a1f5e80a439e5f63` |
-| `output/translations/revelation_19.json` | `b386ea76a5bda7224c8d53c4615d5bb3b474442789740383eefc9c77911eac0f` |
+| `output/translations/revelation_19.json` | `267fe840b5507f516a9fe2c34fef2eadb0120e90a179df1ce9ff6f7e9e35fea2` |
 | `output/translations/revelation_20.json` | `a835b00f16fc045b8e7164e0f7b08c725b0637ea6220c87c74b2e11f1099021e` |
 | `output/translations/revelation_21.json` | `2ffefd8987b8f8667f5bf2c3069591dfb11323a61fa81259f3e91e07f1078faa` |
 | `output/translations/revelation_22.json` | `ca8caa1c66429f479057cf5171f49389eafe8ddf9a315798bda89b6de77c39e1` |
