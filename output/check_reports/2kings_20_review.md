@@ -8,6 +8,8 @@
 | Honorifics binding (Rachasap) | ✅ clean | [honorifics_binding_2kings_20.md](honorifics_binding_2kings_20.md) |
 | Back-translation | ✅ clean | [back_translation_2kings_20.md](back_translation_2kings_20.md) |
 | Thai-summary coverage (info) | ✅ clean | [summary_coverage_2kings_20.md](summary_coverage_2kings_20.md) |
+| Claim consistency (hallucination, advisory) | ✅ clean | [claim_consistency_2kings_20.md](claim_consistency_2kings_20.md) |
+| unfoldingWord wording (license gate) | ✅ clean | [uw_wording_2kings_20.md](uw_wording_2kings_20.md) |
 
 ## Ship criterion
 

@@ -3425,7 +3425,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**30** นี่จะเป็นหมายสำคัญแก่เจ้า เฮเซคียาห์เอ๋ย คือปีนี้เจ้าจะกินพืชที่งอกขึ้นเอง ปีที่สองก็กินพืชที่งอกจากนั้น แต่ปีที่สามเจ้าจงหว่านและเกี่ยว ปลูกสวนองุ่นและกินผลของมัน
+**30** นี่จะเป็นหมายสำคัญแก่เจ้า เฮเซคียาห์เอ๋ย คือปีนี้เจ้าจะกินพืชที่งอกขึ้นเอง ปีที่สองก็กินพืชที่งอกจากนั้น แต่ปีที่สามพวกเจ้าจงหว่านและเกี่ยว ปลูกสวนองุ่นและกินผลของมัน
 
 > ___
 
@@ -3603,7 +3603,7 @@ _**องค์พระผู้เป็นเจ้า** ในบทนี�
 
 > ___
 
-**8** เฮเซคียาห์ตรัสกับอิสยาห์ว่า “พระวจนะขององค์พระผู้เป็นเจ้าที่ท่านกล่าวนั้นดีอยู่” เพราะทรงดำริว่า “เพราะอย่างน้อยในชั่วชีวิตของเราก็จะมีสันติสุขและความมั่นคง”
+**8** เฮเซคียาห์ตรัสกับอิสยาห์ว่า “พระวจนะขององค์พระผู้เป็นเจ้าที่ท่านกล่าวนั้นดีอยู่” แล้วตรัสว่า “เพราะในชั่วชีวิตของเราก็จะมีสันติสุขและความมั่นคง”
 
 > ___
 
@@ -6154,9 +6154,9 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/isaiah_34.json` | `b7573a651fd5d416b97740d3ee3c88f7a750cbd133bd744960da35ae895f999f` |
 | `output/translations/isaiah_35.json` | `baed938cfca3dad092c1c09ee3688ffcd26a4ba98da3ae57635644071d50e574` |
 | `output/translations/isaiah_36.json` | `bbb166e8e680bfc93f837ca24cd567fe13f14e29d51f8c78a814b8042ecd0143` |
-| `output/translations/isaiah_37.json` | `8c4d35d5bf3629f07f5a23f38b105112aeb2d24cdc5a29834e9f3719c72bfb99` |
+| `output/translations/isaiah_37.json` | `5040e9bfdd2b200100980348d979893daef47efd3f076d822deff24e4e5c73b2` |
 | `output/translations/isaiah_38.json` | `4593b85010a96934867c4d1bf52c0241d09e85d3bc711e410559ed343b5f321c` |
-| `output/translations/isaiah_39.json` | `61f0b943c6aca0e48120b2fb4f75b920c2b253e1c969bb238d8eec56eeb76b84` |
+| `output/translations/isaiah_39.json` | `95b517704cbc7c2a8a1627a4c02692913222a3fdf1ae898df03c932862af91cd` |
 | `output/translations/isaiah_40.json` | `5dcacbe490ac0e7047804300a48cffa0c4c057870a0ca91584827dfc4d33d098` |
 | `output/translations/isaiah_41.json` | `d3367a7633f39b50650b1fd177ad59c3d0c81ff0b21f03f9efbc4b9fac4c8a95` |
 | `output/translations/isaiah_42.json` | `2127a9ca6abc7f5e5d6bd2807d3a4a11c178441613d34aff722a4bebfc165e2e` |
