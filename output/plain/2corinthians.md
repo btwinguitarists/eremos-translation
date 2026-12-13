@@ -344,7 +344,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **22** และเราได้ส่งพี่น้องของเราคนหนึ่งไปกับพวกเขาด้วย ผู้ซึ่งเราได้พิสูจน์แล้วในหลายเรื่องหลายครั้งว่าเป็นผู้กระตือรือร้น และบัดนี้กระตือรือร้นยิ่งกว่ามาก เพราะเขามีความมั่นใจอย่างยิ่งในพวกท่าน
 
-**23** หากกล่าวถึงทิตัส เขาเป็นเพื่อนร่วมและผู้ร่วมงานของข้าพเจ้าในหมู่พวกท่าน หากกล่าวถึงพี่น้องของเรา พวกเขาเป็นทูตของบรรดาคริสตจักร และเป็นพระเกียรติของพระคริสต์
+**23** หากกล่าวถึงทิตัส เขาเป็นเพื่อนร่วมพันธกิจของข้าพเจ้าและเป็นผู้ร่วมงานในหมู่พวกท่าน หากกล่าวถึงพี่น้องของเรา พวกเขาเป็นทูตของบรรดาคริสตจักร และเป็นพระเกียรติของพระคริสต์
 
 **24** ดังนั้น ขอให้พวกท่านสำแดงหลักฐานแห่งความรักของพวกท่าน และเหตุที่เราภาคภูมิใจในพวกท่านต่อพวกเขา ต่อหน้าบรรดาคริสตจักร
 
@@ -585,7 +585,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/2corinthians_05.json` | `28bf421fb60fb58e9060d6a6123e6db662efdd0c40105e6dd8388c7de7c96c0c` |
 | `output/translations/2corinthians_06.json` | `f0bbdc5ce869c20c19f2a91248bbe8cbfd550feb66759f8f127b0940de79dd94` |
 | `output/translations/2corinthians_07.json` | `420c9aec4f0f85c2be7fc8de0d6170a30de65983ccac8b24280fad3fd4e4177c` |
-| `output/translations/2corinthians_08.json` | `43668491097666d0464d3203a9e6c74e0c94db36b8879267e815ac471b80a003` |
+| `output/translations/2corinthians_08.json` | `89c81abbb6a38ea66664a779dcfe70913a6e996d8ae362c2012f641ce8ec0da5` |
 | `output/translations/2corinthians_09.json` | `53526dafbd25a89a8cbd942eb517fe7a9083f2e5e00cbd833bee46d1d53e4604` |
 | `output/translations/2corinthians_10.json` | `a740ab3370e97b16c85d9c41402dc80e21279fa77d0d425c2ae4118be8121ae1` |
 | `output/translations/2corinthians_11.json` | `e9eff05f99088d5ec6d5798fbaf6219cd7b6b3047392f6629664adaccd8ee805` |
