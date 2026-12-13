@@ -1950,7 +1950,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**2** พระองค์ตรัสกับพวกเขาว่า “การเก็บเกี่ยวนั้นมีมาก แต่คนงานมีน้อย เพราะฉะนั้นจงทูลขอต่อองค์พระผู้เป็นเจ้าแห่งการเก็บเกี่ยว ให้ทรงส่งคนงานออกไปเก็บเกี่ยวของพระองค์เถิด
+**2** พระองค์ตรัสกับพวกเขาว่า “ผลผลิตที่รอการเก็บเกี่ยวมีมาก แต่คนงานมีน้อย เพราะฉะนั้นจงทูลขอต่อองค์พระผู้เป็นเจ้าแห่งการเก็บเกี่ยว ให้ทรงส่งคนงานออกไปเก็บเกี่ยวผลผลิตของพระองค์เถิด
 
 > ___
 
@@ -4735,7 +4735,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_07.json` | `f0f5d309d863198dea0d3645c05eb919d8c550d94e567b9793d6328b2b0259b6` |
 | `output/translations/luke_08.json` | `2234e5e5f518a41fcdf7baf391eb02df8a94154e9c91df5d4e9539616bc1231a` |
 | `output/translations/luke_09.json` | `1756f15b89fc3aa768e578fd07d37f9e6346c41f4f9b5386395f9dff4042fbf2` |
-| `output/translations/luke_10.json` | `9b2e8da7ea86f1fe4f14398382c761e60102a607eabc0cfecec566683a21081a` |
+| `output/translations/luke_10.json` | `535be3f35d3e09a335de9d61e98433fff8469a293637ecd5890d431db061987e` |
 | `output/translations/luke_11.json` | `a5aabe6b984e2b16e3a12a1e6a2a044f4671587cde50ac9e3fb17a0d41652130` |
 | `output/translations/luke_12.json` | `394a1fee5b3db9001f046a94d8465c42937d5c456886f500a8c4c4816ef0a3c4` |
 | `output/translations/luke_13.json` | `01ce27008c40b82ac9176d1dc0cb593407fc8403f3ea0b0763c8dcd8b1740c6f` |
