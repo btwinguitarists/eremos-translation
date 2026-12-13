@@ -31,7 +31,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: O Daughter of Jerusalem, what can I say for you? To what shall I compare you? O Virgin Daughter of Zion, to what shall I liken you to comfort you? For your ruin is vast as the sea — who can heal you?
   - BSB:  What can I say for you? To what can I compare you, O Daughter of Jerusalem? To what can I liken you, that I may console you, O Virgin Daughter of Zion? For your wound is as deep as the sea. Who can ever heal you?
 - **Lamentations 2:17** (sim=0.20)
-  - Thai: องค์พระผู้เป็นเจ้าทรงกระทำตามที่ทรงดำริไว้ ทรงให้พระดำรัสที่ทรงบัญชาไว้แต่วันเก่าก่อนสำเร็จ ทรงคว่ำทำลายโดยปราศจากความเมตตา ทรงให้ศัตรูยินดีเหนือเธอ และทรงเชิดชูเขาแห่งปรปักษ์ของเธอ
+  - Thai: องค์พระผู้เป็นเจ้าทรงกระทำตามที่ทรงดำริไว้ ทรงให้พระดำรัสที่ทรงบัญชาไว้แต่วันเก่าก่อนสำเร็จ ทรงคว่ำทำลายโดยปราศจากความเมตตา ทรงให้ศัตรูยินดีเหนือเธอ และทรงชูเขาสัตว์ของปรปักษ์ของเธอ
   - Back: The LORD has done what He purposed; He has fulfilled the word He commanded from days of old. He has overthrown without mercy; He has let the enemy rejoice over you and exalted the horn of your adversaries.
   - BSB:  The LORD has done what He planned; He has accomplished His decree, which He ordained in days of old; He has overthrown you without pity. He has let the enemy gloat over you and exalted the horn of your foes.
 
