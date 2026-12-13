@@ -51,8 +51,8 @@
     "greek": "τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα·πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ,Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάννης ὁ ἀδελφὸς αὐτοῦ,",
     "bsb_english": "These are the names of the twelve apostles: first Simon, called Peter, and his brother Andrew; James son of Zebedee, and his brother John;",
     "translation": {
-      "thai": "ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์น้องชายของเขา ยากอบบุตรเศเบดีและยอห์นน้องชายของเขา",
-      "thai_literal": "ของ แต่ สิบสอง อัครทูต ชื่อทั้งหลาย เป็น เหล่านี้ คนแรก ซีโมน ผู้ที่ถูกเรียกว่า เปโตร และ อันดรูว์ น้องชาย ของเขา ยากอบ บุตรของเศเบดี และ ยอห์น น้องชาย ของเขา",
+      "thai": "ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์ซึ่งเป็นพี่น้องกับซีโมน ยากอบบุตรเศเบดีและยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+      "thai_literal": "ของ แต่ สิบสอง อัครทูต ชื่อทั้งหลาย เป็น เหล่านี้ คนแรก ซีโมน ผู้ที่ถูกเรียกว่า เปโตร และ อันดรูว์ พี่น้องชาย ของเขา ยากอบ บุตรของเศเบดี และ ยอห์น พี่น้องชาย ของเขา",
       "thai_summary": "นี่เป็นครั้งแรกที่มัทธิวใช้คำว่า “อัครทูต” (ἀπόστολοι — ผู้ถูกส่งไป) ก่อนหน้านี้คนทั้งสิบสองเรียกว่า “สาวก” สี่คนแรกนี้เป็นชาวประมงคู่พี่น้องที่พระเยซูทรงเรียกก่อนที่ทะเลกาลิลี (มธ 4:18-22) ลำดับของรายชื่ออัครทูตในมัทธิว มาระโก และลูกาแตกต่างกันเล็กน้อย แต่ทั้งสามข่าวประเสริฐเริ่มด้วยเปโตรเสมอ",
       "key_decisions": [
         {
@@ -67,8 +67,8 @@
         },
         {
           "greek": "Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ",
-          "thai": "อันดรูว์น้องชายของเขา",
-          "rationale": "Ἀνδρέας → อันดรูว์ (Thai Christian standard). ὁ ἀδελφὸς αὐτοῦ → น้องชายของเขา. Per uW translate-kinship: Greek/Matthew doesn't specify older/younger; Simon's first-listing could imply elder. Thai 'น้องชาย' (younger brother) is the standard Christian rendering here, matching Matt 4:18 where Simon is named first. Thai distinguishes น้อง (younger) vs พี่ (older); in kinship ambiguity Thai Bible convention defaults to น้อง for the second-named brother."
+          "thai": "อันดรูว์ซึ่งเป็นพี่น้องกับซีโมน",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         },
         {
           "greek": "Ἰάκωβος ὁ τοῦ Ζεβεδαίου",
@@ -77,8 +77,8 @@
         },
         {
           "greek": "Ἰωάννης ὁ ἀδελφὸς αὐτοῦ",
-          "thai": "ยอห์นน้องชายของเขา",
-          "rationale": "Ἰωάννης → ยอห์น (Thai Christian standard, glossary-established Matt 3:1 where = John the Baptist; here = John son of Zebedee, the apostle and gospel-writer). 'น้องชาย' per kinship-convention same as Andrew. This is the only occurrence of John the apostle in Matthew — he is never named again except as paired with James."
+          "thai": "ยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         }
       ],
       "notes": "First Matthean use of ἀπόστολος (occurs only here in Matthew). Synoptic-parallel: Mark 3:16-17 and Luke 6:14 preserve the four fishermen at the head of the list but order them differently — Mark has Peter, James, John, Andrew (putting the inner-three first); Matthew has Peter, Andrew, James, John (preserving the two pairs by blood-kinship). Matthew's arrangement emphasizes the family-pairs; Mark's emphasizes the Jesus-inner-circle of Peter+James+John. See uW book-intro §'The 12 disciples' — these are three different orderings preserved by three evangelists from a common tradition, and harmonization should NOT collapse them."

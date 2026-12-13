@@ -86,9 +86,9 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **39** พระองค์ตรัสกับพวกเขาว่า “มาเถิด แล้วพวกท่านจะได้เห็น” พวกเขาจึงไปและเห็นที่ที่พระองค์ประทับอยู่ และพักอยู่กับพระองค์ในวันนั้น ซึ่งเป็นเวลาประมาณบ่ายสี่โมง
 
-**40** อันดรูว์น้องชายของซีโมนเปโตร เป็นคนหนึ่งในสองคนที่ได้ฟังยอห์นและตามพระเยซูไป
+**40** อันดรูว์ซึ่งเป็นพี่น้องกับซีโมนเปโตร เป็นคนหนึ่งในสองคนที่ได้ฟังยอห์นและตามพระเยซูไป
 
-**41** อันดรูว์พบซีโมนพี่ชายของตนก่อนเป็นอันดับแรก และกล่าวกับเขาว่า “เราได้พบพระเมสสิยาห์แล้ว” (ซึ่งแปลว่า ‘พระคริสต์’)
+**41** อันดรูว์พบซีโมนซึ่งเป็นพี่น้องกับตนก่อนเป็นอันดับแรก และกล่าวกับเขาว่า “เราได้พบพระเมสสิยาห์แล้ว” (ซึ่งแปลว่า ‘พระคริสต์’)
 
 **42** อันดรูว์พาซีโมนมาเฝ้าพระเยซู พระเยซูทอดพระเนตรเขาแล้วตรัสว่า “ท่านคือซีโมนบุตรของยอห์น ท่านจะได้ชื่อว่าเคฟาส” (ซึ่งแปลว่า ‘เปโตร’)
 
@@ -466,7 +466,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **7** ฟีลิปทูลตอบพระองค์ว่า “ขนมปังสองร้อยเดนาริอันก็ยังไม่พอให้ทุกคนได้กินแม้เพียงคนละนิด”
 
-**8** อันดรูว์ น้องชายของซีโมน เปโตร ซึ่งเป็นสาวกคนหนึ่งของพระองค์ ทูลพระองค์ว่า
+**8** อันดรูว์ ผู้เป็นพี่น้องกับซีโมนเปโตรและเป็นสาวกคนหนึ่งของพระองค์ ทูลพระองค์ว่า
 
 **9** “ที่นี่มีเด็กชายคนหนึ่งมีขนมปังข้าวบาร์เลย์ห้าก้อนและปลาเล็กสองตัว แต่จะพอเลี้ยงคนมากมายขนาดนี้ได้อย่างไร?”
 
@@ -1852,14 +1852,14 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/john_01.json` | `fff7d2d138dc43db42d24bd1068acc7656ae709f6421af0bc405e654d1656876` |
+| `output/translations/john_01.json` | `bea357926a88eacacc73db4f43eb2d94bbb874c073e589fea662608e3263d42e` |
 | `output/translations/john_02.json` | `8982e4ce40574fac04acf20d04c59372136fe4a3664468ff819ea72413e0ae91` |
 | `output/translations/john_03.json` | `0c21c8a112635a21a69359fb033adf64a27da7bd014cb0fca80ad1b497dc9e8d` |
 | `output/translations/john_04.json` | `d93549d3bc65e97eb2312a31e7884d01a54cd08b6188b58acb14c9f56bd8da2d` |
 | `output/translations/john_05.json` | `fd32864e7844c90e7ce3ad4ae7fa6a5a6c2cc880c1d0f31f5d467c56cb124468` |
-| `output/translations/john_06.json` | `80c655036905c20f77f64c79842ac403427ba67c45a726f4966f7adb3f6c3c0e` |
+| `output/translations/john_06.json` | `906f5886e1e02beb185c4126505a545ef2433c838be02ac891c492a1fca1b867` |
 | `output/translations/john_07.json` | `c17d2d8ccaf0dc3a56bd83b2eecc00ac60c78b892fb65168cb91766612e1b699` |
-| `output/translations/john_08.json` | `f050d66ecb9a32e1fc772e4abd4a89b61a281f319b2fda66eeb77a388eb0c57c` |
+| `output/translations/john_08.json` | `d1919777e42a28c002889e2530657123d4e91505d9bdd40906fec1cf9c52e7c4` |
 | `output/translations/john_09.json` | `e1b930161979919531cfe3c84d3f3bf295704a41242b3b7c00bbd153ffb695a2` |
 | `output/translations/john_10.json` | `9c2ff90c35fe3362a27e7ec07382366d72324f4eae39673650d5f7e2bcd1163c` |
 | `output/translations/john_11.json` | `e476b313e425c845f14b378821d3d01429351853cc2bdf23faaea0819796a466` |
@@ -1868,7 +1868,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/john_14.json` | `89ff25e7c1411959ff9527ca2a566a0cea3ff713dffcf8b198c91f7fcdf52f71` |
 | `output/translations/john_15.json` | `ecb7739e6726fc45c10e27881d556f7e013a695124dc91c5f12de1e8a780244d` |
 | `output/translations/john_16.json` | `935461a9ca96d8b1600cfe2821d7d705c8300ec7e964b68f8796bd0cd7771b26` |
-| `output/translations/john_17.json` | `59cddea3f3f9129580e37c69fb24cc5bc6abe3fd6d23f39f889ecdc448b4494b` |
+| `output/translations/john_17.json` | `d0f25b5bc0c3cdb81ba93968fa4ce6945bf409a1dd8dd3b95212ef93a384694a` |
 | `output/translations/john_18.json` | `c2ac0cd379ddf9ac708e33a285aadd61b13fc9bf00de471fe6ccfda6aede71c6` |
 | `output/translations/john_19.json` | `a14761a864c38720c4a84696b37440490bdc5e64ade11951baa45390082685cf` |
 | `output/translations/john_20.json` | `7dabeed7d4f984f5bc9ac7de5c938720e37a48a0c9372d0fd5c701e31164dd7c` |

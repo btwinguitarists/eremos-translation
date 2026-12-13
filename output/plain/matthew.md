@@ -184,13 +184,13 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **17** ตั้งแต่นั้นมา พระเยซูทรงเริ่มประกาศและตรัสว่า “จงกลับใจใหม่เถิด เพราะอาณาจักรสวรรค์มาใกล้แล้ว”
 
-**18** ขณะที่ทรงดำเนินเลียบทะเลกาลิลี พระองค์ทอดพระเนตรเห็นพี่น้องสองคน คือซีโมนที่เรียกกันว่าเปโตร และอันดรูว์น้องชายของเขา กำลังทอดแหอยู่ในทะเล เพราะเขาทั้งสองเป็นชาวประมง
+**18** ขณะที่ทรงดำเนินเลียบทะเลกาลิลี พระองค์ทอดพระเนตรเห็นพี่น้องสองคน คือซีโมนที่เรียกกันว่าเปโตร และอันดรูว์ กำลังทอดแหอยู่ในทะเล เพราะเขาทั้งสองเป็นชาวประมง
 
 **19** พระองค์ตรัสแก่เขาทั้งสองว่า “จงตามเรามา และเราจะทำให้พวกท่านเป็นผู้จับคน”
 
 **20** เขาทั้งสองก็ละทิ้งแหของตนในทันใดนั้น และตามพระองค์ไป
 
-**21** เมื่อเสด็จต่อไปจากที่นั่น พระองค์ทอดพระเนตรเห็นพี่น้องอีกสองคน คือยากอบบุตรเศเบดี และยอห์นน้องชายของเขา อยู่ในเรือกับเศเบดีบิดาของตน กำลังซ่อมแห และทรงเรียกเขาทั้งสอง
+**21** เมื่อเสด็จต่อไปจากที่นั่น พระองค์ทอดพระเนตรเห็นพี่น้องอีกสองคน คือยากอบบุตรเศเบดี และยอห์น อยู่ในเรือกับเศเบดีบิดาของตน กำลังซ่อมแห และทรงเรียกเขาทั้งสอง
 
 **22** เขาทั้งสองก็ละทิ้งเรือและบิดาของตนในทันใดนั้น และตามพระองค์ไป
 
@@ -592,7 +592,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **1** พระองค์ทรงเรียกสาวกสิบสองคนของพระองค์มาหา แล้วประทานสิทธิอำนาจให้พวกเขาเหนือวิญญาณโสโครก เพื่อขับผีเหล่านั้นออก และเพื่อรักษาโรคและความเจ็บป่วยทุกชนิด
 
-**2** ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์น้องชายของเขา ยากอบบุตรเศเบดีและยอห์นน้องชายของเขา
+**2** ชื่อของอัครทูตทั้งสิบสองคนมีดังนี้ คนแรกคือซีโมนที่เรียกว่าเปโตร และอันดรูว์ซึ่งเป็นพี่น้องกับซีโมน ยากอบบุตรเศเบดีและยอห์นซึ่งเป็นพี่น้องกับยากอบ
 
 **3** ฟีลิปและบารโธโลมิว โธมัสและมัทธิวคนเก็บภาษี ยากอบบุตรอัลเฟอัสและธัดเดอัส
 
@@ -1184,7 +1184,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 ## บทที่ 17
 
-**1** หกวันต่อมา พระเยซูทรงพาเปโตร ยากอบ และยอห์นน้องชายของยากอบ ขึ้นไปบนภูเขาสูงตามลำพัง
+**1** หกวันต่อมา พระเยซูทรงพาเปโตร ยากอบ และยอห์นซึ่งเป็นพี่น้องกับยากอบ ขึ้นไปบนภูเขาสูงตามลำพัง
 
 **2** แล้วพระกายของพระองค์ก็ทรงเปลี่ยนไปต่อหน้าพวกเขา พระพักตร์ของพระองค์ทอแสงประดุจดวงอาทิตย์ ฉลองพระองค์ก็ขาวประดุจแสงสว่าง
 
@@ -2263,20 +2263,20 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/matthew_01.json` | `8fce10eb35cd7feceb5e531446701eb55f6cda97bcd3de3ff5eba581657ed8e2` |
 | `output/translations/matthew_02.json` | `cd08cda55a9c6eda9cc4c4a4fa01046e1126e5fcf0d712638d0fe9bd0ccffe49` |
 | `output/translations/matthew_03.json` | `eb3442a15d65fc225d02070f1bfc1dba4a5a95d059530b7e9aead6e441539efe` |
-| `output/translations/matthew_04.json` | `451576192fbc40180874c0365461912b89524a997ac9fcbbf1417df8545a4e48` |
+| `output/translations/matthew_04.json` | `dbe7be7b8f2419c9e557c36d0db3e0b797905fb5a00d12b2654b2877f1ddcae8` |
 | `output/translations/matthew_05.json` | `924d5fd9bfae4f73d173f2436cc320ea5bf84b2f0fd46d6012bc8a572ed226e3` |
 | `output/translations/matthew_06.json` | `b9be25e83c9961c10cb1aa2c721b8ba44f376d689a04f73b9fa444ac21d6db8e` |
 | `output/translations/matthew_07.json` | `d6cfb339904854105146f5f10ed36a892ce2ab99b58afda9ea28359c681d5a6c` |
 | `output/translations/matthew_08.json` | `2e960561185109225d8e6795cf3a9c4fc47b25d5267f50b691d86021f5fb2dc0` |
 | `output/translations/matthew_09.json` | `75a92406c6e13d1b502ee832ab45a7f202ef05a2152ef589b97fee330ddf4b74` |
-| `output/translations/matthew_10.json` | `632fe7319bfc1d18893f015f62cabcc047c43bb80050b6e58727f125fe7ae1f8` |
+| `output/translations/matthew_10.json` | `3a5adf332a9ba584eb9fef8c0abbb39196e7f2d34b2088bb21e4356c869c87a6` |
 | `output/translations/matthew_11.json` | `b8f2695e5592a05f23560511b617e8141a8e7e6635933182df29e5b8e21385b4` |
 | `output/translations/matthew_12.json` | `f8897523d81339d091affae6d85fc3df98b8b4b552f3c4aae609b19c8d8aa0cf` |
 | `output/translations/matthew_13.json` | `4f5fe873cd372e0a35816bba3985ae5ae53b7121efc3cadfa986538fe1c53f89` |
 | `output/translations/matthew_14.json` | `6c4a318072fb4a46d44f781f7646b0f58d152de0444fe0f0f725369ca23d215a` |
 | `output/translations/matthew_15.json` | `8fcdf8476a4cbabcee6d7a1317cfb6348d4b10a52fe93ca1dc4c2cef6d4dcf09` |
 | `output/translations/matthew_16.json` | `da94681f3aca32882234f34cc1f6d4d99078c7340315e3ee715d9cfed9790218` |
-| `output/translations/matthew_17.json` | `aef1ab96b7a4652f52332fa27c66171de02fea4224180145382b0ac0ab7dce4a` |
+| `output/translations/matthew_17.json` | `9f9594a59c140a25daf45cd0ebf1f8f423f5232e73e84faed3d7317775a9e8ff` |
 | `output/translations/matthew_18.json` | `64c5a57dfe5c91ed2024f1393b642d4c181ee82918be84beead6dd9b2a40c501` |
 | `output/translations/matthew_19.json` | `5944e6bfb70717181edf4a33c52480e46e3eac39f8dc750fd618f400e4fca8bb` |
 | `output/translations/matthew_20.json` | `0dde68b2451b9619dd546406519f247c0135648a5ad04cba97f2f506c4472663` |

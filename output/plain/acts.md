@@ -880,7 +880,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **1** ครั้งนั้น กษัตริย์เฮโรดทรงเริ่มจับกุมสมาชิกบางคนของคริสตจักรเพื่อข่มเหงพวกเขา
 
-**2** เฮโรดสั่งประหารยากอบพี่ชายของยอห์นด้วยดาบ
+**2** เฮโรดสั่งประหารยากอบผู้เป็นพี่น้องกับยอห์นด้วยดาบ
 
 **3** เมื่อเห็นว่าการนี้เป็นที่พอใจของพวกยิวแล้ว เฮโรดก็จับกุมเปโตรต่อไปด้วย ขณะนั้นเป็นช่วงเทศกาลขนมปังไม่มีเชื้อ
 
@@ -2141,10 +2141,10 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/acts_09.json` | `51b1a01cd54f2154fc0f520fd67aa3bf6272111b1e0579f1d7ec4ad94d9814d9` |
 | `output/translations/acts_10.json` | `f9caf2e053c44167fac2658348d0c6571400bf9d22e2701b710acdbc3affd2bc` |
 | `output/translations/acts_11.json` | `429a97c600dcb6903d79436d45d4969a94b97ff805dce57cd3f8f939e32be64e` |
-| `output/translations/acts_12.json` | `5b5e6fb34a6623bda1c2b6b1583e6d57073cfed5735ffffe2921b2e878b238e7` |
+| `output/translations/acts_12.json` | `a9bc38e70a656c110d4a1d18bc6547f559d1059fe4dd36f061d4820ec135cffb` |
 | `output/translations/acts_13.json` | `fe4eb57bbbc4482e8479d54850ec973b5a185634eb42d309e0f52a05682bccb9` |
 | `output/translations/acts_14.json` | `0e54b5f8c2d4d14047d73fe1b4ea37d6b55b8785028cb8b69b0c8e257af38534` |
-| `output/translations/acts_15.json` | `e6954eedbb522a4d89ab70baeaec8928a2144d23a228764d4fdcfc34bc27eaf9` |
+| `output/translations/acts_15.json` | `146080f46c07c5cd77300bd19a113f748627b9caed7fcb8ee183e0e3effb2330` |
 | `output/translations/acts_16.json` | `3f1c4fd7c2b74876e9cb7865dac423839dbd08f98e40234a99dd7fcc0ba5e887` |
 | `output/translations/acts_17.json` | `35ca9f34eadac0a1d95ae85f8b90c1f4c7097cadc0eb2ef86c14671b746ce98b` |
 | `output/translations/acts_18.json` | `df0fc78a49988499024df8462c2ceab8954c8488eb051b8d2a031dc8e96510eb` |

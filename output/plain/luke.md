@@ -560,7 +560,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **13** เมื่อรุ่งเช้า พระองค์ทรงเรียกบรรดาสาวกของพระองค์มา แล้วทรงเลือกสิบสองคนจากพวกเขา ซึ่งพระองค์ทรงตั้งชื่อว่าอัครทูตด้วย
 
-**14** คือซีโมนซึ่งพระองค์ทรงตั้งชื่อว่าเปโตร อันดรูว์น้องชายของเขา ยากอบและยอห์น ฟีลิปและบารโธโลมิว
+**14** คือซีโมนซึ่งพระองค์ทรงตั้งชื่อว่าเปโตร อันดรูว์ซึ่งเป็นพี่น้องกับซีโมน ยากอบและยอห์น ฟีลิปและบารโธโลมิว
 
 **15** มัทธิวและโธมัส ยากอบบุตรอัลเฟอัส และซีโมนที่เรียกว่าเศโลเท
 
@@ -2411,7 +2411,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_03.json` | `d61cf098f4e6342fdf6c9cb2fa5d75ac7277b94c597a89297f13ca1fb0bfad63` |
 | `output/translations/luke_04.json` | `eb218cf3afcd1992572062ada848438c96ce293b45fa37498f0d01b7f6b965df` |
 | `output/translations/luke_05.json` | `c6117db99abeb2a8838711dae580989b44087f505870ad708cf10e7fa634c321` |
-| `output/translations/luke_06.json` | `79196cfbad16022136d4f41fd421d48068c158ffb4f271ba9ada0946fb331ba7` |
+| `output/translations/luke_06.json` | `946797ed15c88d3fa52ec078585e5c7ebbe15fa4a5a674a54048e129f2fef183` |
 | `output/translations/luke_07.json` | `f0f5d309d863198dea0d3645c05eb919d8c550d94e567b9793d6328b2b0259b6` |
 | `output/translations/luke_08.json` | `2234e5e5f518a41fcdf7baf391eb02df8a94154e9c91df5d4e9539616bc1231a` |
 | `output/translations/luke_09.json` | `1756f15b89fc3aa768e578fd07d37f9e6346c41f4f9b5386395f9dff4042fbf2` |

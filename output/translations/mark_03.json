@@ -582,12 +582,12 @@
     "greek": "καὶ Ἰάκωβον τὸν τοῦ Ζεβεδαίου καὶ Ἰωάννην τὸν ἀδελφὸν τοῦ Ἰακώβου καὶ ἐπέθηκεν αὐτοῖς ὀνόματα Βοανηργές, ὅ ἐστιν Υἱοὶ Βροντῆς,",
     "bsb_english": "James son of Zebedee and his brother John (whom He named Boanerges, meaning \"Sons of Thunder\"),",
     "translation": {
-      "thai": "ยากอบบุตรเศเบดี และยอห์นน้องชายของยากอบ (พระองค์ทรงประทานชื่อให้ทั้งสองว่า “โบอาเนอเกส” ซึ่งแปลว่า “บุตรแห่งฟ้าร้อง”)",
+      "thai": "ยากอบบุตรเศเบดี และยอห์นซึ่งเป็นพี่น้องกับยากอบ (พระองค์ทรงประทานชื่อให้ทั้งสองว่า “โบอาเนอเกส” ซึ่งแปลว่า “บุตรแห่งฟ้าร้อง”)",
       "key_decisions": [
         {
           "greek": "Ἰάκωβον τὸν τοῦ Ζεβεδαίου / Ἰωάννην τὸν ἀδελφὸν τοῦ Ἰακώβου",
-          "thai": "ยากอบบุตรเศเบดี / ยอห์นน้องชายของยากอบ",
-          "rationale": "Standard Thai biblical transliterations (ยากอบ, ยอห์น, เศเบดี). Per uW: James mentioned first suggests he is older; hence John is called 'น้องชาย' (younger brother) rather than 'พี่ชาย' (older brother), which is the standard inference in the Thai tradition."
+          "thai": "ยากอบบุตรเศเบดี / ยอห์นซึ่งเป็นพี่น้องกับยากอบ",
+          "rationale": "The wording preserves the relationship without inferring birth order from the order of names."
         },
         {
           "greek": "Βοανηργές (HAPAX)",
@@ -601,7 +601,7 @@
         }
       ],
       "notes": "HAPAX: Βοανηργές (3:17). Mark himself provides the Greek translation, indicating the Aramaic word was unfamiliar to his Greek-speaking audience. Mark gives such translations for his readers (cf. 5:41 'Talitha koum'; 7:11 'Korban'; 7:34 'Ephphatha'; 15:22 'Golgotha'; 15:34 'Eloi eloi lama sabachthani'). The 'thunder' nickname likely refers to the brothers' stormy temperament (cf. Luke 9:54).",
-      "thai_summary": "‘โบอาเนอเยส’ เป็นคำภาษาอารามาอิกที่มาระโกแปลให้ผู้อ่านภาษากรีก ชื่อใหม่นี้อาจสะท้อนลักษณะของยากอบและยอห์น — กล้าพูดกล้าทำ เหมือนในลูกา 9:54 ที่ต้องการเรียกไฟจากฟ้าลงมาทำลายหมู่บ้านสะมาเรีย",
+      "thai_summary": "‘โบอาเนอเกส’ เป็นคำภาษาอารามาอิกที่มาระโกแปลให้ผู้อ่านภาษากรีก ชื่อใหม่นี้อาจสะท้อนลักษณะของยากอบและยอห์น — กล้าพูดกล้าทำ เหมือนในลูกา 9:54 ที่ต้องการเรียกไฟจากฟ้าลงมาทำลายหมู่บ้านสะมาเรีย",
       "thai_literal": null
     },
     "model": "claude-opus-4-6 (manual)"
