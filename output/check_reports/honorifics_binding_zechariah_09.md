@@ -7,4 +7,4 @@ Policy: `docs/translator_decisions/ot_register_policy_2026-05.md`
 
 ## ⚠ Warnings
 
-- **Zechariah 9:9** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงอ่อนสุภาพ` — `…็นผู้ชอบธรรมและทรงนำความรอดมา ทรงอ่อนสุภาพ และเสด็จมาประทับบ…`
+- **Zechariah 9:9** (TRONG_NO_VISIBLE_DIVINE_SUBJECT): `ทรงอ่อนสุภาพ` — `…์ทรงเป็นผู้ชอบธรรมและทรงมีชัย ทรงอ่อนสุภาพ และเสด็จมาประทับบ…`

@@ -11,8 +11,8 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
 - **Zechariah 13:2** (sim=0.31)
-  - Thai: ‘ในวันนั้น’ องค์พระผู้เป็นเจ้าจอมโยธาตรัสดังนี้ ‘เราจะกำจัดชื่อของรูปเคารพทั้งหลายออกจากแผ่นดิน จนไม่มีใครระลึกถึงมันอีกต่อไป และเราจะกวาดล้างบรรดาผู้เผยพระวจนะเท็จและวิญญาณโสโครกออกจากแผ่นดินด้วย
-  - Back: “On that day,” declares the LORD of Hosts, “I will cut off the names of the idols from the land, so that they will be remembered no more; and I will also remove the false prophets and the unclean spirit from the land.
+  - Thai: ‘ในวันนั้น’ องค์พระผู้เป็นเจ้าจอมโยธาตรัสดังนี้ ‘เราจะกำจัดชื่อของรูปเคารพทั้งหลายออกจากแผ่นดิน จนไม่มีใครระลึกถึงมันอีกต่อไป และเราจะกวาดล้างบรรดาผู้เผยพระวจนะและวิญญาณโสโครกออกจากแผ่นดินด้วย
+  - Back: “On that day,” declares the LORD of Hosts, “I will cut off the names of the idols from the land, so that they will be remembered no more; and I will also remove the prophets and the unclean spirit from the land.
   - BSB:  And on that day, declares the LORD of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land.
 - **Zechariah 13:7** (sim=0.33)
   - Thai: ‘ดาบเอ๋ย จงตื่นขึ้นต่อสู้ผู้เลี้ยงแกะของเรา และต่อสู้ชายผู้เป็นเพื่อนสนิทของเรา’ องค์พระผู้เป็นเจ้าจอมโยธาตรัสดังนี้ ‘จงฟันผู้เลี้ยงแกะ และฝูงแกะจะกระจัดกระจายไป แล้วเราจะหันมือของเราต่อสู้บรรดาผู้เล็กน้อย
