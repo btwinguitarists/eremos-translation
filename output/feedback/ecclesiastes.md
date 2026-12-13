@@ -54,7 +54,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**7** แม่น้ำทุกสายไหลลงสู่ทะเล แต่ทะเลก็ไม่เคยเต็ม แม่น้ำไหลมาจากที่ใด ก็ไหลกลับไปที่นั่นอีก
+**7** แม่น้ำทุกสายไหลลงสู่ทะเล แต่ทะเลก็ไม่เคยเต็ม แม่น้ำไหลไปที่ใด ก็ไหลไปที่นั่นซ้ำแล้วซ้ำเล่า
 
 > ___
 
@@ -375,7 +375,7 @@ _คำว่า “อนิจจัง” ตลอดทั้งเล่�
 
 > ___
 
-**16** ประชาชนทั้งปวงที่อยู่ก่อนพวกเขานั้นไม่มีที่สิ้นสุด แต่คนรุ่นหลังก็จะไม่ยินดีในตัวเขา นี่ก็อนิจจังเช่นกัน เป็นการไล่ตามลม
+**16** ประชาชนที่เขานำอยู่นั้นมีมากจนนับไม่ถ้วน แต่คนรุ่นหลังก็จะไม่ยินดีในตัวเขา นี่ก็อนิจจังเช่นกัน เป็นการไล่ตามลม
 
 > ___
 
@@ -627,7 +627,7 @@ _คำว่า “อนิจจัง” ตลอดทั้งเล่�
 
 > ___
 
-**28** สิ่งที่จิตใจของข้าพเจ้ายังคงแสวงหาแต่ไม่พบคือ ในพันคนข้าพเจ้าพบชายคนหนึ่ง แต่ในคนทั้งปวงเหล่านี้ ข้าพเจ้าไม่พบหญิงสักคน
+**28** แม้จิตใจของข้าพเจ้ายังคงแสวงหาอยู่ ข้าพเจ้าก็ยังไม่พบ ในพันคนข้าพเจ้าพบชายคนหนึ่ง แต่ในคนทั้งปวงเหล่านี้ ข้าพเจ้าไม่พบหญิงสักคน
 
 > ___
 
@@ -667,11 +667,11 @@ _คำว่า “อนิจจัง” ตลอดทั้งเล่�
 
 > ___
 
-**8** ไม่มีมนุษย์คนใดมีอำนาจเหนือลมที่จะกักลมไว้ได้ ไม่มีผู้ใดมีอำนาจเหนือวันตายของตน ไม่มีการปลดปล่อยในยามสงคราม และความชั่วร้ายก็ไม่ปล่อยผู้ที่ทำมัน
+**8** ไม่มีมนุษย์คนใดมีอำนาจเหนือลมที่จะกักลมไว้ได้ ไม่มีผู้ใดมีอำนาจเหนือวันตายของตน ไม่มีการปลดปล่อยในยามสงคราม และความชั่วร้ายก็ช่วยผู้ที่ทำชั่วให้รอดไม่ได้
 
 > ___
 
-**9** ทั้งหมดนี้ข้าพเจ้าได้เห็น เมื่อข้าพเจ้าใส่ใจกับการงานทั้งปวงที่ทำกันภายใต้ดวงอาทิตย์ มีวาระที่คนหนึ่งใช้อำนาจเหนืออีกคนจนเป็นภัยแก่เขาเอง
+**9** ทั้งหมดนี้ข้าพเจ้าได้เห็น เมื่อข้าพเจ้าใส่ใจกับการงานทั้งปวงที่ทำกันภายใต้ดวงอาทิตย์ มีวาระที่คนหนึ่งใช้อำนาจเหนืออีกคนจนเป็นภัยแก่เขา
 
 > ___
 
@@ -843,7 +843,7 @@ _คำว่า “อนิจจัง” ตลอดทั้งเล่�
 
 > ___
 
-**15** การตรากตรำของคนโง่ทำให้เขาเหนื่อยหน่าย จนเขาไม่รู้แม้แต่ทางที่จะเข้าเมือง
+**15** การตรากตรำของคนโง่ทำให้เขาเหนื่อยหน่าย เขาไม่รู้แม้แต่ทางที่จะเข้าเมือง
 
 > ___
 
@@ -979,16 +979,16 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/ecclesiastes_01.json` | `1258973c4681fb345fc6c6350bbcd8364ed9abafbcef7fca2bc819a7a780f4fb` |
+| `output/translations/ecclesiastes_01.json` | `91a17fd0588ee670cf375429a0344a24b7765273827976ddad93ab6fc1c30bd7` |
 | `output/translations/ecclesiastes_02.json` | `025f40f9e4ad342f3b55a8a739810b32c79819bed1a34aee03967d7ead283807` |
 | `output/translations/ecclesiastes_03.json` | `56efec606b038df24ea93bdada0d7b53ee71f4320172444183606c67b3f550d6` |
-| `output/translations/ecclesiastes_04.json` | `585b57e7b16132574834e7d40873f68ef3d52f2083973880f5824f1f279473bf` |
+| `output/translations/ecclesiastes_04.json` | `f28b2423b701f58ae6cbbb0c5d10fd9ff05320a9b0d7a7f79cc8ab82d4374349` |
 | `output/translations/ecclesiastes_05.json` | `880e6b7a721be5789890a9c1868429a282ddac1324adafed9296ae58ac2dfd67` |
 | `output/translations/ecclesiastes_06.json` | `9de37779b3fc3b199873521d65588ee27f68196ccdac4e349ae2cda0c5fdd6d9` |
-| `output/translations/ecclesiastes_07.json` | `0e2da17468c822d50473695d56cb0cd6c63559c27c890cfce83f3e7509b8e62a` |
-| `output/translations/ecclesiastes_08.json` | `18c51608c5c3dc7d1d4fc88419355b0a16fdb7bb2bed696ed3188957c167dbbb` |
+| `output/translations/ecclesiastes_07.json` | `8eac9bd768d67a08325f229bdf03d5ca1128632f0931f52bd6b3f79ed021bdca` |
+| `output/translations/ecclesiastes_08.json` | `a87cbc744dd1c646af4235499ad5178473bc44f5f9a4d9c3e19f4c565d7ff375` |
 | `output/translations/ecclesiastes_09.json` | `1e4ad08673c726ca9d630f056a584bd2e8babd444813189cbcdd7af89ebcd507` |
-| `output/translations/ecclesiastes_10.json` | `403c08ad5fec04f6085a03a05a6991c8e4c9e382b3a49199898cc334401408f3` |
+| `output/translations/ecclesiastes_10.json` | `f99eb891a208769c7050923e3be746a2ef2810adf66554eac9aa9e2883425eb2` |
 | `output/translations/ecclesiastes_11.json` | `447ff1dadbcc191fa5a591983ea2c95fdc9d6d1bc5e7bac88770938cadb3fd54` |
 | `output/translations/ecclesiastes_12.json` | `de6870c608c112618155d0cd75e79074bd3a288369c3edbcb0fa05eb1ff985a1` |
 
