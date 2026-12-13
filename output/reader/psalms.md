@@ -8781,7 +8781,7 @@ _‘ฮาเลลูยาห์’ ทับศัพท์จากภาษ
 
 > _บริบท: พระองค์ทรงยืนยันสิ่งนี้แก่ยาโคบเป็นกฎเกณฑ์ และแก่อิสราเอ_
 
-**11** โดยตรัสว่า ‘เราจะให้แผ่นดินคานาอันแก่เจ้า เป็นส่วนมรดกของเจ้า’
+**11** โดยตรัสว่า ‘เราจะให้แผ่นดินคานาอันแก่เจ้า เป็นส่วนมรดกของพวกเจ้า’
 
 > _บริบท: พระเจ้าตรัสว่าจะให้แผ่นดินคานาอันเป็นมรดก_
 
@@ -12917,7 +12917,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/psalms_102.json` | `d812c79a969ef6f2edddccfec28c035b2af30a937bf6656b39f813c6b5b7a7e8` |
 | `output/translations/psalms_103.json` | `094a8517c7837407c86b7dc5c48fd91ad92a392a8f2ae8ba8b9d9037d78e0e43` |
 | `output/translations/psalms_104.json` | `3222616c651ef595f3c1ecc5220bbbc7e57faf0cefc2f5db563aaf0377d68e69` |
-| `output/translations/psalms_105.json` | `d00645196c99d956ef79b8afabd5f419fad769f28b6b74d5aae18ba5cf8aff8d` |
+| `output/translations/psalms_105.json` | `c5f0e198ef05bb88591f79d638091c36c7e733971a816d6af06a722e2f2b07dc` |
 | `output/translations/psalms_106.json` | `04bdf3789d827049d81580ba4133747312cf4914cf66dbe2eebbcfe40e8dee89` |
 | `output/translations/psalms_107.json` | `e8009a5bc9674161cb73cdd110120fc431fffeb096f2d200508a0b49fc719792` |
 | `output/translations/psalms_108.json` | `7f6f63d977beb035685ab64d00041a97e698f96327fa227cbf301cd1cf754804` |
