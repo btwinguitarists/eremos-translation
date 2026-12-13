@@ -350,6 +350,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/ephesians_02.json` | `484bf9d88d77eb6c12de1c22bbd6a316d6f8276ef057296510ae1305e2daf1c4` |
 | `output/translations/ephesians_03.json` | `ac6f933eccf9e91c5ab9c4cf892f80609040ae3a042c129dafa92f1ea401bd76` |
 | `output/translations/ephesians_04.json` | `d4820ec17091d715fdeb41e5c97e60b5a8d65dee07b01e6e2de6b94885381c7f` |
-| `output/translations/ephesians_05.json` | `219b4d7f219a6ddfe80170a5c41f691257ec2b24ba253b682a3b825096fc678b` |
+| `output/translations/ephesians_05.json` | `2cc4622b83ad3c94f86194c766bc3c8b1df286d47b9be6e2b23e465b2c2abaae` |
 | `output/translations/ephesians_06.json` | `39e4aa8aeeefb8f90c25461d37f03546ec29069cf89282126d9b6498f6ad62cc` |
 

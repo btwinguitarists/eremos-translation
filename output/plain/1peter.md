@@ -243,7 +243,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/1peter_01.json` | `331a0bf905aaddd1f544f040016f5490872dac427974e89ffce283a289b79abc` |
-| `output/translations/1peter_02.json` | `2773fb124eeb640fdeb60a65f122e9a08a1f519657cc7d93811e8e30e01ce1be` |
+| `output/translations/1peter_02.json` | `256351781a95b6cd36739110cd276f79523d5a7dcae62daaba9d821060752508` |
 | `output/translations/1peter_03.json` | `ad2ba305ea04dc541e6e243efb96a672e945d6d68bb0836734886295ee13928c` |
 | `output/translations/1peter_04.json` | `4bb573bee67588f1e83733c1769dcc2f141bf2609ed12a36f05b007734d4d452` |
 | `output/translations/1peter_05.json` | `c96cd786e246ed8851ddf973ec638430d3f78b58d7ed2a6c653526e041f4215b` |

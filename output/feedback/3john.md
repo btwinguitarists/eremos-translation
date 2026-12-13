@@ -94,5 +94,5 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/3john_01.json` | `6a33835ace1ffcdadf5bb21cd14326b6c7d339e3fda4c3dea6796462aa1af3eb` |
+| `output/translations/3john_01.json` | `cf806fd970528357db0ab6ba57ac822f7b62fd0783f7a75859ca4532316168b4` |
 

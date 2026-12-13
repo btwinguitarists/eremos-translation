@@ -1452,7 +1452,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/mark_02.json` | `1d5c37d4cd405ed97a8928eaaba409dabd48798ad0d2942be13cc108cce193e9` |
 | `output/translations/mark_03.json` | `a7d71ba23cfd8cefc74dd657d6bada0ad27f2e2ace9cb15e4c1cab49be255b54` |
 | `output/translations/mark_04.json` | `b8e54d4f6dab89718b855f2ccd0b2b5ad697b66c6fd44286492ad4cdf7be5137` |
-| `output/translations/mark_05.json` | `0d31e18b76f7ad79be7e7d83797edf7c7044f9e891e86af5df94fc6ca36c61c7` |
+| `output/translations/mark_05.json` | `c9e60cd6ff3ce5d0cdd84b7ec4940821592b90ce3bd17cc68c9e397dfb210ac3` |
 | `output/translations/mark_06.json` | `8d7b7c95be5ddcce8249b178ff111c674e6e4e836b1303f6d72f642519cfa2d0` |
 | `output/translations/mark_07.json` | `1fda47bfcd0538b76d5a9c6e6d9216bfd404bfe51d438a8ac37aa8556f24c0fe` |
 | `output/translations/mark_08.json` | `e8b0f26a0f60795801616857055975b493551683d2d83ffbf2ac37a4705caa82` |
@@ -1462,6 +1462,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/mark_12.json` | `de93b40b4963dd95c1ff2c67886080ed73f78e55abfac036d0eab8239da68959` |
 | `output/translations/mark_13.json` | `936fd02197c5d398cdb1ddd5d6fba0493ad6103ed24dc03ce96c81ae446c034b` |
 | `output/translations/mark_14.json` | `f201ea888fff181e8e8a9549718ec1994b3d3d3fcbe2a964e95836b065e8cb29` |
-| `output/translations/mark_15.json` | `8307a845d5d900c9bae8320c5b1ec0d84071a4e3d03f8b0f1787a0f32eb32c98` |
+| `output/translations/mark_15.json` | `9ce5ba372dcabd60ef1b77d4581db064c7ea3833a48ad14b3b3e3877c24a329d` |
 | `output/translations/mark_16.json` | `9b6d25f7affd0c919f7215574a25008bfcbc12e8974c4d4ef9544823d655d28f` |
 

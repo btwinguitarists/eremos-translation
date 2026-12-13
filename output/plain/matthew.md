@@ -2261,31 +2261,31 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/matthew_01.json` | `8fce10eb35cd7feceb5e531446701eb55f6cda97bcd3de3ff5eba581657ed8e2` |
-| `output/translations/matthew_02.json` | `cd08cda55a9c6eda9cc4c4a4fa01046e1126e5fcf0d712638d0fe9bd0ccffe49` |
+| `output/translations/matthew_02.json` | `2e280e412d196f914613cb2e212b9586e190e454b988da6a5548a76035abb8fe` |
 | `output/translations/matthew_03.json` | `e30a6ea7e4633e8573ef09410dc633b3ae1cddc2e3ceb00be8f9e7ee48a40a38` |
 | `output/translations/matthew_04.json` | `dbe7be7b8f2419c9e557c36d0db3e0b797905fb5a00d12b2654b2877f1ddcae8` |
 | `output/translations/matthew_05.json` | `924d5fd9bfae4f73d173f2436cc320ea5bf84b2f0fd46d6012bc8a572ed226e3` |
-| `output/translations/matthew_06.json` | `b9be25e83c9961c10cb1aa2c721b8ba44f376d689a04f73b9fa444ac21d6db8e` |
-| `output/translations/matthew_07.json` | `d6cfb339904854105146f5f10ed36a892ce2ab99b58afda9ea28359c681d5a6c` |
+| `output/translations/matthew_06.json` | `35ccdd6257f18298441a014b56564441fd3fddbb5b8e500430bc7cdea416e877` |
+| `output/translations/matthew_07.json` | `284634f9de9df5f3f4f447220dc5468637ede55a67c505f8f1fc4f681b067864` |
 | `output/translations/matthew_08.json` | `2e960561185109225d8e6795cf3a9c4fc47b25d5267f50b691d86021f5fb2dc0` |
 | `output/translations/matthew_09.json` | `75a92406c6e13d1b502ee832ab45a7f202ef05a2152ef589b97fee330ddf4b74` |
-| `output/translations/matthew_10.json` | `3a5adf332a9ba584eb9fef8c0abbb39196e7f2d34b2088bb21e4356c869c87a6` |
-| `output/translations/matthew_11.json` | `32afdf17714b3b061b833f58c1f0810ae4c5b259cf74b4d9abb6b1b147d71439` |
+| `output/translations/matthew_10.json` | `d4b905efc678a66ba46f06342004991e103ce0b1ba0e246694c42f3ee120ce2b` |
+| `output/translations/matthew_11.json` | `770eafdad5eeb0b56bb77a31ffebf0024d90aa1ee6830201caeebe961e193aa3` |
 | `output/translations/matthew_12.json` | `0366702d91975dbd2a9e7f81515197d3f7159f4464c78ae215ce173eaac582d3` |
-| `output/translations/matthew_13.json` | `d859a7a899b2802830c6955d5b12904bcc5503f8eeba45f08d89ee4e0b536b11` |
+| `output/translations/matthew_13.json` | `6a5ebef474deabe4bc94d3e14f33f5c8992aa9c918f515175dee3ee24cf44dee` |
 | `output/translations/matthew_14.json` | `059b4e087b649eb0dee68f637515172f18c7de9519ddc618206fb6ffcb2e62da` |
-| `output/translations/matthew_15.json` | `2893d9ff9c5fc673d0034e4bdf034a886c2b6d6a94839bffb30e99e9b93942bf` |
-| `output/translations/matthew_16.json` | `ca29ff42e47fd9abaf3ef3fb599e74dafc19f11b71bbe17fbe5124909aec7806` |
+| `output/translations/matthew_15.json` | `e065ce8e1804bf1be1d5b7287e976906b18774d6ae2d288887544fd758a4917e` |
+| `output/translations/matthew_16.json` | `6ac104336329959ea676a9bc4122dc10fd7c107cbd419cea4a6089855696705e` |
 | `output/translations/matthew_17.json` | `0085e562147a076a1d0d68f43febac77813af651af3587310f5be2340c3979ff` |
-| `output/translations/matthew_18.json` | `64c5a57dfe5c91ed2024f1393b642d4c181ee82918be84beead6dd9b2a40c501` |
+| `output/translations/matthew_18.json` | `6726c7c1ed117d1a61af4fcdcfe674a3a94e781d7782443d8d60da7fed6c206c` |
 | `output/translations/matthew_19.json` | `5944e6bfb70717181edf4a33c52480e46e3eac39f8dc750fd618f400e4fca8bb` |
-| `output/translations/matthew_20.json` | `0dde68b2451b9619dd546406519f247c0135648a5ad04cba97f2f506c4472663` |
-| `output/translations/matthew_21.json` | `dece58b6bf6ff2a791e6656d50d3ccd0800811c50400dc4f100fea52656c4831` |
-| `output/translations/matthew_22.json` | `012da069542eeec37b7c3aa02e0fcd20a09c1995113b82a213feb5f6cb6e1b42` |
-| `output/translations/matthew_23.json` | `4c80a7887e90d3cfc88b4ced0875fcb0c0b37b947bfee37225f42e3453b2e497` |
+| `output/translations/matthew_20.json` | `1fe6f834f892bd88025c9ef5638826eacd8c91dd64e7ababb7e6beeaf8aadf84` |
+| `output/translations/matthew_21.json` | `2caf2d1abbe52d2301922a931c8a74e2dc3539ed30bed80565770276eff25dfa` |
+| `output/translations/matthew_22.json` | `1554d2d10a41897deb63d7c7845fdf6b1bb9bc55cc543dacbde1b657cfc98b1b` |
+| `output/translations/matthew_23.json` | `c2cce54b12d73361da61c8a8b2b1423dd97f1024bab6a9205f4bc8ae23bd0452` |
 | `output/translations/matthew_24.json` | `f7d3ae6c9af6c0398ccf5b3b3f1979c13fd1046af56ec6e9ec71796615948685` |
 | `output/translations/matthew_25.json` | `6273559db030ae694e2691eec9392749e48f5e345188954db8025e1128a60df2` |
 | `output/translations/matthew_26.json` | `922bbe1736256216dc49b0906413def6381c889e1bede32b4de6def835cfee9e` |
-| `output/translations/matthew_27.json` | `03c7970144e7bc59e1bce5ef1f1c474a3be7e9d5f64495c99dc604ab784d276e` |
+| `output/translations/matthew_27.json` | `c45cad727aa8b09ee28ab677a6dc045df5196b7a031b21fa7cabba84fcb846ba` |
 | `output/translations/matthew_28.json` | `f732de530d338cc7bf80820858e91000f17b667d7e647b92e34e8ba6f468a33e` |
 

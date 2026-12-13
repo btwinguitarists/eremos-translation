@@ -797,12 +797,12 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/hebrews_03.json` | `63b148ef101fcde6304b1262f447462de8b0a3f84d2dc39e8447c17991068211` |
 | `output/translations/hebrews_04.json` | `d3186728b3316a6b318b4ac4e0d643a3acc85dea3dbb1856def96f2a3bda5e34` |
 | `output/translations/hebrews_05.json` | `f8a8efc5ecfc0695b849b9cfa670f1d94e905bd79229de3fb9c3af55013da915` |
-| `output/translations/hebrews_06.json` | `42379f6bdf7ae9550c4e5d99dd2d59bfa66396638834c2a943459b49da63d5d3` |
-| `output/translations/hebrews_07.json` | `a8e3ec228e8b2bd7dcb54327e8016cd1ec7f10cddf852f5282e9b58444392f65` |
+| `output/translations/hebrews_06.json` | `a9c9d55e487c7d983077767034a6c9d33b3a10ef7b946df6d9d21f4bdc0e60b7` |
+| `output/translations/hebrews_07.json` | `72b471fc4095a6d30670702ffdac85846bc95e8536ea039cf41aeed11b8a694e` |
 | `output/translations/hebrews_08.json` | `b6ff04bbed4dffa70b3312598d52a4eee339224b99a527359138d9784cec72a8` |
-| `output/translations/hebrews_09.json` | `8d90474d5085cb669a39c9cba6ed697386aa13f901240f6d84ce271dd217c02d` |
-| `output/translations/hebrews_10.json` | `7c673170134e0fe9ada0e47cd3e7f9abd2636ca4df83620709586f22b8e9d12b` |
-| `output/translations/hebrews_11.json` | `4954757b4e1a8f7194b0896371736b26ae40d176f9d667377219d565246c3671` |
-| `output/translations/hebrews_12.json` | `a9c511cd4fe277d9eb151ffff3bf017ff175ab2648b8fd6615e8779d725df0bb` |
-| `output/translations/hebrews_13.json` | `7a4a70fc18a6f28ef725640439ff00544e937e6cc10dcdcc77b6a4953843bc3b` |
+| `output/translations/hebrews_09.json` | `a42be435558fc484fd655ca0fd25631f6376eb9e729f9b0663aa1b09fcb37ec0` |
+| `output/translations/hebrews_10.json` | `528f58ecaeb417fd47d374fb81cda19a4dc4f6e37ff303cd1091258432920c8e` |
+| `output/translations/hebrews_11.json` | `9c3a804abf68378c2dafd398f46637f36fc642c833ce71fa82f1e3426a3b9f53` |
+| `output/translations/hebrews_12.json` | `8236e72181a5e07c3f782b1c1ae217b8858c8dece6370661ab5c3e4d9d0cd8ed` |
+| `output/translations/hebrews_13.json` | `cbafdb2d3ad33ade0959d9de3f003017a9e68e2e936619e4d120434a32683368` |
 

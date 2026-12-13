@@ -282,5 +282,5 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/1timothy_03.json` | `e8b7176555c101ec54672e4ccabe0f1c2354316c62f0724aeed07e085b85a2e0` |
 | `output/translations/1timothy_04.json` | `c2163dec869ac3571ee6554be21290aca8a03cfc82b08e4480a4d6facfd48bdf` |
 | `output/translations/1timothy_05.json` | `0b371b08372c62cb26bfdbecbc11358ea7fb5e394cbb8c7f5950f4374a1f2061` |
-| `output/translations/1timothy_06.json` | `a36cf5d7729ad7ec18c92ccf71f2bfa50b87e4a1ed1445fb9a36c2f12c7c2c98` |
+| `output/translations/1timothy_06.json` | `f5be29b9b99c60ce203ce721e0312a929b94c82e3e0162e5f0629a242669046b` |
 

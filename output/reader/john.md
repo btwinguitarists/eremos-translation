@@ -538,7 +538,7 @@ _This reader edition shows the Thai translation and the contextual summary (บ�
 
 **42** พวกเขากล่าวแก่หญิงนั้นว่า “บัดนี้เราเชื่อมิใช่เพราะคำของท่านอีกต่อไปแล้ว เพราะเราเองก็ได้ยินและรู้แล้วว่าท่านผู้นี้แหละเป็นพระผู้ช่วยให้รอดของโลกอย่างแท้จริง”
 
-> _บริบท: “พระผู้ช่วยให้รอดของโลก” (σωτὴρ τοῦ κόσมου) เป็นบทสรุปที่เด็ดขาดของบทนี้ — ชาวสะมาเรียที่ไม่เคยอยู่ในสายตาของชาวยิวเป็นกลุ่มแรกในยอห์นที่กล่าวถ้อยคำที่ชี้ความเป็นสากลของพระเยซู ในเวลานั้นวลีนี้เป็นการท้าทายต่อจักรพรรดิโรมัน (เช่นจักรพรรดิคลาดิอุสและจักรพรรดิเนโรก็ใช้คำว่า “สวเตอร์” กับตน) — การที่กลุ่มคนชายขอบกลับเป็นผู้ประกาศว่าพระเยซูทรงเป็นพระผู้ช่วยที่แท้จริงของทั้งโลก คือพยานยอห์นถึงพลังของการเปิดเผยอันแท้จริง_
+> _บริบท: “พระผู้ช่วยให้รอดของโลก” (σωτὴρ τοῦ κόσμου) เป็นบทสรุปที่เด็ดขาดของบทนี้ — ชาวสะมาเรียที่ไม่เคยอยู่ในสายตาของชาวยิวเป็นกลุ่มแรกในยอห์นที่กล่าวถ้อยคำที่ชี้ความเป็นสากลของพระเยซู ในเวลานั้นวลีนี้เป็นการท้าทายต่อจักรพรรดิโรมัน (เช่นจักรพรรดิคลาดิอุสและจักรพรรดิเนโรก็ใช้คำว่า “สวเตอร์” กับตน) — การที่กลุ่มคนชายขอบกลับเป็นผู้ประกาศว่าพระเยซูทรงเป็นพระผู้ช่วยที่แท้จริงของทั้งโลก คือพยานยอห์นถึงพลังของการเปิดเผยอันแท้จริง_
 
 **43** หลังจากสองวันนั้น พระองค์เสด็จออกจากที่นั่นไปยังแคว้นกาลิลี
 
@@ -2572,19 +2572,19 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/john_01.json` | `bea357926a88eacacc73db4f43eb2d94bbb874c073e589fea662608e3263d42e` |
+| `output/translations/john_01.json` | `8449c4d70d21b9cf4ea06fb2f2f8395342f22f11236b749f2f1e84f9b87400ca` |
 | `output/translations/john_02.json` | `c5860ef72037f4ed59a8d941410505273c1c71bb22934c0e74e61de692c3aabd` |
 | `output/translations/john_03.json` | `7ffeef80d20b5783bca4dae67ac3f848ac51999863fb54dbbc628a9bd35493c2` |
-| `output/translations/john_04.json` | `d93549d3bc65e97eb2312a31e7884d01a54cd08b6188b58acb14c9f56bd8da2d` |
+| `output/translations/john_04.json` | `ee15921d132299d1c95074e47833f3fd740144005bd1227c62cbe76616e5dc1d` |
 | `output/translations/john_05.json` | `fd32864e7844c90e7ce3ad4ae7fa6a5a6c2cc880c1d0f31f5d467c56cb124468` |
 | `output/translations/john_06.json` | `4b05e486e5f13fa66c5fd7a34ed1ce45c89d27407c43ec5ca9afc92a1cfe65c2` |
-| `output/translations/john_07.json` | `74dc7008f84764145e5e2b710bdeec2b7881fd95378d9f5fadec1519464e2f33` |
+| `output/translations/john_07.json` | `98cb91b1f2e1c8108324a81fcad3685bfe6f3b82d61b6a0610e3c95189c0825a` |
 | `output/translations/john_08.json` | `6750a5d38f2afbd376d1a5a6aa481686dd2f9e87d134c446ff0ec246b2a57d9c` |
 | `output/translations/john_09.json` | `e1b930161979919531cfe3c84d3f3bf295704a41242b3b7c00bbd153ffb695a2` |
-| `output/translations/john_10.json` | `a90f5ec363f86e03a83ed3ae210eece2028218e241eb19ae1b10b77e9669e47c` |
+| `output/translations/john_10.json` | `0dcea283f509fad577ff7acc59932453947ead84bd426a5b3dfaa61993ae30d4` |
 | `output/translations/john_11.json` | `b0de7a18ebc5264fcf9cddfc73aed6c6ad50c137d10eee4208f764d5787767b2` |
-| `output/translations/john_12.json` | `50da3b665035f7aacc920f334704e1d1d3a3fcdd1a3f7ffa694f455f343edef1` |
-| `output/translations/john_13.json` | `a743f1dbb6c924f4c26841851983e58d284cbb304b9fa1431f62a91329a39e8a` |
+| `output/translations/john_12.json` | `81d452119cf32e75d0c70277f5f03a733a6369c939f4d25a010a8b91d43fd381` |
+| `output/translations/john_13.json` | `aa3861cad5444e00f17ea15efd22fdac8d0881052fca8927c14c9df4e35c28f6` |
 | `output/translations/john_14.json` | `7d39cfc0d5b7e09d3e09bf4f4e99c29fccfc05a10e2d633f601bfcc31cf59628` |
 | `output/translations/john_15.json` | `ecb7739e6726fc45c10e27881d556f7e013a695124dc91c5f12de1e8a780244d` |
 | `output/translations/john_16.json` | `e03b83cd3a415f64595bd0c0447a80ac14c129ebf5596e01f284e358407480cb` |

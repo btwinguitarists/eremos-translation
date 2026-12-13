@@ -1088,18 +1088,18 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/romans_01.json` | `ff33e5aae3ffae0bc67689b15107ccba2f51f6ece7fc3c9ac8c38d683d6b548d` |
 | `output/translations/romans_02.json` | `3c3f1a39e916fd4792337ce5547f322c41c3b88052f20ffac4624440d57ea86b` |
-| `output/translations/romans_03.json` | `41335a6c69aa25c3c962040dc6259772f19394cd0c58a4ecdf0c0d1a60e2183a` |
-| `output/translations/romans_04.json` | `3f8be6bcd4779dea50a8a41b2dfbcb18825193074647d4dddf01b9ee98c9f394` |
-| `output/translations/romans_05.json` | `c22ee0ec40c3d1938165894d5d132e3d587144592d7e3ca555390a837777b1a6` |
-| `output/translations/romans_06.json` | `8688144a161e467d83232a9dc37b2e9743576881964e1e9a664e34c4eb787a21` |
-| `output/translations/romans_07.json` | `4089d81ce7d946edbdb7397afa8b0f298d5145cbb4afe7301c4922bdfbce5d26` |
-| `output/translations/romans_08.json` | `4c3131063631b0bc88dd75aba4b38b300e74ac0f3c45649112a6fca8256828cd` |
-| `output/translations/romans_09.json` | `1d6b0246f8e9945e7c8bc340c0b32e729aa68a5065b9f1134ae026de4550d55e` |
-| `output/translations/romans_10.json` | `8e1b845f9d1779d7a3b1119556f98ce8226e831140c3f717c214f84047a9cffc` |
-| `output/translations/romans_11.json` | `19aa58704f3ccece4a7f2669f18d1792c975d0bca296d5cd0648fb4aeb88fb19` |
+| `output/translations/romans_03.json` | `195773019b5a79b6b8deda903ea60a1034d82d2efac00e941f30a52d3365dd1c` |
+| `output/translations/romans_04.json` | `03c8c96131d38236eeb938d642697af3a8edc468d42213fd65db856159bfe6cb` |
+| `output/translations/romans_05.json` | `efa2c551028c38bf94fcef5daf90df370b4248a373a79956796823657a82494a` |
+| `output/translations/romans_06.json` | `d933212983cc2d8a3400071f87c500ced49600ff2a390147893aa6079a8fb4aa` |
+| `output/translations/romans_07.json` | `68b7bca3aeef2116a30d779b196df6ed3bc89de7f761d1e79a9131d44aa715d8` |
+| `output/translations/romans_08.json` | `6840cab265144689750e0cb5bce02dc9f516b7b2a9c220b5c024841d7f60d89e` |
+| `output/translations/romans_09.json` | `7e1228904df89f12328ab6ad0c220e19224a818b281b5e33b1cf40c0d8de9859` |
+| `output/translations/romans_10.json` | `cbbe9e24f993f91e2740c9f85c071b3d0ec2c9a08e54ae47e8929f562ef9a555` |
+| `output/translations/romans_11.json` | `a7f82b6d1db99f0db12f232dc222b8b014ac9586678a8533ecabd64128ef2769` |
 | `output/translations/romans_12.json` | `2787eef91672a85c25c388f81af9adf86892bd31d2e9c4f020c45852a0cc5830` |
 | `output/translations/romans_13.json` | `50326c111d3937e45399a5c4af076ae434a2b133d64791a39f928720d126d87b` |
 | `output/translations/romans_14.json` | `d921eddc04366a5eb297071cf34e8121fe59ca4a8b4106472597a89790e099db` |
-| `output/translations/romans_15.json` | `c5ac4ee2f5c4a5287ae32517e59437f4dd0c506286695ffd6d25b16540a77829` |
-| `output/translations/romans_16.json` | `c53d0941782cf20d18a00126e32c441a55818958f9243e965d7410efaed680b3` |
+| `output/translations/romans_15.json` | `4ac751a0d23f244360a48b4a486882e3483e51e913a76d764006c782a7c8c5d8` |
+| `output/translations/romans_16.json` | `b45667e7005a418080eaace4256d0319bc2fcee19054e800b3fd14a8c4b7fc6d` |
 

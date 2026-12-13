@@ -1739,8 +1739,8 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/revelation_01.json` | `8d286ac330ab123bd74048e46eb389a7687fb16252e2d5570a28b5f810bc864f` |
-| `output/translations/revelation_02.json` | `6bbd8cf1a7fe8488af5a80c5e735b9c2e2d61839fd5a4f30c638abd780bf6976` |
-| `output/translations/revelation_03.json` | `013b27bb9c81562af7b914f46ffeeb1868f611f8929110ff6f6e8de12c2f7685` |
+| `output/translations/revelation_02.json` | `9dc3b2fbc2e5504bd3ce28508b1e721ca2c4565ba9d55b95ec9068aa63c4b093` |
+| `output/translations/revelation_03.json` | `10059adcef737b114672cc206f7f84653bd0b3c7345385783a4c899963ad5b91` |
 | `output/translations/revelation_04.json` | `41b6c2cb4fec6c763e4f6d07c91c8ee8d52876862d8040b20b4036a061882abc` |
 | `output/translations/revelation_05.json` | `edb2bf1b217070dda21071687ce571960d56bffbda0d7074e4dec667cf8e1a73` |
 | `output/translations/revelation_06.json` | `2229266163b11d8a39babca5f89912b1d5ee0c8b2c6162bf8e6a8fbc6c13bade` |
@@ -1757,7 +1757,7 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/revelation_17.json` | `0e0859bf2b7e7567d52bea41406695ed92f688ce1fb4b891d54f401c5e15c464` |
 | `output/translations/revelation_18.json` | `e30dac1da7ab620c09d1012a13f55e888b5b0fabe87caad2a1f5e80a439e5f63` |
 | `output/translations/revelation_19.json` | `b386ea76a5bda7224c8d53c4615d5bb3b474442789740383eefc9c77911eac0f` |
-| `output/translations/revelation_20.json` | `86421297a6065d34acf71722093e5b40a3e23d0b6e725e70bfa5ee6aa37930c6` |
-| `output/translations/revelation_21.json` | `33eef5950067126ab15eb857fad419b8028d2508c142462b9c0bef27a470921b` |
+| `output/translations/revelation_20.json` | `a835b00f16fc045b8e7164e0f7b08c725b0637ea6220c87c74b2e11f1099021e` |
+| `output/translations/revelation_21.json` | `2ffefd8987b8f8667f5bf2c3069591dfb11323a61fa81259f3e91e07f1078faa` |
 | `output/translations/revelation_22.json` | `ca8caa1c66429f479057cf5171f49389eafe8ddf9a315798bda89b6de77c39e1` |
 

@@ -652,17 +652,17 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/2corinthians_01.json` | `c4acd8a41bd5e220785ac23cee1e46dbbe8d2a88b6b768c97412affee5a52cdd` |
-| `output/translations/2corinthians_02.json` | `62aa6a81eac1cd26e31ae9be0b25061508ee168a40490e012901dd3df384d3a8` |
-| `output/translations/2corinthians_03.json` | `6aad03dcfe3e125db252fc75177f318c3d15579bd68f19c61e28c7bff06671f0` |
-| `output/translations/2corinthians_04.json` | `1ce61745df35a94c4a3c1340c4eca389db0ac5373a38c9101916961e2458c5ca` |
-| `output/translations/2corinthians_05.json` | `922fb710ec40ee3fa3491ed1669c7f2ff57c51e3c4f912a8daa4b8a8b44e30b9` |
-| `output/translations/2corinthians_06.json` | `c6369bc47be22bd0da690b1c56bec4d39e5f170ade70fc48ff5b7658e57a4d8e` |
-| `output/translations/2corinthians_07.json` | `23537a27b600bbac62227729e53f6dd2c184b3e3726795871d695e39f3f1f0ea` |
-| `output/translations/2corinthians_08.json` | `792a67c81fd05b41b1fa97edd3c22dab1987f7eed1db99e4c1d69748a89f0d63` |
-| `output/translations/2corinthians_09.json` | `746b8a732312029aee49de9512b36cb010a2be81d7caff2ccd7c207cfc1d0640` |
-| `output/translations/2corinthians_10.json` | `b247fc42aed685dc085dac39de85a81fd57292ae8da7e55089802f0021b617f0` |
-| `output/translations/2corinthians_11.json` | `bf3a2ed1ecb13c59267de3fe164e4837970b11594f3094d0f42e185a32f6e37a` |
-| `output/translations/2corinthians_12.json` | `fd7e7762e26e3f4636153a84c6fed4b27e3030e951af602ea2479c5c31eadd68` |
-| `output/translations/2corinthians_13.json` | `25768f4d6a6601a17aa197c413d8bf643f969e06d0d54ba2074c10cf7962e6d4` |
+| `output/translations/2corinthians_01.json` | `599acf7ca08d13297901e2ffdd79eddfacbdfcf79f40d54bc91c27b4343180a7` |
+| `output/translations/2corinthians_02.json` | `3423116abf01aa32d909dcde054bbc8bea7b44782e278b877101e3f2ceb5df10` |
+| `output/translations/2corinthians_03.json` | `460a869a5320b2750d57920106955b945838ead919ca7b1b46e6f315a52aa98f` |
+| `output/translations/2corinthians_04.json` | `9c3ada6022f948955a55e51e41352900249b1bf8b0d187ae0e920eb21644e30f` |
+| `output/translations/2corinthians_05.json` | `ee9b9c10efcc0057a7f8031a05639343546dad863fe17fd6e1e3e0016007dffb` |
+| `output/translations/2corinthians_06.json` | `f8776825e22bbb3551e4eae0214323d0b7ef17c98d392fd2c4039c38f387243d` |
+| `output/translations/2corinthians_07.json` | `bafd59c65500cb78bc8b80ae07f70c661da9a5a28cf40e032524e61c75b412a6` |
+| `output/translations/2corinthians_08.json` | `60c7964fd83306e06496ad5eab307d46aa8c7f57e8ed3a1b01f58194289f734a` |
+| `output/translations/2corinthians_09.json` | `4d0b4bbfe9a2386b7f9fbc24b58c69429419bc4e1d0ca3bf2391089e1b8275fc` |
+| `output/translations/2corinthians_10.json` | `b4fd9b640832cd1f22af830ad609371e6e83be49c3793cc859b78aea7324bf6e` |
+| `output/translations/2corinthians_11.json` | `e1e075d87cd4dd2c23ca06f3773dd1bb7211386048a61aae78ce87d58d786b7f` |
+| `output/translations/2corinthians_12.json` | `6651bab452f221d27634b81e4e3c5c8df232188693867fb78dace79d69f28d0e` |
+| `output/translations/2corinthians_13.json` | `63394be18c5e65c975947a1539538e872c862fa6882f8bf10e8418da15a79e05` |
 

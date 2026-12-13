@@ -291,6 +291,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | Chapter file | SHA-256 |
 |---|---|
 | `output/translations/2peter_01.json` | `941b23ce22093df572c64c7da0649f6011804af71e7123535cbe82c4d56e07ed` |
-| `output/translations/2peter_02.json` | `eabdf98cb4d8cfcec4eeb3e6874a09c79b8d897d054d0c21c4dda44e69784142` |
+| `output/translations/2peter_02.json` | `cceba5a1fa5577b065ead4e4a80b22167938950648b813cde70bff7a63e1abf2` |
 | `output/translations/2peter_03.json` | `27d711a0c470111174e3e1b8fe11d3dc2b689dc6bbbedfc046a1afcd4ec0632a` |
 
