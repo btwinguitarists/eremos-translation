@@ -162,7 +162,7 @@ _This **plain edition** shows only the Thai translation — no commentary, no Gr
 
 **21** บิดาทั้งหลาย อย่ายั่วยุบุตรของท่าน เพื่อพวกเขาจะไม่ท้อใจ
 
-**22** ทาสทั้งหลาย จงเชื่อฟังนายของตนตามฝ่ายเนื้อหนังในทุกสิ่ง ไม่ใช่ทำเฉพาะต่อหน้าตาเหมือนผู้ที่มุ่งเอาใจมนุษย์ แต่ด้วยความจริงใจของจิตใจ ยำเกรงองค์พระผู้เป็นเจ้า
+**22** ทาสทั้งหลาย จงเชื่อฟังนายของตนตามฝ่ายเนื้อหนังในทุกสิ่ง ไม่ใช่ทำเฉพาะเวลาที่มีคนมองอยู่เหมือนผู้ที่มุ่งเอาใจมนุษย์ แต่ด้วยความจริงใจของจิตใจ ยำเกรงองค์พระผู้เป็นเจ้า
 
 **23** ไม่ว่าพวกท่านจะทำสิ่งใด จงทำงานนั้นด้วยสุดจิตวิญญาณ เสมือนทำเพื่อองค์พระผู้เป็นเจ้า ไม่ใช่ทำเพื่อมนุษย์
 
@@ -220,6 +220,6 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 |---|---|
 | `output/translations/colossians_01.json` | `0cd55fcc0494624405d7088cefcaf11a1b51342f6fdcf5acaca2b5db1f85303e` |
 | `output/translations/colossians_02.json` | `87823a9612e0991aef88cd713f270daa022180eb627a1a70d153074d5bd1deb1` |
-| `output/translations/colossians_03.json` | `d0978484b0a57e06557c498dca45b2485b3708157b49f12299e0c2eff10c575a` |
+| `output/translations/colossians_03.json` | `fb5059cd80f842c288bb69ffd243fc157539c0e3163f7c6671500b0164397e74` |
 | `output/translations/colossians_04.json` | `089462cf12ee81acae9a9746880a07b74ad30699c51549ebe86a3fbbf9538d53` |
 
