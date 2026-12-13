@@ -10,9 +10,9 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
 
 ## ℹ Low similarity — rationale documented (intentional divergence)
 
-- **Zechariah 6:13** (sim=0.24)
-  - Thai: ‘แท้จริง เขาจะสร้างพระวิหารขององค์พระผู้เป็นเจ้า และเขาจะรับเอาราชศักดิ์ จะนั่งปกครองบนบัลลังก์ของเขา และจะมีปุโรหิตอยู่บนบัลลังก์ของเขาด้วย และจะมีการปรึกษาแห่งสันติภาพระหว่างทั้งสองตำแหน่งนั้น’
-  - Back: Indeed, he will build the temple of the LORD, and he will bear royal honor and will sit and rule on his throne; and he will be a priest on his throne, and a counsel of peace will be between the two offices.’
+- **Zechariah 6:13** (sim=0.32)
+  - Thai: ‘แท้จริง เขาจะสร้างพระวิหารขององค์พระผู้เป็นเจ้า และเขาจะรับเอาราชศักดิ์ จะนั่งปกครองบนบัลลังก์ของเขา และเขาจะเป็นปุโรหิตบนบัลลังก์ของเขาด้วย และจะมีการปรึกษาแห่งสันติภาพระหว่างทั้งสอง’
+  - Back: Indeed, he will build the temple of the LORD, and he will bear royal honor and will sit and rule on his throne; and he will be a priest on his throne, and a counsel of peace will be between the two.’
   - BSB:  Yes, He will build the temple of the LORD; He will be clothed in splendor and will sit on His throne and rule. And He will be a priest on His throne, and there will be peaceful counsel between the two.’
 
 ## Acceptable
