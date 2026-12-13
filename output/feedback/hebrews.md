@@ -74,7 +74,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**12** และพระองค์จะม้วนสิ่งเหล่านั้นขึ้นดุจเสื้อคลุม และจะเปลี่ยนแปลงไปดุจเสื้อผ้า แต่พระองค์เองยังคงเป็นพระองค์เดิม และปีของพระองค์จะไม่สิ้นสุด”
+**12** และพระองค์จะม้วนสิ่งเหล่านั้นขึ้นดุจเสื้อคลุม และสิ่งเหล่านั้นจะเปลี่ยนแปลงไปดุจเสื้อผ้า แต่พระองค์เองยังคงเป็นพระองค์เดิม และปีของพระองค์จะไม่สิ้นสุด”
 
 > ___
 
@@ -106,7 +106,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**5** เพราะว่าพระเจ้ามิได้ทรงให้แผ่นดินโลกที่จะมาอยู่ใต้บังคับของทูตสวรรค์ คือ แผ่นดินโลกที่เรากำลังกล่าวถึง
+**5** เพราะว่าพระเจ้ามิได้ทรงให้โลกในอนาคตอยู่ใต้บังคับของทูตสวรรค์ คือโลกที่เรากำลังกล่าวถึง
 
 > ___
 
@@ -142,7 +142,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**14** เพราะฉะนั้น เนื่องจากบุตรทั้งหลายมีเลือดและเนื้อ พระองค์เองก็ทรงมีส่วนร่วมในเลือดและเนื้อเช่นเดียวกัน เพื่อโดยทางความตายของพระองค์ พระองค์จะทรงทำลายผู้ที่มีฤทธิ์เหนือความตาย คือ มาร
+**14** เพราะฉะนั้น เนื่องจากบุตรทั้งหลายมีเลือดและเนื้อ พระองค์เองก็ทรงมีส่วนร่วมในเลือดและเนื้อเช่นเดียวกัน เพื่อโดยทางความตายของพระองค์ พระองค์จะทรงทำให้ผู้ที่มีฤทธิ์เหนือความตาย คือ มาร หมดฤทธิ์
 
 > ___
 
@@ -234,7 +234,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**18** และพระองค์ทรงสาบานต่อผู้ใดว่าจะไม่ให้เข้าสู่การพักสงบของพระองค์? ไม่ใช่ผู้ที่ขัดขืนหรือ?
+**18** และพระองค์ทรงสาบานต่อผู้ใดว่าพวกเขาจะไม่เข้าสู่การพักสงบของพระองค์? ไม่ใช่ผู้ที่ขัดขืนหรือ?
 
 > ___
 
@@ -250,7 +250,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**2** เพราะเราก็ได้รับพระกิตติคุณเช่นเดียวกับพวกเขา แต่ถ้อยคำที่ได้ยินนั้นไม่เกิดประโยชน์แก่พวกเขา เพราะพวกเขาไม่ได้รวมเข้ากับความเชื่อของผู้ที่ได้ยิน
+**2** เพราะเราก็ได้รับพระกิตติคุณเช่นเดียวกับพวกเขา แต่ถ้อยคำที่ได้ยินนั้นไม่เกิดประโยชน์แก่พวกเขา เพราะพวกเขาไม่ได้เป็นหนึ่งเดียวกับผู้ที่ได้ยินโดยอาศัยความเชื่อ
 
 > ___
 
@@ -274,7 +274,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**8** เพราะถ้าโยชูวาได้ทรงให้พวกเขาพักสงบแล้ว พระเจ้าก็คงจะไม่ตรัสถึงวันอื่นในเวลาต่อมาอีก
+**8** เพราะถ้าโยชูวาได้ให้พวกเขาพักสงบแล้ว พระเจ้าก็คงจะไม่ตรัสถึงวันอื่นในเวลาต่อมาอีก
 
 > ___
 
@@ -1298,10 +1298,10 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 
 | Chapter file | SHA-256 |
 |---|---|
-| `output/translations/hebrews_01.json` | `d18d4cad8577d76d41d814041bd5669e128eead2aad307bd8e6abc5db7c92029` |
-| `output/translations/hebrews_02.json` | `7fa4b98df44a05112352c84af0356364dd490b6ad4df90263e83d74ee8b1517e` |
-| `output/translations/hebrews_03.json` | `63b148ef101fcde6304b1262f447462de8b0a3f84d2dc39e8447c17991068211` |
-| `output/translations/hebrews_04.json` | `d3186728b3316a6b318b4ac4e0d643a3acc85dea3dbb1856def96f2a3bda5e34` |
+| `output/translations/hebrews_01.json` | `8a4115c3b0b13ed84b6af13237451ef19016935f780b3e47fd6bb37d83474454` |
+| `output/translations/hebrews_02.json` | `7d35647ed5e686a72444dd6b16281dba452b2cec1eefac7d20b1bb5d1bbe2ec5` |
+| `output/translations/hebrews_03.json` | `c2957c749a7fbafba83323a8ba3a48fc08db632668d88adcca9b73af4932dd1f` |
+| `output/translations/hebrews_04.json` | `deafd9a310aaf5d73e2f96b4c9bb69597ce70f43294e30d945df06e474ba7eba` |
 | `output/translations/hebrews_05.json` | `f8a8efc5ecfc0695b849b9cfa670f1d94e905bd79229de3fb9c3af55013da915` |
 | `output/translations/hebrews_06.json` | `a9c9d55e487c7d983077767034a6c9d33b3a10ef7b946df6d9d21f4bdc0e60b7` |
 | `output/translations/hebrews_07.json` | `72b471fc4095a6d30670702ffdac85846bc95e8536ea039cf41aeed11b8a694e` |
