@@ -15,7 +15,7 @@ Mode: in-chat (Claude-produced back-translations) | Threshold: 0.35
   - Back: Then King Zedekiah sent and took Jeremiah the prophet to him, to the third entrance that was in the house of the LORD; and the king said to Jeremiah, I am going to ask you something; hide nothing from me.
   - BSB:  Then King Zedekiah sent for Jeremiah the prophet and received him at the third entrance to the house of the LORD. “I am going to ask you something,” said the king to Jeremiah. “Do not hide anything from me.”
 - **Jeremiah 38:16** (sim=0.27)
-  - Thai: แต่กษัตริย์เศเดคียาห์ทรงปฏิญาณกับเยเรมีย์เป็นการลับว่า องค์พระผู้เป็นเจ้าผู้ทรงสร้างจิตวิญญาณนี้ให้แก่เราทรงพระชนม์อยู่แน่ฉันใด เราจะไม่ประหารเจ้า และจะไม่มอบเจ้าไว้ในมือของคนเหล่านี้ที่หมายเอาชีวิตของเจ้าฉันนั้น
+  - Thai: แต่กษัตริย์เศเดคียาห์ทรงปฏิญาณกับเยเรมีย์เป็นการลับว่า องค์พระผู้เป็นเจ้าผู้ทรงสร้างชีวิตนี้ให้แก่เราทรงพระชนม์อยู่แน่ฉันใด เราจะไม่ประหารเจ้า และจะไม่มอบเจ้าไว้ในมือของคนเหล่านี้ที่หมายเอาชีวิตของเจ้าฉันนั้น
   - Back: But King Zedekiah swore secretly to Jeremiah, saying, As the LORD lives, who made for us this life, I will not put you to death, nor will I give you into the hand of these men who are seeking your life.
   - BSB:  But King Zedekiah swore secretly to Jeremiah, “As surely as the LORD lives, who has given us this life, I will not kill you, nor will I deliver you into the hands of these men who are seeking your life.”
 - **Jeremiah 38:22** (sim=0.05)
