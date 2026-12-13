@@ -1390,7 +1390,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**33** ด้วยว่ายอห์นผู้ให้บัพติศมามาและไม่ได้กินอาหารและไม่ดื่มเหล้าองุ่น พวกท่านก็กล่าวว่า ‘เขามีผีเข้าสิง’
+**33** ด้วยว่ายอห์นผู้ให้บัพติศมามาและไม่กินขนมปังและไม่ดื่มเหล้าองุ่น พวกท่านก็กล่าวว่า ‘เขามีผีเข้าสิง’
 
 > ___
 
@@ -1446,7 +1446,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**47** ฉะนั้น เราบอกท่านว่า บาปมากมายของนางได้รับการยกโทษแล้ว เพราะนางได้รักมาก ส่วนผู้ที่ได้รับการยกโทษน้อย ก็รักน้อย”
+**47** ฉะนั้น เราบอกท่านว่า บาปมากมายของนางได้รับการยกโทษแล้ว เห็นได้จากการที่นางรักมาก ส่วนผู้ที่ได้รับการยกโทษน้อย ก็รักน้อย”
 
 > ___
 
@@ -1694,7 +1694,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 ## บทที่ 9
 
-**1** พระเยซูทรงเรียกสาวกสิบสองคนมาพร้อมกัน แล้วประทานฤทธิ์และสิทธิอำนาจเหนือผีทุกตนและรักษาโรคต่างๆ แก่พวกเขา
+**1** พระเยซูทรงเรียกสาวกสิบสองคนมาพร้อมกัน แล้วประทานฤทธิ์และสิทธิอำนาจแก่พวกเขาให้ปราบผีทุกตนและรักษาโรคต่างๆ ได้
 
 > ___
 
@@ -1702,7 +1702,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**3** พระองค์ตรัสสั่งพวกเขาว่า “อย่านำสิ่งใดติดตัวไปในการเดินทาง ไม่ว่าจะเป็นไม้เท้า ย่าม อาหาร หรือเงิน และไม่ต้องมีเสื้อคลุมสำรองด้วย”
+**3** พระองค์ตรัสสั่งพวกเขาว่า “อย่านำสิ่งใดติดตัวไปในการเดินทาง ไม่ว่าจะเป็นไม้เท้า ย่าม อาหาร หรือเงิน และอย่ามีเสื้อตัวในคนละสองตัว
 
 > ___
 
@@ -1754,7 +1754,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**16** แล้วพระองค์ทรงรับขนมปังห้าก้อนกับปลาสองตัว ทรงแหงนพระพักตร์ขึ้นดูฟ้าสวรรค์ ทรงขอบพระคุณและหักส่งให้สาวกวางแจกแก่ฝูงชน
+**16** แล้วพระองค์ทรงรับขนมปังห้าก้อนกับปลาสองตัว ทรงแหงนพระพักตร์ขึ้นดูฟ้าสวรรค์ ทรงกล่าวคำอวยพรเหนือขนมปังและปลา แล้วทรงหักส่งให้สาวกวางแจกแก่ฝูงชน
 
 > ___
 
@@ -1790,7 +1790,7 @@ _This **feedback edition** is the plain Thai translation with a `>` placeholder 
 
 > ___
 
-**25** จะมีประโยชน์อะไรเล่าถ้าคนหนึ่งได้โลกทั้งโลกมาเป็นของตน แต่ต้องสูญเสียหรือพินาศจากตนเอง?
+**25** จะมีประโยชน์อะไรเล่าถ้าคนหนึ่งได้โลกทั้งโลกมาเป็นของตน แต่ต้องสูญเสียตนเองหรือถึงความพินาศ?
 
 > ___
 
@@ -4732,9 +4732,9 @@ Each chapter's source JSON has a SHA-256 fingerprint. Anyone can recompute and v
 | `output/translations/luke_04.json` | `eb218cf3afcd1992572062ada848438c96ce293b45fa37498f0d01b7f6b965df` |
 | `output/translations/luke_05.json` | `c6117db99abeb2a8838711dae580989b44087f505870ad708cf10e7fa634c321` |
 | `output/translations/luke_06.json` | `12e183a1f6817ed3740f57842df574cb50545cff9cc9d95de1c08cf40a98f90c` |
-| `output/translations/luke_07.json` | `f0f5d309d863198dea0d3645c05eb919d8c550d94e567b9793d6328b2b0259b6` |
+| `output/translations/luke_07.json` | `539bfa3f56e8e50dc2c3875ebb8b605c0fa8906e09bad75040d6034aa004a960` |
 | `output/translations/luke_08.json` | `f080311c3cd9db0fb0e1f047de3176e41d86eb64020ca78a3030bd644ba7c616` |
-| `output/translations/luke_09.json` | `1756f15b89fc3aa768e578fd07d37f9e6346c41f4f9b5386395f9dff4042fbf2` |
+| `output/translations/luke_09.json` | `ba473e38b6467745d412d6bb0208c8e5f18b0fc5f77daa504a183e46f4912bc4` |
 | `output/translations/luke_10.json` | `535be3f35d3e09a335de9d61e98433fff8469a293637ecd5890d431db061987e` |
 | `output/translations/luke_11.json` | `a5aabe6b984e2b16e3a12a1e6a2a044f4671587cde50ac9e3fb17a0d41652130` |
 | `output/translations/luke_12.json` | `394a1fee5b3db9001f046a94d8465c42937d5c456886f500a8c4c4816ef0a3c4` |
