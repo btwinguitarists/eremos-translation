@@ -1085,6 +1085,7 @@ def main() -> None:
 <section>
   <h2>{bi("เริ่มอ่านพระคัมภีร์", "Start reading")}</h2>
   <div class="cards">{starting_links}</div>
+  <p><a href="verify/">{bi("ตรวจข้อความพระคัมภีร์กับฉบับเอเรโมส", "Check a passage against Eremos editions")}</a></p>
 </section>
 <div class="wip">
   <span class="wip-tag">{bi('ฉบับร่าง · กำลังตรวจทาน', 'Working draft, in review')}</span>
@@ -1160,6 +1161,7 @@ slides, a second display, or Chromecast.</p>
 <p class="only-en">Everything is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> —
 public domain, no attribution required (though we love hearing what you build).</p>
 <section>
+  <p><a href="../verify/">{bi("ตรวจข้อความและดาวน์โหลดฉบับก่อนหน้า", "Check a passage and download earlier editions")}</a></p>
   <h2>{bi('รูปแบบไฟล์', 'Formats')}</h2>
   <ul class="plain">
     <li><b>{bi('Markdown สำหรับอ่าน', 'Reader markdown')}</b> — {bi('หนึ่งไฟล์ต่อหนึ่งเล่ม พร้อมหมายเหตุบริบท', 'one file per book with context notes')}:
@@ -1229,6 +1231,9 @@ public domain, no attribution required (though we love hearing what you build).<
         urls.append(policy_url)
 
     write_ai_files(books)
+    from verify.build import build_verifier
+    build_verifier(DIST)
+    urls.append(f"{SITE_ORIGIN}/verify/")
     write_sitemap(urls)
 
     print(f"built {total_chapters:,} chapters / {total_verses:,} verses / {total_notes:,} notes "

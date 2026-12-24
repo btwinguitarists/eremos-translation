@@ -24,3 +24,10 @@ text is the original, so a changed copy can always be told apart.
 
 The file is deterministic: the same text always produces the same bytes. Regenerate after any
 text change with `python3 scripts/export_bundle.py`, then re-sign and re-stamp.
+
+## Comparing passages and retaining earlier editions
+
+See the [passage checker and archive](../../site/verify/README.md) for offline use,
+verse fingerprints and edition history. After committing a new signed download,
+refresh the archive on the same release branch with
+`python3 site/verify/editions.py --write` and run the documented checks.

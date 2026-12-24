@@ -1,0 +1,27 @@
+name: Passage checker
+
+on:
+  pull_request:
+    paths:
+      - "site/**"
+      - "output/bundle/**"
+      - ".github/workflows/passage-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python3 site/build_site.py
+      - run: node site/verify/test.js
+      - run: node --test mcp/passage.test.mjs

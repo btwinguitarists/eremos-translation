@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{HASH}}'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>ตรวจข้อความพระคัมภีร์ · Check a passage | Eremos</title>
+<style>
+:root{--paper:#faf7f0;--ink:#302a23;--muted:#695e50;--gold:#865022;--line:#d9cfbe;--panel:#fffefa;--green:#20604c;--blue:#295981;--mark:#ffe4a8}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 20px 50px;max-width:780px;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,'Sukhumvit Set','Noto Sans Thai',system-ui,sans-serif}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:20px 0;margin-bottom:30px}
+a,summary{color:var(--gold);text-underline-offset:4px}
+header a{display:inline-flex;align-items:center;gap:10px;color:inherit;font:21px Georgia,serif;text-decoration:none}
+h1,h2,p{margin:0 0 10px}
+h1{font:500 clamp(1.7rem,5vw,2.4rem)/1.35 Georgia,'Noto Serif Thai',serif}
+h2{font-size:1.23rem;line-height:1.45}
+p,small{color:var(--muted)}
+small{display:block;font-size:.9rem}
+button,select,textarea{color:inherit;font:inherit;font-size:1rem;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:9px 12px;min-height:46px;max-width:100%}
+button,summary,select{cursor:pointer}
+button:hover,select:hover{border-color:var(--gold)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+form,section{margin:20px 0;padding:clamp(16px,4vw,28px);background:var(--panel);border:1px solid var(--line);border-radius:16px}
+.grid{display:grid;grid-template-columns:2.3fr 1fr 1fr 1fr;gap:14px;margin-bottom:18px}
+label,h3{display:block;font-size:.96rem;font-weight:600;min-width:0}
+select,textarea{display:block;font-weight:400;width:100%;margin-top:5px}
+textarea{resize:vertical;font-size:18px;margin-bottom:12px}
+form .row{margin-top:18px}
+.primary{background:var(--green);color:white;border-color:transparent;padding:11px 24px;font-weight:600}
+section{border-left:5px solid var(--gold);scroll-margin-top:20px}
+section[data-kind=current]{border-left-color:var(--green)}
+section[data-kind=older]{border-left-color:var(--blue)}
+section h3{margin:17px 0 4px;color:var(--muted)}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.12rem}
+mark{background:var(--mark);color:inherit;border-radius:3px;text-decoration:underline;text-underline-offset:4px}
+details{margin-top:18px;padding:16px 0;border-block:1px solid var(--line)}
+summary{font-weight:600}
+li{margin:14px 0}
+footer{margin-top:22px;font-size:.93rem}
+@media(max-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grid label:first-child{grid-column:1/-1}select{padding:8px 4px}body{padding-inline:14px}header{margin-bottom:20px}.primary{flex:1}}
+@media(prefers-color-scheme:dark){:root{--paper:#191611;--ink:#faf3e9;--muted:#c0b5a6;--gold:#e5b37a;--panel:#241f19;--line:#5e5447;--blue:#8dbfea;--mark:#725012;--green:#60b79b;color-scheme:dark}.primary{color:#0e261e}}
+</style>
+</head>
+<body>
+<header>
+<a href="/"><svg width="30" height="26" viewBox="0 0 32 26" aria-hidden="true" fill="none" stroke="var(--gold)" stroke-width="1.7" stroke-linejoin="round"><path d="M16 6Q10 2 2 3v17q8-1 14 3 6-4 14-3V3Q22 2 16 6v17M6 8l6 1m-6 4 6 1m8-2 2 2 5-6"/></svg>Eremos</a>
+<button id="language" type="button">English</button>
+</header>
+<main>
+<h1 data-en="Check a passage">ตรวจข้อความพระคัมภีร์</h1>
+<p data-en="Does a passage you received match the Eremos Thai Bible? Compare it with the editions below.">ข้อความที่คุณได้รับตรงกับพระคัมภีร์ไทยฉบับเอเรโมสหรือไม่ ลองเทียบกับฉบับต่าง ๆ ด้านล่าง</p>
+<noscript>กรุณาเปิด JavaScript เพื่อเปรียบเทียบข้อความ · Enable JavaScript to compare passages.</noscript>
+<form id="checker" autocomplete="off">
+<div class="grid">
+<label><span data-en="Book">พระธรรม</span><select id="book"></select></label>
+<label><span data-en="Chapter">บท</span><select id="chapter"></select></label>
+<label><span data-en="From verse">จากข้อ</span><select id="start"></select></label>
+<label><span data-en="To verse">ถึงข้อ</span><select id="end"></select></label>
+</div>
+<label><span data-en="Paste the Thai text without verse numbers or notes">วางข้อความภาษาไทยโดยไม่ใส่เลขข้อหรือเชิงอรรถ</span>
+<textarea id="passage" rows="4" required maxlength="80000" spellcheck="false" autocorrect="off" dir="auto"></textarea></label>
+<small data-en="Separate verses with a space or a new line. Your text stays on this device.">เว้นวรรคหรือขึ้นบรรทัดใหม่ระหว่างข้อ ข้อความที่วางจะอยู่ในอุปกรณ์นี้เท่านั้น</small>
+<div class="row"><button class="primary" disabled data-en="Compare text">เปรียบเทียบข้อความ</button>
+<button id="clear" type="button" data-en="Clear">ล้างข้อความ</button></div>
+</form>
+<section id="result" tabindex="-1" hidden aria-live="polite"></section>
+<small data-en="This checks the wording of an AI-assisted draft under review. A match tells you which editions contain those words. Translation accuracy still needs human review.">เครื่องมือนี้เปรียบเทียบถ้อยคำกับฉบับร่างที่ใช้ AI ช่วยแปลและอยู่ระหว่างการตรวจทาน ผลที่ตรงกันบอกได้ว่าฉบับใดใช้ถ้อยคำนี้ ส่วนความถูกต้องของคำแปลยังต้องอาศัยคนตรวจสอบ</small>
+<details>
+<summary id="history"></summary>
+<p data-en="Each date links to a signed download. Some releases have identical verse text. Dates use Bangkok time.">ดาวน์โหลดไฟล์ของแต่ละฉบับพร้อมลายเซ็นดิจิทัลได้ที่นี่ บางฉบับมีข้อความพระคัมภีร์เหมือนกัน วันที่และเวลาเป็นเวลาประเทศไทย</p>
+<ul id="editions"></ul>
+<a href="https://github.com/btwinguitarists/eremos-translation/tree/main/site/verify" data-en="How to verify the files">วิธีตรวจสอบไฟล์</a>
+</details>
+<footer>
+<p id="license" data-en="The text is free to copy, print, share and adapt under CC0. If you change the wording, please give your edition its own name. You’re welcome to say you adapted it from Eremos.">คุณคัดลอก พิมพ์ แจกจ่าย และดัดแปลงข้อความได้อย่างอิสระตาม CC0 หากปรับถ้อยคำ เราขอให้ตั้งชื่อฉบับของคุณเอง และหากต้องการ คุณระบุได้ว่าดัดแปลงจากฉบับเอเรโมส</p>
+<div class="row"><a id="offline" href="/verify/" download="eremos-check.html" data-en="Save for offline use">บันทึกไว้ใช้แบบออฟไลน์</a>
+<a href="/data/" data-en="Bible downloads">ดาวน์โหลดพระคัมภีร์</a></div>
+</footer>
+</main>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>
