@@ -11,6 +11,7 @@ const hash = data => createHash("sha256").update(data).digest("hex");
 const raw = read("data/eremos-thai.json");
 const {books, counts} = JSON.parse(raw);
 const page = read("verify/index.html");
+assert(page.includes('translate="no"') && page.includes('content="notranslate"'));
 const [embedded, records] = JSON.parse(page.match(/id="data">([^<]+)<\/script>/)[1]);
 assert.deepEqual(embedded, books);
 assert.equal(records[0].sha256, hash(raw));
